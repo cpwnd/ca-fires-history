@@ -672,6 +672,139 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "fa6efac7-8898-4264-b924-f619f87dd672",
+      "disruptionId": "7ac7f671-226d-4717-901e-b16dc26f240e",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S 1, S 2, S 4, S 6 vom 04. Dezember bis 07. Dezember",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>04. Dezember, von 22:10 Uhr, durchgehend bis 07. Dezember, 04:40 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 1, S 2, S 4, S 6</p><p>🚧 <strong>Streckenabschnitt:</strong> Stammstrecke</p><p>❌ <strong>Einschränkungen:</strong></p><p>S 1:</p><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Ostbahnhof&nbsp;</li></ul><p>S 2:&nbsp;</p><ul><li>Züge in/aus Richtung Erding beginnen/enden am Ostbahnhof Gl. 6-13 und fahren von/bis Riem ohne Halt.</li><li>Es bestehen gleichzeitig Bauarbeiten zwischen Laim und Allach. Züge verkehren nur zwischen Allach und Dachau Bahnhof und Dachau Bahnhof und Erdweg. Es besteht Ersatzverkehr mit Bussen zwischen Allach und Dachau über Moosach (siehe Liniennetz unten). Ab Moosach fährt die Linien S 1 in Richtung Ostbahnhof.</li></ul><p>S 4:&nbsp;</p><ul><li>Züge in/aus Richtung Geltendorf beginnen/enden in Pasing.</li><li>Züge in/aus Richtung Zorneding/Trudering fallen zwischen Pasing und Trudering/Zorneding aus. Bitte benutzen Sie die anderen Verkehrsmittel des MVV.</li></ul><p>S 6:&nbsp;</p><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering. Ab Trudering nutzen Sie bitte die anderen Verkehrsmittel des MVV.</li><li>Züge in/aus Richtung Tutzing beginnen/enden am Heimeranplatz Gleis 11.</li></ul><p>Die S-Bahn Station Berg am Laim wird während der Baustelle nicht angefahren. Bitte fahren Sie mit den anderen Verkehrsmitteln des MVV (Richtung Ostbahnhof: Bus 190 (Ostbahnhof Friedenstraße), Richtung Riem: Bus 190 (Messestadt Ost), Richtung Trudering: Bus 185).</p><p>↪️<strong>&nbsp;Alternative: </strong>Andere S-Bahn-Linien</p><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
+      "durationBegin": "04.12.2026",
+      "durationEnd": "06.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/7ac7f671-226d-4717-901e-b16dc26f240e",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/4908eeff-4a3c-4ec5-bb33-8efc8eae7d0est%25C3%25B6rungskarte_20261130-015901.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/4908eeff-4a3c-4ec5-bb33-8efc8eae7d0est%25C3%25B6rungskarte_20261130-015901.png",
+          "info": "",
+          "alt": "Störungskarte 30.11.2026 01:59:01",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/bedb83e2-c29c-41cd-9635-f128674f9146Liniennetz%2BS1%2Bund%2BS2%2Bbis%2B07.12..jpg",
+          "label": "Liniennetz S1 und S2 bis 07.12..jpg",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/7d2c59e6-5e58-4df9-8e87-13b54f413fa4Fahrplan%2BS2%252C%2BS4%252C%2BS6%2B04.12.-%2B07.12..pdf",
+          "label": "Fahrplan S2, S4, S6 04.12.- 07.12..pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "30.11.2026 02:22",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/fa6efac7-8898-4264-b924-f619f87dd672",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction20"
+    },
+    {
+      "id": "2908a8da-69d2-4257-ab7b-ceef955d0b90",
+      "disruptionId": "0631d9fd-b5eb-4dc5-93e2-d5dc89b1fd49",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S 2, S 4, S 6 am 06. Dezember",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>06. Dezember von 04:30 Uhr bis 18:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 2, S 4, S 6</p><p>🚧 <strong>Streckenabschnitt:</strong> Stammstrecke</p><p>❌ <strong>Einschränkungen:</strong></p><p>S 2:</p><ul><li>Züge in/aus Richtung Erding beginnen/enden am Ostbahnhof Gl. 6-13 und fahren von/bis Riem ohne Halt.</li><li>Es bestehen gleichzeitig Bauarbeiten zwischen Laim und Allach. Züge verkehren nur zwischen Allach und Dachau Bahnhof und Dachau Bahnhof und Erdweg. Es besteht Ersatzverkehr mit Bussen zwischen Allach und Dachau über Moosach (siehe Liniennetz unten). Ab Moosach fährt die Linien S 1 in Richtung Ostbahnhof.</li></ul><p>S 4:&nbsp;</p><ul><li>Züge in/aus Richtung Geltendorf beginnen/enden in Pasing.</li><li>Züge in/aus Richtung Zorneding/Trudering fallen zwischen Pasing und Trudering/Zorneding aus. Bitte benutzen Sie die anderen Verkehrsmittel des MVV.</li></ul><p>S 6:&nbsp;</p><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering. Ab Trudering nutzen Sie bitte die anderen Verkehrsmittel des MVV.</li><li>Züge in/aus Richtung Tutzing beginnen/enden am Heimeranplatz Gleis 11.</li></ul><p>Die S-Bahn Station Berg am Laim wird während der Baustelle nicht angefahren. Bitte fahren Sie mit den anderen Verkehrsmitteln des MVV (Richtung Ostbahnhof: Bus 190 (Ostbahnhof Friedenstraße), Richtung Riem: Bus 190 (Messestadt Ost), Richtung Trudering: Bus 185).</p><p>↪️<strong>&nbsp;Alternative: </strong>Andere S-Bahn-Linien und Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
+      "durationBegin": "06.12.2026",
+      "durationEnd": "06.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0631d9fd-b5eb-4dc5-93e2-d5dc89b1fd49",
+      "images": [],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/996cbe96-68f9-4e4e-a7fd-fe1017807581Fahrplan%2BS2%252C%2BS4%252C%2BS6%252C%2BS8%2B06.12.%2B-%2B07.12..pdf",
+          "label": "Fahrplan S2, S4, S6, S8 06.12. - 07.12..pdf",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/dfcb4545-1fb6-4bd6-8fea-b1d3b876621dLiniennetz%2BS1%2Bund%2BS2%2Bbis%2B07.12..jpg",
+          "label": "Liniennetz S1 und S2 bis 07.12..jpg",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "30.11.2026 02:21",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/2908a8da-69d2-4257-ab7b-ceef955d0b90",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction21"
+    },
+    {
       "id": "cb588244-e5dc-4cf9-8649-1fdcb4352dde",
       "disruptionId": "d6d3f636-dcb8-4080-b587-ad2f327b2b6b",
       "author": "S_BAHN_MUC",
@@ -1914,6 +2047,56 @@
       "magnoliaPath": "/aktuell/mitte/massive_impairment_technical_problem_railway_section1"
     },
     {
+      "id": "d1e05469-4193-4c16-9935-24dc7e1bcbe7",
+      "disruptionId": "eeaeea92-dc02-48d4-8f6a-84fa8157aa5c",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Defektes Stellwerk"
+      },
+      "headline": "Erfurt Hbf ⇄ Kühnhausen - Beeinträchtigung",
+      "summary": "Der Streckenabschnitt zwischen Erfurt Hbf und Kühnhausen ist im Moment beeinträchtigt. Über die Dauer der Beeinträchtigung liegen uns leider noch keine Informationen vor.",
+      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RE56 Erfurt - Nordhausen</li><li>RB52 Leinefelde – Bad Langensalza – Erfurt</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein defektes Stellwerk.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Bitte rechnen Sie mit Verspätungen und Zugausfällen.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
+      "durationBegin": "29.11.2026",
+      "durationEnd": "30.11.2026",
+      "mapHref": "https://karte.bahn.de/detail/eeaeea92-dc02-48d4-8f6a-84fa8157aa5c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-11-29/1b662be7-7253-4f35-85d8-b1a199a6032fst%25C3%25B6rungskarte_20261129-231812.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-11-29/1b662be7-7253-4f35-85d8-b1a199a6032fst%25C3%25B6rungskarte_20261129-231812.png",
+          "info": "",
+          "alt": "Störungskarte 29.11.2026 23:18:12",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "TH"
+      ],
+      "lines": [
+        {
+          "name": "RB 52",
+          "filterName": "RB 52",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 56",
+          "filterName": "RB 56",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "29.11.2026 23:23",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/d1e05469-4193-4c16-9935-24dc7e1bcbe7",
+      "magnoliaPath": "/aktuell/suedost/impairment_technical_problem_railway_section0"
+    },
+    {
       "id": "af81edc9-c7be-452f-9b0e-c4543324059c",
       "disruptionId": "8c9e264a-d037-4a24-a0e3-f5a4173bafe6",
       "author": "REGIO_SUEDOST",
@@ -2523,6 +2706,58 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/2c29d1c0-3500-46f8-9e90-12e6d20e74f1",
       "magnoliaPath": "/aktuell/suedost/stop_moved_construction"
+    },
+    {
+      "id": "13c6a160-faa8-4332-b372-56aa162fe2bd",
+      "disruptionId": "752e83f9-8c3e-436f-a71d-39923a226390",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S 2 in den Nächten vom Nächte Montag/Dienstag, 30.11./1.12. bis bis Donnerstag/Freitag, 3./4.12.2026",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>Nächte Montag/Dienstag, 30.11./1.12. bis bis Donnerstag/Freitag, 3./4.12.2026 jeweils von 22:50 Uhr bis 3:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 2</p><p>🚧 <strong>Streckenabschnitt:</strong> Riem ↔ Feldkirchen/Erding </p><p>❌ <strong>Einschränkungen: </strong>Zugausfälle /Ersatzzüge und Verspätungen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Oberleitungsarbeiten</p><p><strong>Hinweis:</strong></p><ul><li>Bitte beachten Sie, dass zwischen <strong>Laim </strong>und <strong>Allach gleichzeitig Bauarbeiten stattfinden.</strong></li><li><strong>Züge </strong>werden <strong>ab Laim nach Moosach</strong> <strong>umgeleitet.</strong> Es besteht <strong>Bus-Ersatzverkehr.</strong></li></ul><p></p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
+      "durationBegin": "30.11.2026",
+      "durationEnd": "04.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/752e83f9-8c3e-436f-a71d-39923a226390",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/505acd36-ef8d-4763-af53-37557f5c7400st%25C3%25B6rungskarte_20261125-000159.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/505acd36-ef8d-4763-af53-37557f5c7400st%25C3%25B6rungskarte_20261125-000159.png",
+          "info": "",
+          "alt": "Störungskarte 25.11.2026 00:01:59",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-30/b55856d8-e4c1-4464-9681-784716cdd533Fpl%2BAusf%252BVersp%2BMRI-MFK-MER%2B30%2BNov-4%2BDez%2B%25281%2529.pdf",
+          "label": "S2 Fahrplan MRI-MFK-MER 30 Nov-4 Dez ",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "30.11.2026 02:23",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/13c6a160-faa8-4332-b372-56aa162fe2bd",
+      "magnoliaPath": "/aktuell/bayern/modified_service_construction"
     },
     {
       "id": "eccba712-198d-428c-8c18-86af11d94428",
