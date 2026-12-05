@@ -2,6 +2,66 @@
   "topDisruptions": [],
   "disruptions": [
     {
+      "id": "1a5c74a5-60ad-4ddb-9915-e56743390ce5",
+      "disruptionId": "0f2a5139-1f5e-48be-89e6-472b722fb573",
+      "author": "FERNVERKEHR_AG",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Beeinträchtigungen zwischen München und Ingolstadt",
+      "summary": "Aufgrund von Bauarbeiten zwischen München und Ingolstadt kommt es zwischen 13:10 Uhr und 22:00 Uhr zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kommt es zu Verspätungen.",
+      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>ICE-Züge zwischen München - Nürnberg - Würzburg - Kassel - Hannover - Hamburg</li><li>ICE-Züge zwischen München - Nürnberg - Erfurt - Halle/S. - Berlin</li><li>ICE-Züge zwischen München - Nürnberg - Würzburg - Frankfurt (M.) - Köln - Essen - Dortmund</li></ul><p>Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf&nbsp;bahn.de, im&nbsp;DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
+      "durationBegin": "05.12.2026",
+      "durationEnd": "05.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0f2a5139-1f5e-48be-89e6-472b722fb573",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-05/ecd50206-5494-4aeb-9943-3acbfb6d8f79st%25C3%25B6rungskarte_20261205-071339.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-05/ecd50206-5494-4aeb-9943-3acbfb6d8f79st%25C3%25B6rungskarte_20261205-071339.png",
+          "info": "",
+          "alt": "Störungskarte 05.12.2026 07:13:39",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "BW",
+        "BY",
+        "BE",
+        "BB",
+        "HB",
+        "HH",
+        "HE",
+        "MV",
+        "NI",
+        "NW",
+        "RP",
+        "SL",
+        "SN",
+        "ST",
+        "SH",
+        "TH"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "05.12.2026 07:26",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/1a5c74a5-60ad-4ddb-9915-e56743390ce5",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/significant_delays_construction"
+    },
+    {
       "id": "cf025588-5a6a-4f9a-83df-b3e8b47fb784",
       "disruptionId": "8adbb59b-3821-434d-b86c-a117453ea156",
       "author": "FERNVERKEHR_AG",
@@ -264,92 +324,6 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "c18432bf-576b-476d-b40b-17953139fbeb",
-      "disruptionId": "13ce8e2a-4a11-4d7b-855c-14cd8d25a1a9",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Defektes Stellwerk"
-      },
-      "headline": "Beeinträchtigungen auf den Linien RB 46, RB 80, RB 81 und RB 82",
-      "summary": "Die Reparatur am defekten Stellwerk in Göttingen ist beendet. Es kann noch weiterhin zu Verspätungen und (Teil-)Ausfällen kommen. Bitte Reiseverbindung prüfen. \n",
-      "text": "<p><strong>Betroffene Linien:&nbsp;</strong></p><ul><li>RB 46 (Braunschweig Hbf – Herzberg(Harz): Die Züge verkehren wieder planmäßig.</li><li>RB 80 (Göttingen – Nordhausen): Die Züge verkehren wieder planmäßig.</li><li>RB 81 (Bodenfelde – Nordhausen): Die Züge verkehren wieder planmäßig.</li><li>RB 82 (Göttingen – Kreiensen – Bad Harzburg): Die Züge verkehren wieder planmäßig.</li></ul><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0511 45901645.</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.&nbsp;</p>",
-      "durationBegin": "04.12.2026",
-      "durationEnd": "05.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/13ce8e2a-4a11-4d7b-855c-14cd8d25a1a9",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-05/80d8637b-f4d9-4cd0-9f10-e71104917db1st%25C3%25B6rungskarte_20261204-204719.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-05/80d8637b-f4d9-4cd0-9f10-e71104917db1st%25C3%25B6rungskarte_20261204-204719.png",
-          "info": "",
-          "alt": "Störungskarte 04.12.2026 20:47:19",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "http://bahn.de",
-          "label": "bahn.de",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HB",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "RB 46",
-          "filterName": "RB 46",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 80",
-          "filterName": "RB 80",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 81",
-          "filterName": "RB 81",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 82",
-          "filterName": "RB 82",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "05.12.2026 00:31",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/c18432bf-576b-476d-b40b-17953139fbeb",
-      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section4"
-    },
-    {
       "id": "9b7d7539-08c3-40cf-b437-17354a7b3428",
       "disruptionId": "c598cb24-a99b-452c-9158-5d981be1900f",
       "author": "FERNVERKEHR_AG",
@@ -596,6 +570,94 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "96bb1d2d-4032-4d3d-8ddb-79ccfc11a918",
+      "disruptionId": "cbd1eb8f-962a-47e9-b94b-c8ec0a712898",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die Stammstrecke in der Nacht vom Donnerstag, 10. Dezember auf Freitag, 11. Dezember 2026",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>Donnerstag, 10. Dezember auf Freitag, 11. Dezember 2026 von 21:20 Uhr bis 05:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> Stammstrecke</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Ostbahnhof/Johanneskirchen/Riem/Trudering/Giesing </p><p>❌ <strong>Einschränkungen: </strong>Umleitungen, Fahrtausfällen, Haltausfällen, kein S-Bahn-Verkehr zwischen Isartor ↔ Ostbahnhof und ein Ersatzverkehr zwischen Isartor ↔ Ostbahnhof sowie zwischen Ostbahnhof ↔ Johanneskirchen</p><p><strong>Änderung im Fahrplan:</strong></p><p><strong>Es besteht Ersatzverkehr mit Bussen zwischen Ostbahnhof und Isartor auf der Stammstrecke sowie zwischen Ostbahnhof und Johanneskirchen auf der S8.</strong></p><p><strong>Die S-Bahn Stationen Berg am Laim, Leuchtenbergring und St Martin Straße werden während der Baustelle nicht angefahren. Bitte benutzen Sie die anderen Verkehrsmittel des MVV.</strong></p><p><strong>S1:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Freising/Flughafen </strong>beginnen/enden am <strong>Hauptbahnhof Gl. 27-35,</strong> <strong>kein Halt </strong>an der <strong>Hackerbrücke</strong></li><li><strong>Zwischen Moosach und Freising finden gleichzeitig Bauarbeiten statt. Bitte beachten Sie die gesonderten Informationen.</strong></li></ul><p><strong>S2:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Erding </strong>beginnen/enden am <strong>Ostbahnhof Gl. 6-13</strong> und fahren von/bis <strong>Riem ohne Halt.</strong></li><li><strong>Züge </strong>in/aus Richtung <strong>Petershausen/Altomünster</strong> beginnen/enden am <strong>Isartor</strong>.</li></ul><p><strong>S3:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Mammendorf </strong>beginnen/enden am <strong>Isartor.</strong></li><li><strong>Züge </strong>in/aus Richtung <strong>Holzkirchen </strong>beginnen/enden in <strong>Giesing</strong>. Benutzen Sie bitte ab Giesing die anderen Verkehrsmittel des MVV.</li></ul><p><strong>S4:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Geltendorf </strong>beginnen/enden in <strong>Pasing</strong>.</li><li><strong>Züge </strong>in/aus Richtung <strong>Trudering fallen </strong>zwischen <strong>Pasing </strong>und <strong>Trudering aus.</strong> Benutzen Sie bitte die anderen Verkehrsmittel des MVV.</li></ul><p><strong>S5:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Kreuzstraße </strong>beginnen/enden in <strong>Giesing</strong>. Benutzen Sie bitte ab Giesing die anderen Verkehrsmittel des MVV.</li></ul><p><strong>S6:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Ebersberg </strong>beginnen/enden in <strong>Trudering</strong>. Benutzen Sie bitte ab Trudering die anderen Verkehrsmittel des MVV.</li><li><strong>Züge </strong>in/aus Richtung <strong>Tutzing </strong>beginnen/enden am <strong>Heimeranplatz Gleis 11.</strong></li></ul><p><strong>S8:</strong></p><ul><li><strong>Züge </strong>in/aus Richtung <strong>Herrsching </strong>beginnen/enden in <strong>Pasing</strong>.</li><li><strong>Züge </strong>in/aus Richtung <strong>Flughafen/Airport</strong> beginnen/enden in <strong>Johanneskirchen</strong>.<strong> Es besteht Ersatzverkehr mit Bussen zwischen Ostbahnhof und Johanneskirchen.</strong></li><li><strong>Züge </strong>der <strong>S8 fallen</strong> zwischen <strong>Ostbahnhof </strong>und P<strong>asing aus.</strong></li></ul><p>↪️<strong>&nbsp;Alternative: </strong></p><ul><li>Berg am Laim ↔ Ostbahnhof: Bus 190/191Hauptbahnhof ↔ Trudering: U2Trudering ↔ Berg am Laim: Bus 185  Ersatzverkehr mit Bussen: Ostbahnhof ↔ Johanneskirchen und Isartor ↔ OstbahnhofOstbahnhof ↔ St.-Martin-Straße: Bus 54Ostbahnhof ↔ Heimeranplatz: U5</li></ul><p>🚏<strong> Hinweise zu Ersatzhaltestellen</strong>:</p><p>Für Ersatzverkehr <strong>Ostbahnhof ↔ Isartor:</strong></p><ul><li><strong>Ostbahnhof</strong>: Busbahnhof</li><li><strong>Rosenheimer Platz:</strong> Rosenheimer Straße, beidseitig</li><li><strong>Isartor</strong>: Zweibrückenstraße, 🚏132</li></ul><p>Für Ersatzverkehr <strong>Ostbahnhof ↔ Johanneskirchen:</strong></p><ul><li><strong>Ostbahnhof</strong>: Friedenstraße</li><li><strong>Leuchtenbergring</strong>: Ampfingstraße, beidseitig 🚏59</li><li><strong>Daglfing</strong>: Ostpreußenstraße, beidseitig 🚏183 Posener Platz</li><li><strong>Englschalking</strong>: Freischützstraße/Ostpreußenstraße</li><li><strong>Johanneskirchen</strong>: Freischützstraße 🚏154</li></ul><p>ℹ️&nbsp;<strong>Grund: </strong>Stellwerksarbeiten auf der Stammstrecke</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
+      "durationBegin": "10.12.2026",
+      "durationEnd": "11.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/cbd1eb8f-962a-47e9-b94b-c8ec0a712898",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/b07888e4-e59d-4b0a-9d9e-210894a8f166st%25C3%25B6rungskarte_20261205-072256.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/b07888e4-e59d-4b0a-9d9e-210894a8f166st%25C3%25B6rungskarte_20261205-072256.png",
+          "info": "",
+          "alt": "Störungskarte 05.12.2026 07:22:56",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/1b13af5a-06be-4358-bf18-5413c49ffebdLinienplan%2B10.-11.12.26.pdf",
+          "label": "Linienplan 10.-11.12.26.pdf",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/9e9bd28c-2ce6-41cb-8cd5-5adf8f410b00Fahrplan%2BErsatzverkehr%2BOstbahnhof%2B%25E2%2586%2594%2BIsartor%2BS%2B1-S%2B8%2B10.12-11.12..pdf",
+          "label": "Fahrplan Ersatzverkehr Ostbahnhof ↔ Isartor S 1-S 8 10.12-11.12..pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "05.12.2026 07:26",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/96bb1d2d-4032-4d3d-8ddb-79ccfc11a918",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction25"
     },
     {
       "id": "679968ba-73b1-42b5-9810-1bd12ac48641",
@@ -1004,93 +1066,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/d0a37c12-8e53-4334-abe9-b26aacf962c3",
       "magnoliaPath": "/aktuell/bayern/no_service_construction29"
-    },
-    {
-      "id": "96bb1d2d-4032-4d3d-8ddb-79ccfc11a918",
-      "disruptionId": "cbd1eb8f-962a-47e9-b94b-c8ec0a712898",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S 1, S 2, S 3, S 4, S 5, S 6, S 8 in der Nacht vom 10. Dezember auf 11. Dezember",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>10. Dezember auf 11. Dezember von 21:20 Uhr bis 05:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 1, S 2, S 3, S 4, S 5, S 6, S 8</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Isartor und Ostbahnhof ↔ Johanneskirchen</p><p>❌ <strong>Einschränkungen: </strong>Kein S-Bahn-Verkehr</p><p><strong>S 1:</strong></p><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Hauptbahnhof Gl. 27-35, ohne Halt an der Hackerbrücke</li><li>Zwischen Moosach und Freising finden gleichzeitig Bauarbeiten statt. Bitte beachten Sie die gesonderten Informationen.</li></ul><p><strong>S 2:</strong></p><ul><li>Züge in/aus Richtung Erding beginnen/enden am Ostbahnhof Gl. 6-13 und fahren von/bis Riem ohne Halt.</li><li>Züge in/aus Richtung Petershausen/Altomünster beginnen/enden am Isartor.</li></ul><p><strong>S 3:</strong></p><ul><li>Züge in/aus Richtung Mammendorf beginnen/enden am Isartor.</li><li>Züge in/aus Richtung Holzkirchen beginnen/enden in Giesing. Benutzen Sie bitte ab Giesing die anderen Verkehrsmittel des MVV.</li></ul><p><strong>S 4:</strong></p><ul><li>Züge in/aus Richtung Geltendorf beginnen/enden in Pasing.</li><li>Züge in/aus Richtung Trudering fallen zwischen Pasing und Trudering aus. Benutzen Sie bitte die anderen Verkehrsmittel des MVV.</li></ul><p><strong>S 5:</strong></p><ul><li>Züge in/aus Richtung Kreuzstraße beginnen/enden in Giesing. Benutzen Sie bitte ab Giesing die anderen Verkehrsmittel des MVV.</li></ul><p><strong>S 6:</strong></p><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering. Benutzen Sie bitte ab Trudering die anderen Verkehrsmittel des MVV.</li><li>Züge in/aus Richtung Tutzing beginnen/enden am Heimeranplatz Gleis 11.</li></ul><p><strong>S 8:</strong></p><ul><li>Züge in/aus Richtung Herrsching beginnen/enden in Pasing.</li><li>Züge in/aus Richtung Flughafen/Airport beginnen/enden in Johanneskirchen. Es besteht Ersatzverkehr mit Bussen zwischen Ostbahnhof und Johanneskirchen.</li><li>Züge der S8 fallen zwischen Ostbahnhof und Pasing aus.</li></ul><p>Die S-Bahn-Stationen Berg am Laim, Leuchtenbergring und St. Martin-Straße werden während der Baustelle nicht angefahren. Bitte benutzen Sie die anderen Verkehrsmittel des MVV.</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen zwischen Ostbahnhof ↔ Isartor und Ostbahnhof ↔ Johanneskirchen</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen</strong>:</p><p>Für Ersatzverkehr Ostbahnhof ↔ Isartor:</p><ul><li>Ostbahnhof: Busbahnhof</li><li>Rosenheimer Platz: Rosenheimer Straße, beidseitig</li><li>Isartor: Zweibrückenstraße, 🚏132</li></ul><p>Für Ersatzverkehr Ostbahnhof ↔ Johanneskirchen:</p><ul><li>Ostbahnhof: Friedenstraße</li><li>Leuchtenbergring: Ampfingstraße, beidseitig 🚏59</li><li>Daglfing: Ostpreußenstraße, beidseitig 🚏183 Posener Platz</li><li>Englschalking: Freischützstraße/Ostpreußenstraße</li><li>Johanneskirchen: Freischützstraße 🚏154</li></ul><p>ℹ️&nbsp;<strong>Grund: </strong>Stellwerksarbeiten auf der Stammstrecke</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
-      "durationBegin": "10.12.2026",
-      "durationEnd": "11.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/cbd1eb8f-962a-47e9-b94b-c8ec0a712898",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/6929c38c-6d03-4373-9f9a-b6e40993c927st%25C3%25B6rungskarte_20261202-103733.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/6929c38c-6d03-4373-9f9a-b6e40993c927st%25C3%25B6rungskarte_20261202-103733.png",
-          "info": "",
-          "alt": "Störungskarte 02.12.2026 10:37:33",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/b4c5c541-151c-44c0-a47f-1708e0586a58Fahrplan%2BErsatzverkehr%2BOstbahnhof%2B%25E2%2586%2594%2BIsartor%2BS%2B1-S%2B8%2B10.12-11.12..pdf",
-          "label": "Fahrplan Ersatzverkehr Ostbahnhof ↔ Isartor S 1-S 8 10.12-11.12..pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/cf12e633-9e2f-479a-aebb-3fe8ad8ffc72Linienplan%2B10.-11.12.26.pdf",
-          "label": "Linienplan 10.-11.12.26.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 4",
-          "filterName": "S 4 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "02.12.2026 12:11",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/96bb1d2d-4032-4d3d-8ddb-79ccfc11a918",
-      "magnoliaPath": "/aktuell/bayern/no_service_construction25"
     },
     {
       "id": "eb9627ce-3268-4e2d-8105-e80c90da3b22",
@@ -2392,49 +2367,49 @@
       "magnoliaPath": "/aktuell/mitte/massive_impairment_technical_problem_railway_section1"
     },
     {
-      "id": "a6f46fb2-6a40-4c93-b9e6-0dcb0ebd3fcd",
-      "disruptionId": "f1c30d3d-a4b5-4acc-b870-c22b49a8cf8a",
+      "id": "19c7576d-bb40-4454-81b2-41fb21684aaf",
+      "disruptionId": "62f7fe80-1cad-477e-8b2c-f6a480b4f2d2",
       "author": "S_BAHN_MUC",
       "cause": {
         "category": "technical_problem_railway_section",
         "label": "Reparatur an einem Signal"
       },
-      "headline": "S 2 Allach ↔ Dachau Bahnhof: Reparatur an einem Signal",
-      "summary": "Auf der S2 ist im Streckenabschnitt Dachau - Allach nur sehr eingeschränkter S-Bahnverkehr möglich. Derzeit fährt die S-Bahn im 40-Minuten-Takt bis Betriebsschluss ca. 2:00 Uhr. ",
-      "text": "<p>Fahrgäste benutzen alternativ den bestehenden Ersatzverkehr mit Bussen.</p><p><strong>Bitte beachten sie den Laufweg der Ersatzverkehrsbusse:</strong></p><ul><li><ul><li><strong>Dachau Bahnhof:</strong> (Frühlingstraße) (Linie 172)</li><li><strong>Karlsfeld</strong>: Haltestelle Karlsfelder Straße (Dachauer Straße) (Linien 172/706/710</li><li><strong>Moosach</strong>: Richtung Dachau Busbahnhof Memminger Platz (Halteposition 9); Richtung Allach Untermenzinger Straße (Höhe Hotel Ludwig)</li><li><strong>Untermenzing</strong>: (Von-Kahr-Straße) (Linien 164/165/X80)</li><li><strong>Haltestelle Friedhof Untermenzing</strong> (Eversbuschstraße) (Linien 160/165)</li><li><strong>Allach Bahnhof</strong>: (Busbahnhof Oertelplatz, Halteposition 1) (Linie 165)</li></ul></li></ul><p>Zusätzlich bestehen folgende MVG-Alternativen:</p><ul><li><ul><li>Bus <strong>160 </strong>mit Halt in: <strong>Pasing </strong>↔ <strong>Allach ↔ Karlsfeld</strong></li><li>Bus <strong>710 </strong>mit Halt in: <strong>Moosach </strong>↔ <strong>Dachau</strong></li><li>Bus <strong>X80 </strong>mit Halt in: <strong>Moosach ↔ Untermenzing</strong></li></ul></li></ul><p>Der Grund hierfür ist eine Reparatur an einem Signal.</p>",
-      "durationBegin": "04.12.2026",
+      "headline": "S 2 Riem: Reparatur an einem Signal",
+      "summary": "Im Bereich Riem kommt es auf der Linie S2 zu Verspätungen von 15 bis 20 Minuten und vereinzelt vorzeitigen Zugwenden im Außenbereich.",
+      "text": "<p>Der Grund hierfür ist eine Reparatur an einem Signal.</p>",
+      "durationBegin": "05.12.2026",
       "durationEnd": "05.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/f1c30d3d-a4b5-4acc-b870-c22b49a8cf8a",
+      "mapHref": "https://karte.bahn.de/detail/62f7fe80-1cad-477e-8b2c-f6a480b4f2d2",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-04/e3fdf2d1-9614-41c8-947c-e4822caca044st%25C3%25B6rungskarte_20261204-185636.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-04/e3fdf2d1-9614-41c8-947c-e4822caca044st%25C3%25B6rungskarte_20261204-185636.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/ed3aa6ba-1a5f-4074-9b34-9aebe93848bast%25C3%25B6rungskarte_20261205-073342.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/ed3aa6ba-1a5f-4074-9b34-9aebe93848bast%25C3%25B6rungskarte_20261205-073342.png",
           "info": "",
-          "alt": "Störungskarte 04.12.2026 18:56:36",
+          "alt": "Störungskarte 05.12.2026 07:33:42",
           "openInNewTab": true
         }
       ],
       "downloads": [],
       "links": [],
       "properties": [
-        "REGIONAL"
+        "SBAHN"
       ],
       "states": [
         "BY"
       ],
       "lines": [
         {
-          "name": "RE/RB",
-          "filterName": "",
-          "property": "REGIONAL"
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
         }
       ],
-      "lastModified": "04.12.2026 21:51",
-      "expand": false,
+      "lastModified": "05.12.2026 07:39",
+      "expand": true,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/a6f46fb2-6a40-4c93-b9e6-0dcb0ebd3fcd",
-      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section27"
+      "detailPagePath": "/service/fahrplaene/19c7576d-bb40-4454-81b2-41fb21684aaf",
+      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section29"
     },
     {
       "id": "67677c8e-0929-4cae-877d-88b287669918",
@@ -2446,14 +2421,14 @@
       },
       "headline": "S 7 Hauptbahnhof ↔ Heimeranplatz: Reparatur an einer Weiche",
       "summary": "Zwischen Hauptbahnhof und Heimeranplatz kann es zu Verspätungen von 5 bis zu 10 Minuten kommen.",
-      "text": "<p><strong>Die S7 fährt heute am Hauptbahnhof von Gleis 31 </strong>(statt 36 ab)</p><p>Überprüfen sie zusätzlich für kurzfristige Änderungen ihre Verbindung kurz vor Abfahrt in den online Auskunftsmedien und beachten sie die Anzeigen und Durchsagen vor Ort.</p><p>Der Grund hierfür ist die Reparatur an einer Weiche.</p>",
+      "text": "<p><strong>NEU: Die S7 fährt heute am Hauptbahnhof von ‼️Gleis 32 </strong>(statt 36 ab). ‼️</p><p>Überprüfen sie zusätzlich für kurzfristige Änderungen ihre Verbindung kurz vor Abfahrt in den online Auskunftsmedien und beachten sie die Anzeigen und Durchsagen vor Ort.</p><p>Der Grund hierfür ist die Reparatur an einer Weiche.</p>",
       "durationBegin": "04.12.2026",
       "durationEnd": "05.12.2026",
       "mapHref": "https://karte.bahn.de/detail/a6bd86fd-b848-4c68-b95b-de4e0dd332ae",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-04/b9da1e88-a0d1-48e6-bfe1-d600615cf414st%25C3%25B6rungskarte_20261203-052419.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-04/b9da1e88-a0d1-48e6-bfe1-d600615cf414st%25C3%25B6rungskarte_20261203-052419.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/deaaacb3-3ce5-460e-84f2-205ba1aa5294st%25C3%25B6rungskarte_20261203-052419.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-05/deaaacb3-3ce5-460e-84f2-205ba1aa5294st%25C3%25B6rungskarte_20261203-052419.png",
           "info": "",
           "alt": "Störungskarte 03.12.2026 05:24:19",
           "openInNewTab": true
@@ -2474,7 +2449,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "04.12.2026 21:39",
+      "lastModified": "05.12.2026 05:47",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
