@@ -173,20 +173,20 @@
       "summary": "Für die Übersicht bitte die Meldung aufklappen:",
       "text": "<p></p><p>❌ Hauptbahnhof (S-Bahn) - Gleis 1 / 2 =&gt; Wiederinbetriebnahme voraussichtlich zum 18.12.2026.</p><p></p><p>❌ Hauptbahnhof (S-Bahn) - Gleis 3 / 4</p><p></p><p>❌ Rothenburgsort</p><p></p><p>❌ Neugraben - Gleis 2 / 3</p><p></p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
       "durationBegin": "02.10.2026",
-      "durationEnd": "11.12.2026",
+      "durationEnd": "18.12.2026",
       "mapHref": "https://karte.bahn.de/detail/4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
       "images": [],
       "downloads": [],
       "links": [
         {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
+          "href": "https://www.hvv.de/de/aufzuege",
+          "label": "Aufzugsplan des hvv",
           "info": "",
           "openInNewTab": true
         },
         {
-          "href": "https://www.hvv.de/de/aufzuege",
-          "label": "Aufzugsplan des hvv",
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
           "info": "",
           "openInNewTab": true
         }
@@ -242,10 +242,9 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "07.12.2026 13:56",
+      "lastModified": "09.12.2026 13:51",
       "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
     },
@@ -310,6 +309,82 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/e832109c-11f8-4e4a-b87f-1397f2a317a7",
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
+    },
+    {
+      "id": "9b5de879-6aa5-4daf-bd4e-433114c6aee5",
+      "disruptionId": "99f22043-0e08-4d51-bea2-d92572fd667c",
+      "author": "REGIO_NORD",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "Reparatur an einem Signal auf der Strecke zwischen Hamburg Hbf und Hamburg Sternschanze.",
+      "summary": "Aufgrund einer Reparatur an einem Signal zwischen Hamburg Hbf und Hamburg Sternschanze ist der Zugverkehr beeinträchtigt.",
+      "text": "<p>Betroffene Linien:</p><p></p><ul><li>RE 7 (Flensburg/Kiel Hbf – Hamburg Hbf): Züge verkehren zwischen Hamburg-Altona und Flensburg, sowie Hamburg-Altona und Kiel Hbf. Reisende zwischen Hamburg Hbf  und Hamburg-Altona nutzen bitte alternativ die Linien der S-Bahn-Hamburg S1, S3 und S7.</li><li>RE 70 (Kiel Hbf - Hamburg Hbf): Züge verkehren zwischen Hamburg-Altona und Kiel Hbf. Reisende zwischen Hamburg Hbf und Hamburg-Altona nutzen bitte alternativ die Linien der S-Bahn-Hamburg S1, S3 und S7.</li></ul><p>Bitte rechnen Sie mit einer Reisezeitverlängerung von bis zu 30 Minuten.</p><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0431 53440500.&nbsp;</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.</p>",
+      "durationBegin": "09.12.2026",
+      "durationEnd": "10.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/99f22043-0e08-4d51-bea2-d92572fd667c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-09/c337c57b-816d-4bc2-bd10-35db7b505d69st%25C3%25B6rungskarte_20261209-152928.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-09/c337c57b-816d-4bc2-bd10-35db7b505d69st%25C3%25B6rungskarte_20261209-152928.png",
+          "info": "",
+          "alt": "Störungskarte 09.12.2026 15:29:28",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/service/mobile/db-navigator",
+          "label": "DB Navigator",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://regional.bahn.de/regionen/schleswig-holstein/services/kontakt",
+          "label": "Regionaler Kundendialog Schleswig-Holstein",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahn.de/service/informationen-buchung/fahrgastrechte",
+          "label": "Fahrgastrechte",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HH",
+        "SH"
+      ],
+      "lines": [
+        {
+          "name": "RE 7",
+          "filterName": "RE 7",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 70",
+          "filterName": "RE 70",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "09.12.2026 15:40",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/9b5de879-6aa5-4daf-bd4e-433114c6aee5",
+      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section3"
     },
     {
       "id": "90efc271-e8cb-42ef-8915-4e660b327109",
@@ -471,6 +546,207 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "343a833f-3a18-4a91-9a11-830dc4ae141a",
+      "disruptionId": "01936706-d4ee-462e-b4cd-e7f5c7596325",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S1 am 10. Januar",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>10. Januar von 07:00 Uhr bis 19:15 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S1</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Leuchtenbergring</p><p>❌ <strong>Einschränkungen: </strong>Kein S-Bahn-Verkehr</p><p>↪️<strong>&nbsp;Alternative: </strong>Andere S-Bahn-Linien</p><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "10.01.2027",
+      "durationEnd": "10.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/01936706-d4ee-462e-b4cd-e7f5c7596325",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/0a72c531-1fad-4e56-bb96-70d6351640f4st%25C3%25B6rungskarte_20261209-164639.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/0a72c531-1fad-4e56-bb96-70d6351640f4st%25C3%25B6rungskarte_20261209-164639.png",
+          "info": "",
+          "alt": "Störungskarte 09.12.2026 16:46:39",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "09.12.2026 16:48",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/343a833f-3a18-4a91-9a11-830dc4ae141a",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction24"
+    },
+    {
+      "id": "9da292dd-d21c-4f56-be02-904571a6ce40",
+      "disruptionId": "c0100877-7a70-4d98-8e1d-fb2a15dbcc55",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S1 am 09. Januar",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>09. Januar von 07:00 Uhr bis 20:15 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S1</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Leuchtenbergring</p><p>❌ <strong>Einschränkungen: </strong>Kein S-Bahn-Verkehr</p><p>↪️<strong>&nbsp;Alternative: </strong>Andere S-Bahn-Linien</p><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "09.01.2027",
+      "durationEnd": "09.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/c0100877-7a70-4d98-8e1d-fb2a15dbcc55",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/e0c373fc-7d59-4ac1-9e26-c3da4e15e123st%25C3%25B6rungskarte_20261209-164251.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/e0c373fc-7d59-4ac1-9e26-c3da4e15e123st%25C3%25B6rungskarte_20261209-164251.png",
+          "info": "",
+          "alt": "Störungskarte 09.12.2026 16:42:51",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "09.12.2026 16:45",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/9da292dd-d21c-4f56-be02-904571a6ce40",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction23"
+    },
+    {
+      "id": "b5f47ca9-fdec-43b4-8886-6910b5a2d153",
+      "disruptionId": "0ee26c2d-5178-42d0-ad28-28d35e4a595c",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S1 in der Nacht vom 17. Dezember auf 18. Dezember",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>17. Dezember auf 18. Dezember von 22:10 Uhr bis 04:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S1</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Leuchtenbergring</p><p>❌ <strong>Einschränkungen: </strong>Kein S-Bahn-Verkehr</p><p>↪️<strong>&nbsp;Alternative: </strong>Andere S-Bahn-Linien</p><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring</p><p>Hinweis: Auf der Linie S8 in Richtung Flughafen besteht Ersatzverkehr zwischen Ostbahnhof und Johanneskirchen.&nbsp;</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "17.12.2026",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0ee26c2d-5178-42d0-ad28-28d35e4a595c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/35df7205-025b-4bcd-a853-fac06bc00734st%25C3%25B6rungskarte_20261209-163146.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/35df7205-025b-4bcd-a853-fac06bc00734st%25C3%25B6rungskarte_20261209-163146.png",
+          "info": "",
+          "alt": "Störungskarte 09.12.2026 16:31:46",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "09.12.2026 16:38",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/b5f47ca9-fdec-43b4-8886-6910b5a2d153",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction22"
+    },
+    {
+      "id": "608418f0-c63e-4a55-a9ce-4cfd5123ecdb",
+      "disruptionId": "b229aae0-f3ce-42ee-b769-74d4a3bb2fe1",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die Stammstrecke in der Nacht vom 08. März auf 09. März",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>08. März auf 09. März von 21:20 Uhr bis 04:40 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> Stammstrecke</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Ostbahnhof/Riem/Giesing/Trudering</p><p>❌ <strong>Einschränkungen:</strong></p><p><strong>S1:</strong></p><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Hauptbahnhof Gl. 27-35 (kein Halt an der Hackerbrücke)</li></ul><p><strong>S2:</strong></p><ul><li>Züge in/aus Richtung Erding beginnen/enden am Ostbahnhof und fahren von/bis Riem ohne Halt</li><li>Züge in/aus Richtung Petershausen/Altomünster beginnen/enden am Isartor</li></ul><p><strong>S3:</strong></p><ul><li>Züge in/aus Richtung Holzkirchen beginnen/enden in Giesing. Bitte nutzen Sie ab Giesing die anderen Verkehrsmittel des MVV.</li><li>Züge in/aus Richtung Mammendorf beginnen/enden in Pasing</li></ul><p><strong>S4:</strong></p><ul><li>Züge in/aus Trudering fallen zwischen Trudering und Pasing aus. Bitte nutzen Sie die anderen Verkehrsmittel des MVV oder den Ersatzverkehr zwischen Ostbahnhof und Trudering.</li><li>Züge in/aus Richtung Geltendorf beginnen/enden am Hauptbahnhof Gleis 27-35 und fahren von/bis Pasing ohne Halt</li></ul><p><strong>S5:</strong></p><ul><li>Züge in/aus Richtung Kreuzstraße beginnen/enden in Giesing. Bitte nutzen Sie ab Giesing die anderen Verkehrsmittel des MVV.</li><li>Züge in/aus Richtung Pasing fallen zwischen Giesing und Pasing aus</li></ul><p><strong>S6/S8:</strong></p><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering. Es besteht Ersatzverkehr mit Bussen zwischen Trudering und Ostbahnhof.</li><li>Züge in/aus Richtung Herrsching beginnen/enden in Pasing.</li><li>Züge aus Richtung Tutzing fahren zum Flughafen</li><li>Züge aus Richtung Flughafen fahren nach Tutzing</li><li>Bitte beachten Sie, dass gleichzeitig Bauarbeiten zwischen Starnberg und Tutzing mit 40-Minuten-Takt stattfinden.</li></ul><p><strong>S7:</strong></p><ul><li>Züge in/aus Richtung Wolfratshausen fahren planmäßig zwischen Hauptbahnhof und Wolfratshausen</li></ul><p>Die S-Bahn-Stationen Berg am Laim und St.-Martin-Straße werden während der Baustelle nicht von S-Bahnen angefahren. Bitte nutzen Sie die anderen Verkehrsmittel des MVV. Für Fahrten von/nach Berg am Laim steht außerdem der Ersatzverkehr der S4/S6 zur Verfügung.</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen</strong>:</p><p>Ostbahnhof: Friedenstraße</p><p>Leuchtenbergring: Ampfingstraße, beidseitig 🚉59</p><p>Berg am Laim: Baumkirchner Straße, beidseitig 🚉187/190/191</p><p>Trudering: Busbahnhof</p><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Ostbahnhof/Leuchtenbergring</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "08.03.2027",
+      "durationEnd": "09.03.2027",
+      "mapHref": "https://karte.bahn.de/detail/b229aae0-f3ce-42ee-b769-74d4a3bb2fe1",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/82c1c24d-66e9-4cdd-be44-739d61b759d0st%25C3%25B6rungskarte_20261209-161555.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/82c1c24d-66e9-4cdd-be44-739d61b759d0st%25C3%25B6rungskarte_20261209-161555.png",
+          "info": "",
+          "alt": "Störungskarte 09.12.2026 16:15:55",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "09.12.2026 16:25",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/608418f0-c63e-4a55-a9ce-4cfd5123ecdb",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction21"
     },
     {
       "id": "1deee8cc-4881-4a3a-9d39-801a27b672a2",
@@ -2017,6 +2293,49 @@
       "magnoliaPath": "/aktuell/mitte/massive_impairment_technical_problem_railway_section1"
     },
     {
+      "id": "3008ae79-2375-4b53-a089-0f9afc6b94eb",
+      "disruptionId": "4ad20363-369d-4bdf-9a8b-4b7ad5abb72a",
+      "author": "FERNVERKEHR_AG",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Weiche"
+      },
+      "headline": "Beeinträchtigungen zwischen Düsseldorf und Köln",
+      "summary": "Aufgrund einer technischen Störung an der Strecke zwischen Düsseldorf und Köln kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Züge von Düsseldorf Richtung Köln verspäten sich dadurch um etwa 10 - 15 Minuten.",
+      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>Alle Züge von Düsseldorf Richtung Köln</li></ul><p>Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf&nbsp;bahn.de, im&nbsp;DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
+      "durationBegin": "10.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4ad20363-369d-4bdf-9a8b-4b7ad5abb72a",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-10/71fab896-832e-4a26-8e05-e3285dc59010st%25C3%25B6rungskarte_20261210-015028.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-10/71fab896-832e-4a26-8e05-e3285dc59010st%25C3%25B6rungskarte_20261210-015028.png",
+          "info": "",
+          "alt": "Störungskarte 10.12.2026 01:50:28",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "NW"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "10.12.2026 01:52",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/3008ae79-2375-4b53-a089-0f9afc6b94eb",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section1"
+    },
+    {
       "id": "5d4e213e-219c-4798-ae1f-61af43cfb5e1",
       "disruptionId": "8aa04c4b-5503-4a17-aebf-0d7f20e3e6a6",
       "author": "REGIO_SUEDOST",
@@ -2690,6 +3009,55 @@
       "magnoliaPath": "/aktuell/suedost/stop_moved_construction"
     },
     {
+      "id": "02bc8974-92da-4ca9-80e8-3d6c42e53a8d",
+      "disruptionId": "a29f8a07-bc70-436e-af5b-b5ee83dbb7d4",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S 4, S 20 bis 13. Dezember, ab Fahrplanwechsel im Jahresfahrplan",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum:</strong> Durchgehend bis 13. Dezember, ab Fahrplanwechsel im Jahresfahrplan</p><p><strong>🚈</strong> <strong>Linie:</strong> S 4, S 20</p><p>🚧 <strong>Streckenabschnitt:</strong> Geltendorf ↔ Pasing</p><p>❌ <strong>Einschränkungen: </strong>Fahrplananpassungen</p><p>Einmal pro Stunde wenden die Züge der&nbsp;<strong>S 4</strong>&nbsp;vorzeitig in Buchenau statt in Geltendorf, dafür fahren die bisher in Grafrath wendenden Züge weiter bis Geltendorf. Für Fahrgäste zwischen Buchenau und Geltendorf verschieben sich dadurch die Abfahrtszeiten um bis zu 20 Minuten. Die Zusatzfahrten in der Hauptverkehrszeit zwischen Geltendorf und Buchenau sowie die Verstärkerfahrten der&nbsp;<strong>S 20</strong>&nbsp;zwischen Geltendorf und Pasing müssen wegen geänderter Fahrzeit des Regional- und Fernverkehrs entfallen. Damit gilt von morgens bis abends einheitlich der gleiche Fahrplan ohne Zusatzfahrten in der Hauptverkehrszeit. Auch im Regional- und Fernverkehr gibt es Anpassungen.</p><p>ℹ️&nbsp;<strong>Grund: </strong>Mehrere Langsamfahrstellen</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
+      "durationBegin": "01.12.2026",
+      "durationEnd": "13.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/a29f8a07-bc70-436e-af5b-b5ee83dbb7d4",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.deutschebahn.com/de/presse/presse-regional/pr-muenchen-de/aktuell/presseinformationen/Fahrplanwechsel-Das-bringt-2027-fuer-Fahrgaeste-der-S-Bahn-Muenchen--14108786",
+          "label": "Fahrplanwechsel: Das bringt 2027 für Fahrgäste der S-Bahn München",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 20",
+          "filterName": "S 20 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "09.12.2026 17:28",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/02bc8974-92da-4ca9-80e8-3d6c42e53a8d",
+      "magnoliaPath": "/aktuell/bayern/modified_service_construction0"
+    },
+    {
       "id": "d3bf6b90-6c35-414a-944a-c9b37a1a83cc",
       "disruptionId": "5364d786-1c9c-4651-91ba-1481e98cf894",
       "author": "S_BAHN_MUC",
@@ -2697,7 +3065,7 @@
         "category": "construction",
         "label": "Bauarbeiten"
       },
-      "headline": "Baustelleninformation für die S 2 vom an den Sonntagen, 17. Januar  bis 24. Januar 2027",
+      "headline": "Baustelleninformation für die S 2 vom an den Sonntagen, 17. Januar  und 24. Januar 2027",
       "summary": "Es kommt zu folgenden Einschränkungen:",
       "text": "<p>📅 <strong>Zeitraum: </strong>an den Sonntagen, 17. Januar  bis 24. Januar 2027, jeweils von 06:30 Uhr bis 19:20 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 2</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Riem</p><p>❌ <strong>Einschränkungen: </strong>Gleisänderung</p><p><strong>Fahrplanänderungen:</strong></p><p><strong>&nbsp;S 2:</strong></p><ul><li><strong>Züge </strong>fahren am <strong>Leuchtenbergring </strong>in beide Richtungen jeweils vom <strong>Gleis 4 </strong>ab.</li></ul><p>ℹ️&nbsp;<strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring.</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
       "durationBegin": "17.01.2027",
@@ -2705,8 +3073,8 @@
       "mapHref": "https://karte.bahn.de/detail/5364d786-1c9c-4651-91ba-1481e98cf894",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/a751f23c-c2d6-4660-86c0-454018ae458dst%25C3%25B6rungskarte_20261209-115928.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/a751f23c-c2d6-4660-86c0-454018ae458dst%25C3%25B6rungskarte_20261209-115928.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/ee6a761c-5962-4937-9389-e606175745e5st%25C3%25B6rungskarte_20261209-115928.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/ee6a761c-5962-4937-9389-e606175745e5st%25C3%25B6rungskarte_20261209-115928.png",
           "info": "",
           "alt": "Störungskarte 09.12.2026 11:59:28",
           "openInNewTab": true
@@ -2727,7 +3095,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "09.12.2026 12:18",
+      "lastModified": "09.12.2026 13:14",
       "expand": false,
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/d3bf6b90-6c35-414a-944a-c9b37a1a83cc",
@@ -2922,47 +3290,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/25b7c9f0-eef8-491c-a0aa-28c237de31dc",
       "magnoliaPath": "/aktuell/bayern/modified_service_construction3"
-    },
-    {
-      "id": "02bc8974-92da-4ca9-80e8-3d6c42e53a8d",
-      "disruptionId": "a29f8a07-bc70-436e-af5b-b5ee83dbb7d4",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S 4, S 20 bis 13. Dezember, ab Fahrplanwechsel im Jahresfahrplan",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum:</strong> Durchgehend bis 13. Dezember, ab Fahrplanwechsel im Jahresfahrplan</p><p><strong>🚈</strong> <strong>Linie:</strong> S 4, S 20</p><p>🚧 <strong>Streckenabschnitt:</strong> Geltendorf ↔ Pasing</p><p>❌ <strong>Einschränkungen: </strong>Fahrplananpassungen</p><p>Einmal pro Stunde wenden die Züge der&nbsp;<strong>S 4</strong>&nbsp;vorzeitig in Buchenau statt in Geltendorf, dafür fahren die bisher in Grafrath wendenden Züge weiter bis Geltendorf. Für Fahrgäste zwischen Buchenau und Geltendorf verschieben sich dadurch die Abfahrtszeiten um bis zu 20 Minuten. Die Zusatzfahrten in der Hauptverkehrszeit zwischen Geltendorf und Buchenau sowie die Verstärkerfahrten der&nbsp;<strong>S 20</strong>&nbsp;zwischen Geltendorf und Pasing müssen wegen geänderter Fahrzeit des Regional- und Fernverkehrs entfallen. Damit gilt von morgens bis abends einheitlich der gleiche Fahrplan ohne Zusatzfahrten in der Hauptverkehrszeit. Auch im Regional- und Fernverkehr gibt es Anpassungen.</p><p>ℹ️&nbsp;<strong>Grund: </strong>Mehrere Langsamfahrstellen</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
-      "durationBegin": "01.12.2026",
-      "durationEnd": "13.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/a29f8a07-bc70-436e-af5b-b5ee83dbb7d4",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 20",
-          "filterName": "S 20 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 4",
-          "filterName": "S 4 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.12.2026 18:12",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/02bc8974-92da-4ca9-80e8-3d6c42e53a8d",
-      "magnoliaPath": "/aktuell/bayern/modified_service_construction0"
     },
     {
       "id": "eccba712-198d-428c-8c18-86af11d94428",
@@ -3214,102 +3541,6 @@
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section0"
     },
     {
-      "id": "041023fd-3c68-4e5d-b000-57b480abd820",
-      "disruptionId": "24d8f710-6556-40f3-af21-f09d46ede5f1",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "Endmeldung: S 1 Neufahrn ↔ Freising",
-      "summary": "Die Züge können wieder zwischen Neufahrn und Freising fahren.",
-      "text": "<p><strong>Erste wieder auf dem Regelweg verkehrende S-Bahnen sind:</strong></p><ul><li>S 1 Abfahrt  Leuchtenbergring 11:13 Uhr → Ankunft Freising 12:04 Uhr</li><li>S 1 Abfahrt Leuchtenbergring 11:31 Uhr → Ankunft Freising 12:29 Uhr</li></ul><p></p><p>Der Ersatzverkehr mit Bussen wird 12:55 Uhr eingestellt.</p><p>Es kommt zu keinen Beeinträchtigungen mehr.</p><p>Die Reparatur an der Strecke wurde beendet.</p>",
-      "durationBegin": "09.12.2026",
-      "durationEnd": "09.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/24d8f710-6556-40f3-af21-f09d46ede5f1",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/922815ef-799e-40f7-954c-b8c56c28134ast%25C3%25B6rungskarte_20261209-122232.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/922815ef-799e-40f7-954c-b8c56c28134ast%25C3%25B6rungskarte_20261209-122232.png",
-          "info": "",
-          "alt": "Störungskarte 09.12.2026 12:22:32",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/c1fe0d65-4969-4fba-be32-ebb4f7c1362fst%25C3%25B6rungskarte_20261209-114413.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-09/c1fe0d65-4969-4fba-be32-ebb4f7c1362fst%25C3%25B6rungskarte_20261209-114413.png",
-          "info": "",
-          "alt": "Störungskarte 09.12.2026 11:44:13",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "09.12.2026 12:24",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/041023fd-3c68-4e5d-b000-57b480abd820",
-      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section6"
-    },
-    {
-      "id": "c4b562d8-47c7-4f4e-8ef1-58f26b7f6f95",
-      "disruptionId": "686eb4f9-4c86-43a1-b1e0-a0e9da305034",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S 2 in der Nacht vom Mittwoch, 9. Dezember auf Donnerstag, 10. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>Mittwoch, 9. Dezember auf Donnerstag, 10. Dezember 2026 von 1:30 Uhr bis 2 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 2</p><p>🚧 <strong>Streckenabschnitt:</strong> Hirschgarten ↔ Dachau</p><p>❌ <strong>Einschränkungen: </strong>mit voraussichtlich 5 Minuten Verspätung und Gleisänderung zwischen Hirschgarten und Dachau in Richtung Petershausen</p><p><strong>Änderung im Fahrplan:</strong></p><ul><li>Der<strong> Zug Abfahrt um 1:33 Uhr </strong>am <strong>Hirschgarten </strong>Richtung <strong>Petershausen </strong>erhält im Fahrtverlauf voraussichtlich <strong>5 Minuten Verspätung </strong>und <strong>fährt </strong>zwischen <strong>Hirschgarten </strong>und <strong>Dachau </strong>vom Gleis der <strong>Gegenrichtung ab</strong>. Bitte beachten Sie die Anzeigen und Ansagen am Bahnsteig.</li></ul><p></p><p>ℹ️&nbsp;<strong>Grund: </strong>Gleisbauarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
-      "durationBegin": "09.12.2026",
-      "durationEnd": "10.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/686eb4f9-4c86-43a1-b1e0-a0e9da305034",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/aa1e4027-abeb-4dbe-9e1a-20286f07caf6st%25C3%25B6rungskarte_20261201-230523.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/aa1e4027-abeb-4dbe-9e1a-20286f07caf6st%25C3%25B6rungskarte_20261201-230523.png",
-          "info": "",
-          "alt": "Störungskarte 01.12.2026 23:05:23",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "02.12.2026 22:29",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/c4b562d8-47c7-4f4e-8ef1-58f26b7f6f95",
-      "magnoliaPath": "/aktuell/bayern/significant_delays_construction0"
-    },
-    {
       "id": "51c493dd-5cf6-4689-9de3-9f24aabc98a3",
       "disruptionId": "95bb62bf-cb2b-478c-bcb4-32bbce3e6dc7",
       "author": "DEUTSCHE_BAHN",
@@ -3366,7 +3597,20 @@
       "mapHref": "https://karte.bahn.de/detail/7b131b0d-1a09-44de-aca9-df50987d5e5f",
       "images": [],
       "downloads": [],
-      "links": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/aufzuege",
+          "label": "Aufzugsplan des hvv",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
       "properties": [
         "SBAHN"
       ],
@@ -3400,7 +3644,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "06.12.2026 10:41",
+      "lastModified": "09.12.2026 14:52",
       "expand": true,
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/e7fe64a5-82e8-43a5-9790-eb9aba825c43",
