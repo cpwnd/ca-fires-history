@@ -2,242 +2,6 @@
   "topDisruptions": [],
   "disruptions": [
     {
-      "id": "975710bc-3e27-4036-8e92-c11179a5efcf",
-      "disruptionId": "829ed87b-229f-40f9-a06a-0a575737d9e2",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Ersatzverkehr entfällt auf der Linie RB 23 ab dem 21.12.2026",
-      "summary": "Aufgrund der Wiederaufnahme des Zugverkehrs entfallen die Fahrten des Ersatzverkehrs auf der Linie RB 23 ab dem 21.12.2026.",
-      "text": "<p>Bitte nutzen Sie den Zug.</p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "24.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/829ed87b-229f-40f9-a06a-0a575737d9e2",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW",
-        "BY",
-        "BE",
-        "BB",
-        "HB",
-        "HH",
-        "HE",
-        "MV",
-        "NI",
-        "NW",
-        "RP",
-        "SL",
-        "SN",
-        "ST",
-        "SH",
-        "TH"
-      ],
-      "lines": [
-        {
-          "name": "Bus RB23",
-          "filterName": "Bus RB23",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 12:09",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/975710bc-3e27-4036-8e92-c11179a5efcf",
-      "magnoliaPath": "/aktuell/reduced_service_construction"
-    },
-    {
-      "id": "38e7baeb-333e-4ad1-b663-1593202ae253",
-      "disruptionId": "339b81c2-6cea-48ff-b7b8-4ef65795aa60",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Bauarbeiten am Halt Mieste Bahnhof Gardelegen",
-      "summary": "Aufgrund von Bauarbeiten wurde der Halt Mieste Bahnhof Gardelegen verlegt",
-      "text": "<p>Er befindet sich </p><p><strong>Betroffene Linie(n):</strong> BusRB35</p><p><strong>Betroffene Station(en):</strong> Mieste Bahnhof Gardelegen</p><p><strong>Alternative: </strong></p><p>Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien.</p><p></p><p>Mehr Informationen zu diesem Ersatzverkehr sowie eine Karte mit den Echtzeitpositionen der Busse finden Sie auf der Seite zum Ersatzverkehr der Generalsanierung.</p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "30.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/339b81c2-6cea-48ff-b7b8-4ef65795aa60",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://karte.bahn.de/detail/339b81c2-6cea-48ff-b7b8-4ef65795aa60",
-          "label": "Zur Störungskarte",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW",
-        "BY",
-        "BE",
-        "BB",
-        "HB",
-        "HH",
-        "HE",
-        "MV",
-        "NI",
-        "NW",
-        "RP",
-        "SL",
-        "SN",
-        "ST",
-        "SH",
-        "TH"
-      ],
-      "lines": [
-        {
-          "name": "Bus RB35",
-          "filterName": "Bus RB35",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 12:27",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/38e7baeb-333e-4ad1-b663-1593202ae253",
-      "magnoliaPath": "/aktuell/modified_service_construction1"
-    },
-    {
-      "id": "a6846136-e08d-4648-b5e8-342f1174860a",
-      "disruptionId": "8dab17b1-023b-4d8b-9b4e-3ede524c9113",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Ersatzverkehr entfällt auf den Linien RE8, RE8S, RE8X, 927, RB27 und 901 ab dem 17.12.2026",
-      "summary": "Aufgrund der Wiederaufnahme des Zugverkehrs entfallen die Fahrten des Ersatzverkehrs auf den Linien RE8, RE8S, RE8X, 927, RB27 und 901 ab dem 17.12.2026.",
-      "text": "<p>Bitte nutzen Sie den Zug.</p>",
-      "durationBegin": "17.12.2026",
-      "durationEnd": "24.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/8dab17b1-023b-4d8b-9b4e-3ede524c9113",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW",
-        "BY",
-        "BE",
-        "BB",
-        "HB",
-        "HH",
-        "HE",
-        "MV",
-        "NI",
-        "NW",
-        "RP",
-        "SL",
-        "SN",
-        "ST",
-        "SH",
-        "TH"
-      ],
-      "lines": [
-        {
-          "name": "Bus 901",
-          "filterName": "Bus 901",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus 927",
-          "filterName": "Bus 927",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus RB27",
-          "filterName": "Bus RB27",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus RE8",
-          "filterName": "Bus RE8",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus RE8S",
-          "filterName": "Bus RE8S",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus RE8X",
-          "filterName": "Bus RE8X",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 12:10",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/a6846136-e08d-4648-b5e8-342f1174860a",
-      "magnoliaPath": "/aktuell/modified_service_construction0"
-    },
-    {
-      "id": "29280d4c-b39c-489b-83cc-ad1785c143c6",
-      "disruptionId": "38d87907-3c77-403f-a802-d0e1edad51fc",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "unknown_cause",
-        "label": "Unbekannte Ursache"
-      },
-      "headline": "Testmeldung für Barrierefreiheitstest vom 14.12. bis 28.12.",
-      "summary": "Diese Meldung wird ausschließlich zu Testzwecken im Rahmen der Barrierefreiheitsprüfung der Webseite angezeigt. Sie enthält keine echten Informationen und ist nicht als aktuelle Verkehrsmeldung zu verstehen.",
-      "text": "<p>Diese Meldung bitte nicht berücksichtigen .</p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "27.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/38d87907-3c77-403f-a802-d0e1edad51fc",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW",
-        "BY",
-        "BE",
-        "BB",
-        "HB",
-        "HH",
-        "HE",
-        "MV",
-        "NI",
-        "NW",
-        "RP",
-        "SL",
-        "SN",
-        "ST",
-        "SH",
-        "TH"
-      ],
-      "lines": [
-        {
-          "name": "Bus X1",
-          "filterName": "Bus X1",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 08:39",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/29280d4c-b39c-489b-83cc-ad1785c143c6",
-      "magnoliaPath": "/aktuell/unknown_effect_unknown_cause"
-    },
-    {
       "id": "a0dfee68-071c-45ee-b6e1-a417ed46089f",
       "disruptionId": "493b1167-9762-49df-a8f3-35b7dabe487e",
       "author": "FERNVERKEHR_AG",
@@ -283,144 +47,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a0dfee68-071c-45ee-b6e1-a417ed46089f",
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
-    },
-    {
-      "id": "a17008d9-9f9e-48ef-840b-72b98f448a3b",
-      "disruptionId": "6fe17506-9ea8-4244-a4a8-c2480c0d9188",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "unknown_cause",
-        "label": "Unbekannte Ursache"
-      },
-      "headline": "RE3: Information ",
-      "summary": "In RE3325, RE3306, RE3311 und RE3342 der Linie RE3 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges und ohne 1. Klasseabteil. Bitte informieren Sie sich an den Stationsanzeigern. ",
-      "text": "<p></p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/6fe17506-9ea8-4244-a4a8-c2480c0d9188",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RE 3",
-          "filterName": "RE 3",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "15.12.2026 05:07",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/a17008d9-9f9e-48ef-840b-72b98f448a3b",
-      "magnoliaPath": "/aktuell/nordost/modified_service_unknown_cause2"
-    },
-    {
-      "id": "4f09af50-5081-41d3-862d-ec69ae54f7d7",
-      "disruptionId": "c3b9f15e-7425-4772-b4c9-4fd8e5983432",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "unknown_cause",
-        "label": "Unbekannte Ursache"
-      },
-      "headline": "RE5: Information ",
-      "summary": "In RE3502, RE3507, RE3508, RE3513, RE3514, RE3519 und RE4368 der Linie RE5 rollstuhlgerechte Toilette nicht nutzbar. Grund: Störung.",
-      "text": "<p></p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/c3b9f15e-7425-4772-b4c9-4fd8e5983432",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RE 5",
-          "filterName": "RE 5",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "15.12.2026 05:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/4f09af50-5081-41d3-862d-ec69ae54f7d7",
-      "magnoliaPath": "/aktuell/nordost/modified_service_unknown_cause1"
-    },
-    {
-      "id": "1c2ed39c-9645-4e32-9a4a-6b63c6af81ec",
-      "disruptionId": "9d540044-80a5-4dcd-9c00-ebb5575fd881",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "unknown_cause",
-        "label": "Unbekannte Ursache"
-      },
-      "headline": "RE3: Information ",
-      "summary": "In RE3329, RE3310 und RE3315 der Linie RE3 rollstuhlgerechter Einstieg und 1. Klasseabteil heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
-      "text": "<p></p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/9d540044-80a5-4dcd-9c00-ebb5575fd881",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RE 3",
-          "filterName": "RE 3",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "15.12.2026 04:56",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/1c2ed39c-9645-4e32-9a4a-6b63c6af81ec",
-      "magnoliaPath": "/aktuell/nordost/modified_service_unknown_cause0"
     },
     {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
@@ -505,44 +131,6 @@
       "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
     },
     {
-      "id": "dc2378e2-845c-45d7-98b5-6c30c4869c91",
-      "disruptionId": "147c821a-ea2c-43a4-9734-a71bba87eb3c",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "other_cause",
-        "label": "Sonstiges"
-      },
-      "headline": "BusRE4: Information.",
-      "summary": "Bitte beachten Sie die neue Abfahrtszeit des Bus RE4 ab Grevesmühlen Bahnhof 22.57 Uhr (alt: 22.35 Uhr) sowie 23:57 (alt: 23:35 Uhr). Fährt mit +22 Minuten. Neue Ankunftszeit an Lübeck Hbf/ZOB ist 0.15 Uhr sowie 01:15 Uhr.",
-      "text": "<p></p>",
-      "durationBegin": "18.01.2027",
-      "durationEnd": "19.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/147c821a-ea2c-43a4-9734-a71bba87eb3c",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "Bus RE4",
-          "filterName": "Bus RE4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 10:33",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/dc2378e2-845c-45d7-98b5-6c30c4869c91",
-      "magnoliaPath": "/aktuell/nordost/other_effect_other_cause"
-    },
-    {
       "id": "e832109c-11f8-4e4a-b87f-1397f2a317a7",
       "disruptionId": "d9b29daf-c95b-40bd-9c33-4ca75abd6992",
       "author": "REGIO_NORD",
@@ -605,145 +193,6 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "8fdb35a0-d4d2-405f-aced-203b369b19bd",
-      "disruptionId": "82c225d5-a3fb-48f8-ae0f-0f752ab38af6",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "Derzeit Verspätungen auf der S2.",
-      "summary": "Auf der S2  kommt es derzeit zu Verspätungen. Grund: Signalstörung.",
-      "text": "<p></p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/82c225d5-a3fb-48f8-ae0f-0f752ab38af6",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
-          "label": "Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH",
-        "SH"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "15.12.2026 06:36",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/8fdb35a0-d4d2-405f-aced-203b369b19bd",
-      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section0"
-    },
-    {
-      "id": "0aef5c6b-6816-41fc-865f-9aeca47059cc",
-      "disruptionId": "6b166290-a409-43c0-b238-9214dadb2598",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Weiche"
-      },
-      "headline": "RE10 und RE11: Information ",
-      "summary": "Die Züge der Linien RE10/RE11 beginnen und enden am 15.12.2026 im Zeitraum von ca. 07:00-17:00 Uhr in Torgau. Zwischen Torgau und Leipzig Hbf nutzen Sie bitte den eingerichteten Ersatzverkehr mit Bussen. Grund: Bauarbeiten",
-      "text": "<p></p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/6b166290-a409-43c0-b238-9214dadb2598",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "RE 10",
-          "filterName": "RE 10",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 11",
-          "filterName": "RE 11",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 13:06",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/0aef5c6b-6816-41fc-865f-9aeca47059cc",
-      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section0"
-    },
-    {
-      "id": "a3db3b05-5bb1-4009-a7fc-49de36c4cf94",
-      "disruptionId": "00bbb2a0-3902-443e-93e9-c6e04f891724",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE4 - Haltausfall in Berlin-Spandau",
-      "summary": "Donnerstag, 17.12.2026, 22:30 Uhr bis Freitag, 18.12.2026, 05:00 Uhr",
-      "text": "<ul><li>Die Züge der Linie RE4 halten in der Nacht 17./18.12.2026 von ca. 22 Uhr bis 5 Uhr nicht in Berlin-Spandau</li><li>Als Ersatz nutzen Sie bitte alternative Verbindungen</li></ul><p></p>",
-      "durationBegin": "17.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/00bbb2a0-3902-443e-93e9-c6e04f891724",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "RE 4",
-          "filterName": "RE 4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 12:59",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/a3db3b05-5bb1-4009-a7fc-49de36c4cf94",
-      "magnoliaPath": "/aktuell/nordost/stop_moved_construction"
-    },
-    {
       "id": "f14ba8bc-931d-4e01-b8c0-d3ee9a8a6b1d",
       "disruptionId": "6521ecd9-bd54-4c20-97f1-9e2178832bfa",
       "author": "REGIO_SUEDOST",
@@ -779,280 +228,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/f14ba8bc-931d-4e01-b8c0-d3ee9a8a6b1d",
       "magnoliaPath": "/aktuell/suedost/modified_service_construction"
-    },
-    {
-      "id": "931f8a52-5272-4cdc-995f-475d3356f3d6",
-      "disruptionId": "e2ceba96-7cbc-471d-a514-4278efeaecce",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie S6 - Zugausfall und Ersatzverkehr zwischen Cossebaude <> Dresden-Neustadt",
-      "summary": "Dienstag, 05.01.2027, 00:00 Uhr bis Samstag, 04.09.2027, 23:59 Uhr",
-      "text": "<ul><li>Die Züge der Linie fallen zwischen Cossebaude &lt;&gt; Dresden-Neustadt aus</li><li>Reisende nutzen bitte den Ersatzverkehr zwischen Coswig(b Dresden) &lt;&gt; Dresden Hbf</li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>Fahrpläne für ggf. notwendige Ersatzverkehre mit Bussen sind in Kürze in unserer DB Regio Verkehrsinfo unter bahn.de/bb (für Berlin-Brandenburg) oder unter bahn.de/mv-fahrinfo (für Mecklenburg-Vorpommern) abrufbar.</p>",
-      "durationBegin": "05.01.2027",
-      "durationEnd": "04.09.2027",
-      "mapHref": "https://karte.bahn.de/detail/e2ceba96-7cbc-471d-a514-4278efeaecce",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/258fbdf9-aafa-43a1-933a-699ec7dea4dbst%25C3%25B6rungskarte_20261207-124220.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/258fbdf9-aafa-43a1-933a-699ec7dea4dbst%25C3%25B6rungskarte_20261207-124220.png",
-          "info": "",
-          "alt": "Störungskarte 07.12.2026 12:42:20",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/c7416f87-ffc7-4b3c-b9d3-2a8b96632cb0Baufpl_S6_Grundfahrplan_Coswig%2528b%2BDresden%2529-Cossebaude-Dresden_%252805.01.2027-04.09.2027%2529.pdf",
-          "label": "Baufpl_S6_Grundfahrplan_Coswig(b Dresden)-Cossebaude-Dresden_(05.01.2027-04.09.2027).pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BB",
-        "SN"
-      ],
-      "lines": [
-        {
-          "name": "S 6",
-          "filterName": "S 6",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "14.12.2026 11:50",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/931f8a52-5272-4cdc-995f-475d3356f3d6",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction1"
-    },
-    {
-      "id": "c8278d61-6264-4c02-963c-21a1c77b64b4",
-      "disruptionId": "cfdc8c1d-9855-46a5-878f-aeb6bb0686cd",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "police_activity",
-        "label": "Polizeieinsatz"
-      },
-      "headline": "Verkehrsmeldung für die Linie RE5 - Bombenentschärfung - Zugausfälle und Ersatzverkehr zwischen Löwenberg(Mark) und Oranienburg (und Gegenrichtung)",
-      "summary": "Dienstag, 15.12.2026 08:00 Uhr bis vsl. 18:00 Uhr",
-      "text": "<p>Aufgrund einer Bombenentschärfung im Bereich Oranienburg kommt es zu Zugausfällen und Ersatzverkehr zwischen Löwenberg(Mark) und Oranienburg (und Gegenrichtung).</p><p><strong>RE5    Rostock/Stralsund – Neustrelitz – Berlin </strong></p><ul><li>Die Züge der Linie entfallen am 15.12.26 in der Zeit von ca. 8 Uhr bis ca. 18 Uhr zwischen Löwenberg(Mark) und Oranienburg (und Gegenrichtung).</li><li>Ein Ersatzverkehr ist eingerichtet.</li><li>Ab Oranienburg in Richtung Berlin bzw. Gegenrichtung kann die planmäßig verkehrende S1 der S-Bahn Berlin genutzt werden</li></ul><p>Bitte informieren Sie sich unmittelbar vor Reiseantritt über Ihre tatsächlichen Abfahrts- und Ankunftszeiten in der Reiseauskunft in der App DB Navigator, auf bahn.de oder in der VBB-App \"Bus&amp;Bahn\".</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/cfdc8c1d-9855-46a5-878f-aeb6bb0686cd",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/b98392ed-2588-4f9e-98b3-f5c0f66d682dst%25C3%25B6rungskarte_20261208-134626.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/b98392ed-2588-4f9e-98b3-f5c0f66d682dst%25C3%25B6rungskarte_20261208-134626.png",
-          "info": "",
-          "alt": "Störungskarte 08.12.2026 13:46:26",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/9c58e858-5a8a-4f5c-aec1-a9f7173371d1Baufpl%2B10151-05%2BOranienburg%2B-%2BL%25C3%25B6wenberg%2B%2528RE5%2529%2B15.12.26.pdf",
-          "label": "Baufpl Oranienburg - Löwenberg (RE5) 15.12.26.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [
-        {
-          "href": "https://www.vbb.de/fahrinfo/",
-          "label": "VBB-fahrinfo",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de",
-          "label": "DB-Reiseauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RE 5",
-          "filterName": "RE 5",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 11:12",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/c8278d61-6264-4c02-963c-21a1c77b64b4",
-      "magnoliaPath": "/aktuell/nordost/additional_service_police_activity"
-    },
-    {
-      "id": "3a88033d-80f7-4e0f-ad4b-e58baba1c5a7",
-      "disruptionId": "62f84211-b7af-47a7-88be-a00df7ff7f69",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE5 - Zugausfälle und Ersatzverkehr zwischen Waren(Müritz) <> Neustrelitz Hbf",
-      "summary": "Sonntag, 13.12.2026, 00:00 Uhr bis Freitag, 18.12.2026, 21:00 Uhr",
-      "text": "<ul><li>Die Züge dieser Linie fallen zwischen Waren(Müritz) &lt;&gt; Neustrelitz Hbf aus</li><li>Reisende nutzen bitte den Ersatzverkehr zwischen Waren(Müritz) ZOB &lt;&gt; Neustrelitz Hbf und Kratzeburg &lt;&gt; Neustrelitz Hbf</li><li>Zug RE3525 wird in der Nacht vom 16./17.12.26 zwischen Rostock Hbf und Langhagen über Plaaz (zusätzlicher Halt 0:03 Uhr) umgeleitet, der Halt Güstrow entfällt</li></ul><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/62f84211-b7af-47a7-88be-a00df7ff7f69",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-08/3e18454f-6db9-4bf5-83fe-13f5832ea3c0st%25C3%25B6rungskarte_20261124-135013.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-08/3e18454f-6db9-4bf5-83fe-13f5832ea3c0st%25C3%25B6rungskarte_20261124-135013.png",
-          "info": "",
-          "alt": "Störungskarte 24.11.2026 13:50:13",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-08/1608610a-ebbf-4972-b2f1-f3951d352bfeBaufpl%2B10150-05-N1%2B%2B%2528Rostock-%2529%2BWaren%2528M%25C3%25BCritz%2B-%2BNeustrelitz%2BHbf%2B%2528-Berlin%2529%2B%2528RE5%2529%2B13.-18.12.2026.pdf",
-          "label": "Baufpl 10150-05-N1  (Rostock-) Waren(Müritz - Neustrelitz Hbf (-Berlin) (RE5) 13.-18.12.2026.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "Bus RE5",
-          "filterName": "Bus RE5",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "08.12.2026 08:42",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/3a88033d-80f7-4e0f-ad4b-e58baba1c5a7",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction6"
-    },
-    {
-      "id": "aade9b5c-0ccf-45e4-a95b-61423d83627d",
-      "disruptionId": "bd5fc0d1-8b74-4096-b2f8-60cd1fa64383",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie S6 - Zugausfälle und Ersatzverkehr zwischen Dresden-Neustadt <> Dresden-Friedrichstadt und Umleitungen zwischen Radebeul-Naundorf <> Zabeltitz",
-      "summary": "Sonntag, 13.12.2026, 19:00 Uhr bis Freitag, 18.12.2026, 04:00 Uhr",
-      "text": "<ul><li>Die Züge dieser Linie fallen im <strong>o.g. Zeitraum jeweils von 19 Uhr bis ca. 4 Uhr</strong> zwischen Dresden-Neustadt &lt;&gt; Dresden Friedrichstadt aus.</li><li>Reisende nutzen bitte den Ersatzverkehr zwischen Dresden Hbf &lt;&gt; Dresden-Friedrichstadt</li><li><strong>Am 16.12. </strong>werden die Züge in der Nacht zwischen Radebeul-Nauendorf &lt;&gt; Zabeltitz umgeleitet, bitte beachten Sie die Fahrzeitänderungen</li><li>Die Halte Coswig (b Dresden), Weinböhla, Niederau, Priestewitz und Großenhain Cottb Bf entfallen</li><li>Reisende nutzen bitte den Ersatzverkehr zwischen Radebeul-Nauendorf &lt;&gt; Zabeltitz</li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>Fahrpläne für ggf. notwendige Ersatzverkehre mit Bussen sind in Kürze in unserer DB Regio Verkehrsinfo unter bahn.de/bb (für Berlin-Brandenburg) oder unter bahn.de/mv-fahrinfo (für Mecklenburg-Vorpommern) abrufbar.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/bd5fc0d1-8b74-4096-b2f8-60cd1fa64383",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-04/3ed27964-fcba-46b3-b04f-9e676fb0a197st%25C3%25B6rungskarte_20261204-105426.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-04/3ed27964-fcba-46b3-b04f-9e676fb0a197st%25C3%25B6rungskarte_20261204-105426.png",
-          "info": "",
-          "alt": "Störungskarte 04.12.2026 10:54:26",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-04/38e4a9dd-9cd9-4fdd-bb98-6b11dff81e99Baufpl_S6_Dresden%2BHbf%2B-%2BDresden-Friedrichstadt_%2528-Radebeul-Naundorf%2B-%2BZabeltitz%2529_13.12.2026-21.12.2026.pdf",
-          "label": "Baufpl_S6_Dresden Hbf - Dresden-Friedrichstadt_(-Radebeul-Naundorf - Zabeltitz)_13.12.2026-21.12.2026.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BB",
-        "SN"
-      ],
-      "lines": [
-        {
-          "name": "S 6",
-          "filterName": "S 6",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "04.12.2026 12:35",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/aade9b5c-0ccf-45e4-a95b-61423d83627d",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction20"
-    },
-    {
-      "id": "f3904c47-336f-4954-b241-bd4cbea4d652",
-      "disruptionId": "f3c157b7-656a-411e-b7f0-7aa9b1d6f4d7",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RB66 und RB66X - Zugausfall und Ersatzverkehr zwischen Angermünde <> Szczecin",
-      "summary": "Sonntag, 13.12.2026, 00:00 Uhr bis Samstag, 11.12.2027, 23:59 Uhr",
-      "text": "<p>Die Züge der Linien RE66 (Szczecin – Berlin-Gesundbrunnen) und RB66 (Szczecin – Angermünde) fallen auch im Fahrplanjahr 2026 / 2027 zwischen Szczecin Glowny und Angermünde/Berlin-Gesundbrunnen aus. Als Ersatz nutzen Sie bitte die Busse zwischen Szczecin Glowny und Angermünde sowie die Züge der Linie RE3 (Stralsund – Lutherstadt Wittenberg) oder die Züge der Linie RE9 (Angermünde – Berlin Hbf).Die Expressbusse zwischen Angermünde &lt;&gt; Szczecin Glowny werden weiterhin von den polnischen Kollegen von POLREGIO bedient. Detaillierte Informationen erhalten Sie auf der Website polregio.pl sowie im angehängtem Fahrplan.Die genauen Fahrzeiten der Busse und Züge sowie die Anschlussmöglichkeiten entnehmen Sie bitte den beigefügten Fahrplänen.✅Die Fahrpläne für den Ersatzverkehr sind bereits in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "10.04.2027",
-      "mapHref": "https://karte.bahn.de/detail/f3c157b7-656a-411e-b7f0-7aa9b1d6f4d7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-02/5087ddce-e182-4ca6-9502-35ac585be447st%25C3%25B6rungskarte_20261202-132015.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-02/5087ddce-e182-4ca6-9502-35ac585be447st%25C3%25B6rungskarte_20261202-132015.png",
-          "info": "",
-          "alt": "Störungskarte 02.12.2026 13:20:15",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-02/99ec8368-9376-4b4e-b4b1-00ac06eaa744DB_26_StrFPl_RB66_Web_ab_2612_261022.pdf",
-          "label": "Fahrplan RB66 ab 12-2026.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "Bus RB66",
-          "filterName": "Bus RB66",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "02.12.2026 13:47",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/f3904c47-336f-4954-b241-bd4cbea4d652",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction18"
     },
     {
       "id": "29be079d-dfea-41ee-aa33-c2b1ddcc0220",
@@ -1099,58 +274,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
-    },
-    {
-      "id": "5273a287-2e24-4f92-af88-c0c647e2b670",
-      "disruptionId": "f9795871-4f23-4edd-9736-40f49afa826d",
-      "author": "REGIO_BY",
-      "cause": {
-        "category": "medical_emergency",
-        "label": "Notarzteinsatz auf der Strecke"
-      },
-      "headline": "RB53: Gemünden(Main) - Flieden ",
-      "summary": "Notarzteinsatz auf der Strecke beendet / Streckensperrung aufgehoben ",
-      "text": "<p>Die <strong>Streckensperrung zwischen Jossa - Flieden wurde aufgehoben </strong>und der Zugverkehr wieder durchgehend aufgenommen.</p><p>Bitte rechnen Sie noch mit Folgeverspätungen.</p><p>Weitere Informationen zu Verzögerungen und Zugausfällen finden Sie zudem in der Fahrplanauskunft auf&nbsp;www.bahn.de&nbsp;sowie im DB Navigator.</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/f9795871-4f23-4edd-9736-40f49afa826d",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-15/8c540fdb-a14b-4e58-a7dd-7beafe954f3est%25C3%25B6rungskarte_20261215-064700.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-15/8c540fdb-a14b-4e58-a7dd-7beafe954f3est%25C3%25B6rungskarte_20261215-064700.png",
-          "info": "",
-          "alt": "Störungskarte 15.12.2026 06:47:00",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://regional.bahn.de/regionen/bayern/fahrplan/aktuelle_betriebslage",
-          "label": "Aktuelle Betriebslage DB Regio Bayern ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RB 53",
-          "filterName": "RB 53",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "15.12.2026 07:27",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/5273a287-2e24-4f92-af88-c0c647e2b670",
-      "magnoliaPath": "/aktuell/bayern/no_service_medical_emergency0"
     },
     {
       "id": "01bb4bcc-3d51-4bb9-ab2a-bff012b6ada8",
@@ -1611,57 +734,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/16febc84-f798-44c6-86fd-429f1cbe3667",
       "magnoliaPath": "/aktuell/bayern/no_service_construction27"
-    },
-    {
-      "id": "da4ff55c-baae-4571-b848-e49781e70f9b",
-      "disruptionId": "d32ab8b7-bea7-49dc-8106-3c5ff46370b1",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S 2  in der Nacht vom Dienstag, 15. Dezember auf Mittwoch, 16. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>Dienstag, 15. Dezember auf Mittwoch, 16. Dezember 2026 von 23:50 Uhr bis 03:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 2 </p><p>🚧 <strong>Streckenabschnitt:</strong> Markt Schwaben ↔ Erding</p><p>❌ <strong>Einschränkungen: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Trafo-Transport</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "16.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/d32ab8b7-bea7-49dc-8106-3c5ff46370b1",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/2f16e5ea-d7cb-40cb-8848-85cab21adbe0st%25C3%25B6rungskarte_20261202-104820.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/2f16e5ea-d7cb-40cb-8848-85cab21adbe0st%25C3%25B6rungskarte_20261202-104820.png",
-          "info": "",
-          "alt": "Störungskarte 02.12.2026 10:48:20",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/54cef7e8-abbe-4b6d-b760-8e2354bedc97Fpl%2BSEV%2BMSB-MER%2B15-17%2BDez.pdf",
-          "label": "Ersatzverkehr S 2 Nacht 15./16. 12.26 - 23:50 Uhr bis 3:30 Uhr",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "02.12.2026 10:52",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/da4ff55c-baae-4571-b848-e49781e70f9b",
-      "magnoliaPath": "/aktuell/bayern/no_service_construction26"
     },
     {
       "id": "cb588244-e5dc-4cf9-8649-1fdcb4352dde",
@@ -2582,58 +1654,6 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
-      "id": "b19b0cdd-10c2-4266-a0aa-87c8f6842cd5",
-      "disruptionId": "cfc849e1-a60c-48b7-969f-4e2a7ff325f1",
-      "author": "REGIO_BY",
-      "cause": {
-        "category": "technical_problem_vehicle",
-        "label": "Kurzfristiger Fahrzeugausfall"
-      },
-      "headline": "RE22: München Flughafen Terminal -  Freising / Landshut(Bay)Hbf / Regensburg Hbf ",
-      "summary": "Kurzfristiger Fahrzeugausfall: Fahrausfälle + Ersatzzüge / Ersatzverkehr",
-      "text": "<p>Der&nbsp;Zugverkehr der Linie <strong>RE 22</strong> auf der Strecke zwischen<strong> München Flughafen Terminal - Freising</strong> ist weiterhin beeinträchtigt.</p><p>Grund: <strong>Kurzfristiger Fahrzeugausfall</strong></p><p>Es kommt zu Zugausfällen zwischen München Flughafen Terminal - Freising.</p><p>** Für die ausfallenden Zugfahrten <strong>zwischen München Flughafen Terminal - Freising ist ein Ersatzverkehr mit Bus </strong>eingerichtet. **</p><p>Zwischen Regensburg / Landshut(Bay) Hbf - Freising verkehren für die ausfallenden planmäßigen Züge Ersatzzüge.</p><p>Zudem haben Sie alternativ die Möglichkeit, auf die zahlreichen sonstigen Verbindungen des Regionalverkehrs auszuweichen.</p><p><strong>Bitte informieren Sie sich vor Reiseantritt nochmals über Ihre Verbindung unter www.bahn.de sowie in der DB Navigator App.</strong></p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "16.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/cfc849e1-a60c-48b7-969f-4e2a7ff325f1",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-15/2478f042-1e9e-431c-a6fe-ec947e7e03acst%25C3%25B6rungskarte_20261211-212020.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-15/2478f042-1e9e-431c-a6fe-ec947e7e03acst%25C3%25B6rungskarte_20261211-212020.png",
-          "info": "",
-          "alt": "Störungskarte 11.12.2026 21:20:20",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://regional.bahn.de/regionen/bayern/fahrplan/aktuelle_betriebslage",
-          "label": "Aktuelle Betriebslage DB Regio Bayern ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RE 22",
-          "filterName": "RE 22",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "15.12.2026 01:23",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/b19b0cdd-10c2-4266-a0aa-87c8f6842cd5",
-      "magnoliaPath": "/aktuell/bayern/massive_impairment_technical_problem_vehicle1"
-    },
-    {
       "id": "1e808046-1d2d-40e7-8a21-30189dce585a",
       "disruptionId": "5209209d-72db-41ab-980b-c40fd5c9149a",
       "author": "S_BAHN_MUC",
@@ -2807,131 +1827,6 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
-      "id": "6ce2e5d8-e3ef-4053-b39a-ae90d39fa9bf",
-      "disruptionId": "5a5a41fd-b316-456c-ae80-3bbcb187a2d7",
-      "author": "REGIO_BY",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "RB6, RB60, RE60, RE61, RE62, S6 und S7: Murnau - Garmisch-Partenkirchen",
-      "summary": "Reparatur an der Strecke  / Beeinträchtigungen\n",
-      "text": "<p>Aufgrund einer weiterhin bestehenden Reparatur an der Strecke verkehren die Züge mit reduzierter Geschwindigkeit auf dem Streckenabschnitt Ohlstadt - Oberau.</p><p>Bitte rechnen Sie mit Verspätungen von bis zu 15 Minuten.</p><p>Weitere Informationen zu Verzögerungen und Zugausfällen finden Sie zudem in der Fahrplanauskunft auf&nbsp;www.bahn.de&nbsp;sowie im DB Navigator.</p>",
-      "durationBegin": "13.08.2026",
-      "mapHref": "https://karte.bahn.de/detail/5a5a41fd-b316-456c-ae80-3bbcb187a2d7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-09-30/9c26dcbe-3903-4bfa-bf5c-0002049fe06bst%25C3%25B6rungskarte_20260817-234112.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-09-30/9c26dcbe-3903-4bfa-bf5c-0002049fe06bst%25C3%25B6rungskarte_20260817-234112.png",
-          "info": "",
-          "alt": "Störungskarte 17.08.2026 23:41:12",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://karte.bahn.de/de/region/DB_Regio_Bayern?f=0!mp36bwg0!mp4lrr3z!1!1!1!0!nx!251i9q!ad3p16",
-          "label": "Störungskarte und Baustellen DB Regio Bayern ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RB 6",
-          "filterName": "RB 6",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 60",
-          "filterName": "RB 60",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 60",
-          "filterName": "RE 60",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 61",
-          "filterName": "RE 61",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 62",
-          "filterName": "RE 62",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "30.09.2026 09:14",
-      "expand": true,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/6ce2e5d8-e3ef-4053-b39a-ae90d39fa9bf",
-      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section2"
-    },
-    {
-      "id": "41918634-37c2-4fa2-bcd3-c466cf80f5a7",
-      "disruptionId": "cf862e1c-027d-4dcd-9a2e-5731034ef1b3",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "Reparatur an einem Signal in Schöneberg",
-      "summary": "Reparatur an einem Signal in Schöneberg",
-      "text": "<p>Wegen der Reparatur an einem Signal in Schöneberg kommt es auf den Linien S41, S42, S46 und S47 zu Verspätungen, Ausfällen und folgenden Einschränkungen: </p><ul><li>Die Linien S41 und S42 verkehren nur im 10-Minuten-Takt.</li></ul><p>Wir bitten um Entschuldigung.</p>",
-      "durationBegin": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/cf862e1c-027d-4dcd-9a2e-5731034ef1b3",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "S 41",
-          "filterName": "S 41 Berlin",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 42",
-          "filterName": "S 42 Berlin",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 42",
-          "filterName": "S 42 Berlin",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 46",
-          "filterName": "S 46 Berlin",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 47",
-          "filterName": "S 47 Berlin",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "15.12.2026 06:56",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/41918634-37c2-4fa2-bcd3-c466cf80f5a7",
-      "magnoliaPath": "/aktuell/nordost/impairment_technical_problem_railway_section2"
-    },
-    {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
       "disruptionId": "ef4ebe21-b686-4b6b-a308-6b62063b3804",
       "author": "S_BAHN_HH",
@@ -2940,8 +1835,8 @@
         "label": "Bauarbeiten"
       },
       "headline": "Änderungen S1 ab 13. Dezember 2026",
-      "summary": "Seit dem 13. Dezember kommt es aufgrund von Bauarbeiten zu Änderungen auf der Linie S1.\nBitte beachten Sie:\n\n- Zwischen Hasselbrook und Poppenbüttel entfällt der zusätzliche 5-Minuten-Takt.\n- Fahrgäste von und nach Poppenbüttel müssen in Ohlsdorf umsteigen.\n- Zum Hamburg Airport fahren weiterhin direkte Züge.\n- In Wandsbeker Chaussee fahren die Züge beider Richtungen aus Gleis 1\n\nBitte informieren Sie sich vor Fahrtantritt über Ihre Verbindung.",
-      "text": "<p>\t </p>",
+      "summary": "Seit dem 13. Dezember kommt es aufgrund von Bauarbeiten zu Änderungen auf der Linie S1.\nBitte beachten Sie folgende Hinweise: ",
+      "text": "<p></p><p>- Zwischen Hasselbrook und Poppenbüttel entfällt der zusätzliche 5-Minuten-Takt.</p><p>- Fahrgäste von und nach Poppenbüttel müssen in Ohlsdorf umsteigen.</p><p>- Zum Hamburg Airport fahren weiterhin direkte Züge.</p><p>- In Wandsbeker Chaussee fahren die Züge beider Richtungen aus Gleis 1</p><p></p><p>Bitte informieren Sie sich vor Fahrtantritt über Ihre Verbindung.</p>",
       "durationBegin": "14.12.2026",
       "durationEnd": "20.12.2026",
       "mapHref": "https://karte.bahn.de/detail/ef4ebe21-b686-4b6b-a308-6b62063b3804",
@@ -2961,12 +1856,101 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "14.12.2026 10:08",
+      "lastModified": "15.12.2026 16:38",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
       "magnoliaPath": "/aktuell/nord/impairment_construction"
+    },
+    {
+      "id": "38fa351d-25fb-4945-a510-20a6402e3139",
+      "disruptionId": "542c2f2b-e5c4-4e1e-819e-454ba3930322",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "Störung auf der Strecke",
+      "summary": "Störung auf der Strecke",
+      "text": "<p>Aufgrund einer Störung auf der Strecke kann es derzeit zu Verspätungen kommen. Bitte informieren Sie sich vor Fahrantritt über die aktuellen Verbindungen und beachten Sie hierzu die Durchsagen und Anzeigen vor Ort.</p><p>Wir bitten um Ihr Verständnis und entschuldigen uns für die entstandenen Unannehmlichkeiten.</p>",
+      "durationBegin": "15.12.2026",
+      "durationEnd": "16.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/542c2f2b-e5c4-4e1e-819e-454ba3930322",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "SWE RB66",
+          "filterName": "SWE RB66",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RE66",
+          "filterName": "SWE RE66",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "15.12.2026 16:26",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/38fa351d-25fb-4945-a510-20a6402e3139",
+      "magnoliaPath": "/aktuell/impairment_technical_problem_railway_section"
+    },
+    {
+      "id": "b181c5ce-11b9-4cec-bc0e-99694232624b",
+      "disruptionId": "ad1a7391-a561-409d-808a-8e586c4c207b",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "technical_problem_other",
+        "label": "Technischer Defekt am Bahnhof"
+      },
+      "headline": "Aufzugdefekt Konstanz Gl. 1",
+      "summary": "Der Aufzug in Konstanz Gl. 1 ist aktuell defekt. ",
+      "text": "<p>Der Gleise 2 &amp; 3 sind in Konstanz nicht barrierefrei zu erreichen. Reisende mit Bedarf für einen Aufzug nutzen ab Konstanz den RE2 nach Konstanz-Petershausen, bzw. ab Konstanz-Petershausen die RE2 nach Konstanz.</p>",
+      "durationBegin": "10.12.2026",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ad1a7391-a561-409d-808a-8e586c4c207b",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "SBB S6",
+          "filterName": "SBB S6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S6",
+          "filterName": "SBB S6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S6",
+          "filterName": "SBB S6",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "15.12.2026 10:58",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b181c5ce-11b9-4cec-bc0e-99694232624b",
+      "magnoliaPath": "/aktuell/impairment_technical_problem_other"
     },
     {
       "id": "edfc7706-dace-4d32-90be-097f687506e5",
@@ -3020,57 +2004,6 @@
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
     },
     {
-      "id": "f19779d9-acf9-47fe-81d0-d2e6f0bd70b6",
-      "disruptionId": "542e2f83-5b67-4de7-8c8a-c2fb0cbc1aa8",
-      "author": "S_BAHN_S",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Vaihingen <> Filderstadt : Zugausfälle und Ersatzverkehr mit Bussen",
-      "summary": "In der Nacht 20./21. Dezember, 23 bis 1 Uhr, führt DB InfraGo kurzfristige Instandhaltungsarbeiten zwischen Stuttgart-Rohr und Flughafen/Messe durch.",
-      "text": "<ul><li><strong>Linie S2&nbsp;fährt </strong>zwischen Vaihingen und Filderstadt nur <strong>stündlich</strong>.</li><li>Zwischen Vaihingen und Filderstadt fährt ergänzend ein&nbsp;stündlicher <strong>Ersatzverkehr mit Bussen (S2E)</strong>.</li></ul><p>Bitte berücksichtigen Sie diese Abweichungen bei Ihrer Reiseplanung und informieren Sie sich vorab über Ihre Reiseverbindungen. Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte auch unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p>",
-      "durationBegin": "20.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/542e2f83-5b67-4de7-8c8a-c2fb0cbc1aa8",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-07/e35f8a31-e4ce-4bcf-847e-4ac9829a9ed5st%25C3%25B6rungskarte_20261207-085848.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-07/e35f8a31-e4ce-4bcf-847e-4ac9829a9ed5st%25C3%25B6rungskarte_20261207-085848.png",
-          "info": "",
-          "alt": "Störungskarte 07.12.2026 08:58:48",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-07/3c11a10d-a8b0-46a8-8fc6-3c83df311aa4Fahrplan%2BS2E%2BVaihingen%2B-%2BFilderstadt.pdf",
-          "label": "Fahrplan S2E Vaihingen - Filderstadt.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 Stuttgart",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "07.12.2026 09:46",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/f19779d9-acf9-47fe-81d0-d2e6f0bd70b6",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/impairment_construction"
-    },
-    {
       "id": "c39d8330-b425-4d44-b93e-e38e3327f7a9",
       "disruptionId": "9683de4c-1ef3-43d5-bcde-89ae76cd427f",
       "author": "S_BAHN_MUC",
@@ -3120,78 +2053,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/c39d8330-b425-4d44-b93e-e38e3327f7a9",
       "magnoliaPath": "/aktuell/bayern/impairment_construction1"
-    },
-    {
-      "id": "5d6d84d7-6f5b-4adc-a45d-55c6941e9078",
-      "disruptionId": "c7044dde-df2c-4e86-bd14-1edbb138c4de",
-      "author": "S_BAHN_S",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Einschränkungen im S-Bahnverkehr auf mehreren Linien aufgrund von Instandhaltungsarbeiten",
-      "summary": "In der Nacht 21/22. Dezember, 22 bis 4.30 Uhr, finden Instandhaltungsarbeiten auf der Stammstrecke sowie zwischen S-Hauptbahnhof und Vaihingen statt. Es kommt zu folgenden Einschränkungen:",
-      "text": "<ul><li><strong>S1 </strong>verkehrt in beiden Richtungen über S-Hauptbahnhof (oben) und ohne Halt zwischen Hauptbahnhof (tief) und S-Vaihingen.</li><li><strong>S3 </strong>verkehrt in beiden Richtungen nur zwischen Backnang und Bad Cannstatt.</li></ul><p>DB InfraGo hat uns zudem darüber informiert, dass folgende Strecken im genannten Zeitraum nicht befahren werden können:</p><ul><li><strong>S4 </strong>entfällt komplett zwischen Backnang/Marbach und S-Schwabstraße.</li><li>Zwischen Backnang/Marbach und Ludwigsburg (letzte Fahrt bis Stuttgart Hbf.) fährt ein <strong>Ersatzverkehr mit Bussen (S4E).</strong></li><li><strong>S6 </strong>entfällt komplett zwischen Weil der Stadt und S-Schwabstraße.</li><li>Zwischen Weil der Stadt und Zuffenhausen (letzte Fahrt bis Stuttgart Hbf.) fährt ein <strong>Ersatzverkehr mit Bussen (S6E).</strong></li></ul><p>Bitte berücksichtigen Sie diese Abweichungen bei Ihrer Reiseplanung und informieren Sie sich vorab über Ihre Reiseverbindungen. Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte auch unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "22.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/c7044dde-df2c-4e86-bd14-1edbb138c4de",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/6fa03d53-c5e3-4274-8716-acc188cde079st%25C3%25B6rungskarte_20261201-105354.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/6fa03d53-c5e3-4274-8716-acc188cde079st%25C3%25B6rungskarte_20261201-105354.png",
-          "info": "",
-          "alt": "Störungskarte 01.12.2026 10:53:54",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/3924ac33-fb01-401b-98d3-ebc1e6185432Fahrplan%2BS6E%2B21.-22.12..pdf",
-          "label": "Fahrplan S6E 21.-22.12..pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/35c1811a-be41-4f8c-8f67-43c6b3c1d92eFahrplan%2BS4E%2B21.-22.12..pdf",
-          "label": "Fahrplan S4E 21.-22.12..pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Stuttgart",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 Stuttgart",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 4",
-          "filterName": "S 4 Stuttgart",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6 Stuttgart",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.12.2026 13:28",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/5d6d84d7-6f5b-4adc-a45d-55c6941e9078",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/impairment_construction7"
     },
     {
       "id": "3c7db563-c5a4-4373-aaa5-7523dd13d4a0",
@@ -3245,50 +2106,6 @@
       "magnoliaPath": "/aktuell/bayern/impairment_construction0"
     },
     {
-      "id": "87bf33a1-64ac-40b6-964f-462fc485877b",
-      "disruptionId": "1a0b8f5f-2e4b-4d88-b12c-e0c46fc12b19",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_vehicle",
-        "label": "Kurzfristiger Fahrzeugausfall"
-      },
-      "headline": "S1: Information ",
-      "summary": "Ausfall S33340, S33346 und S33493 der Linie S1 zwischen Rostock Hbf und Warnemünde. Grund: Kurzfristiger Fahrzeugausfall. Nutzen Sie die nachfolgenden S-Bahnen.",
-      "text": "<p></p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/1a0b8f5f-2e4b-4d88-b12c-e0c46fc12b19",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "15.12.2026 04:51",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/87bf33a1-64ac-40b6-964f-462fc485877b",
-      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_vehicle"
-    },
-    {
       "id": "719f93a2-0528-4f0d-bc3c-4ed62fc7dd6e",
       "disruptionId": "dd7d2f17-65db-40ac-a21a-b27342067584",
       "author": "REGIO_BW",
@@ -3297,10 +2114,10 @@
         "label": "Reparatur an der Oberleitung"
       },
       "headline": "Oberleitungsarbeiten zwischen Pforzheim Hbf und Karlsruhe Hbf",
-      "summary": "Am Mittwoch, 16. Dezember 2026, ab 15:00 Uhr kommt es auf der Linie MEX 17 zu Teilausfällen zwischen Pforzheim Hbf und Karlsruhe Hbf. Grund sind dringende Oberleitungsarbeiten im Bahnhof Karlsruhe-Durlach. Während dieser Zeit ist der betroffene Streckenabschnitt nur eingleisig befahrbar. Bitte nutzen Sie die verbleibenden Züge der Linie RE 1 (Arverio). Beachten Sie, dass einige Züge dieser Linie umgeleitet werden und daher nicht in Pforzheim Hbf halten. Alternativ können Sie die Züge der Linie S5 der AVG nutzen. Diese verkehrt aus dem Karlsruher Stadtgebiet über Karlsruhe-Durlach, jedoch nicht ab Karlsruhe Hbf.",
+      "summary": "Am Mittwoch, 16. Dezember, ab 14:20 Uhr bis Donnerstag, 17. Dezember, 06:45 Uhr, kommt es auf der Linie MEX 17 zu Teilausfällen zwischen Pforzheim Hbf und Karlsruhe Hbf. Grund sind dringende Oberleitungsarbeiten im Bahnhof Karlsruhe-Durlach. Die Strecke ist zunächst nur eingleisig befahrbar und ab 22:00 Uhr vollständig gesperrt. Für ausfallende Züge verkehren Ersatzbusse nach festem Fahrplan. Alternativ nutzen Sie die verbleibenden Züge der Linie RE 1 (teilweise Umleitung ohne Halt in Pforzheim) oder die AVG-Linie S5 über Karlsruhe-Durlach. Einzelne S5-Züge fahren auch Karlsruhe Hbf an.",
       "text": "<p><strong>Betroffene Linie: </strong></p><ul><li>MEX 17 (Karlsruhe/Bad Wildbad – Pforzheim – Mühlacker – Stuttgart)</li></ul><p>Bitte berücksichtigen Sie die Änderungen im Zugverkehr bei Ihrer Reiseplanung und rechnen Sie für die Dauer der Störung mehr Reisezeit ein.</p>",
       "durationBegin": "16.12.2026",
-      "durationEnd": "16.12.2026",
+      "durationEnd": "17.12.2026",
       "mapHref": "https://karte.bahn.de/detail/dd7d2f17-65db-40ac-a21a-b27342067584",
       "images": [],
       "downloads": [],
@@ -3318,7 +2135,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "14.12.2026 15:30",
+      "lastModified": "15.12.2026 14:37",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -3375,98 +2192,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/eb374e46-92fb-42a2-b7ec-2c2b486db91f",
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction2"
-    },
-    {
-      "id": "b75b9ba3-93c7-47f5-945e-c8f4ec313b67",
-      "disruptionId": "45e7db1c-c6a4-4222-bc8c-88644b13ba75",
-      "author": "S_BAHN_S",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Stuttgart-Vaihingen – Herrenberg und Böblingen – Sindelfingen: Zugausfälle und Ersatzverkehr mit Bussen",
-      "summary": "Aufgrund von Bauarbeiten der DB InfraGO kommt es von 8. Januar, 21 Uhr bis 5. März 2027, 21 Uhr zwischen Stuttgart-Vaihingen und Herrenberg sowie zwischen Böblingen und Sindelfingen zu folgenden Einschränkungen:",
-      "text": "<p><strong>8. Januar, 21 Uhr bis 5. März 2027, 21 Uhr</strong></p><ul><li>Die Züge der <strong>Linie S60</strong> fallen zwischen Sindelfingen und Böblingen aus.<ul><li>Ersatzverkehr mit Bussen (S60E) zwischen Sindelfingen, Bahnhof Pos. 1. und Böblingen, Bahnhof/ZOB Pos. 8.</li><li>Reisealternative zwischen Sindelfingen und Böblingen: Bus-Linien 701 und 704</li></ul></li><li>Die Züge der <strong>Linie S1&nbsp;Herrenberg – Kirchheim(T) fahren im Abschnitt Herrenberg – Stuttgart Schwabstraße nur im 30-Minuten-Takt.</strong> Zwischen Stuttgart Schwabstraße und Plochingen ergänzen zusätzliche Fahrten von Montag bis Samstag tagsüber die Linie S1 zum üblichen 15-Minuten-Takt.</li></ul><p><strong>Bitte beachten Sie:</strong></p><p><strong>1. März bis 6. März, jeweils ganztägig</strong></p><ul><li>Aufgrund von Bauarbeiten im Bereich Stuttgart-Untertürkheim verkehrt die Linie S1 zwischen Herrenberg und Kirchheim(T) nur im 30-Minuten-Takt.</li></ul><p>Bitte berücksichtigen Sie diese Abweichungen bei Ihrer Reiseplanung und informieren Sie sich vorab über Ihre Reiseverbindungen. Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte auch unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p>",
-      "durationBegin": "08.01.2027",
-      "durationEnd": "05.03.2027",
-      "mapHref": "https://karte.bahn.de/detail/45e7db1c-c6a4-4222-bc8c-88644b13ba75",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-11/d0ec665f-c1db-4b70-9eb7-83f2b68dada9st%25C3%25B6rungskarte_20261207-110752.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-11/d0ec665f-c1db-4b70-9eb7-83f2b68dada9st%25C3%25B6rungskarte_20261207-110752.png",
-          "info": "",
-          "alt": "Störungskarte 07.12.2026 11:07:52",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-11/096b3ce5-9a32-470a-b182-154624337096Fahrplan%2BErsatzverkehr%2BS60E%2B8.1.-5.3.pdf",
-          "label": "Fahrplan Ersatzverkehr S60E 8.1.-5.3.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Stuttgart",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 60",
-          "filterName": "S 60 Stuttgart",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "11.12.2026 12:37",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/b75b9ba3-93c7-47f5-945e-c8f4ec313b67",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/reduced_service_construction"
-    },
-    {
-      "id": "59f6b3fb-8f2d-4380-a16f-3ffe30379788",
-      "disruptionId": "99e7481b-8a37-452c-ae82-93007cfd09b3",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S 1 in der Nacht vom Dienstag, 15. Dezember  auf 16. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>Dienstag, 15. Dezember  auf 16. Dezember 2026 von 22:15 Uhr bis 2 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 1</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Leuchtenbergring</p><p>❌ <strong>Einschränkungen: </strong>Ausfall einiger Züge der Linie S1 zwischen Ostbahnhof ↔ Leuchtenbergring</p><p><strong>Änderung im Fahrplan:</strong></p><p>Folgende Züge der Linie S1 entfallen zwischen Ostbahnhof und Leuchtenbergring.</p><p><strong>S1 Ostbahnhof → Leuchtenbergring:</strong></p><ul><li>Ostbahnhof ab 22:24 Uhr → Leuchtenbergring an 22:26 Uhr</li><li>Ostbahnhof ab 23:04 Uhr → Leuchtenbergring an 23:06 Uhr</li><li>Ostbahnhof ab 23:44 Uhr → Leuchtenbergring an 23:46 Uhr</li><li>Ostbahnhof ab 0:04 Uhr → Leuchtenbergring an 0:06 Uhr</li><li>Ostbahnhof ab 0:44 Uhr → Leuchtenbergring an 0:46 Uhr</li></ul><p><strong>S1 Leuchtenbergring → Ostbahnhof:</strong></p><ul><li>Leuchtenbergring ab 22:50 Uhr → Ostbahnhof an 22:52 Uhr</li><li>Leuchtenbergring ab 23:30 Uhr → Ostbahnhof an 23:32 Uhr</li><li>Leuchtenbergring ab 0:10 Uhr → Ostbahnhof an 0:12 Uhr</li><li>Leuchtenbergring ab 0:50 Uhr → Ostbahnhof an 0:52 Uhr</li><li>Leuchtenbergring ab 1:30 Uhr → Ostbahnhof an 1:32 Uhr</li></ul><p></p><p>↪️<strong>&nbsp;Alternative: </strong>S2, S4, S6 und S8</p><p>ℹ️&nbsp;<strong>Grund: </strong>Kabelarbeiten am Leuchtenbergring </p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "16.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/99e7481b-8a37-452c-ae82-93007cfd09b3",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "05.12.2026 17:55",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/59f6b3fb-8f2d-4380-a16f-3ffe30379788",
-      "magnoliaPath": "/aktuell/bayern/reduced_service_construction11"
     },
     {
       "id": "8f859928-3b74-4437-8b20-788a6fb7a7c0",
@@ -3657,212 +2382,41 @@
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction"
     },
     {
-      "id": "615c0d15-b6a6-46e2-8c2a-5276f9db1cc7",
-      "disruptionId": "755edd62-c853-47d8-9928-9c775806b8b5",
-      "author": "S_BAHN_S",
+      "id": "b1f8ac8a-237c-4545-acf3-f15ab25fa6ef",
+      "disruptionId": "e354f551-2006-4db1-a520-7d01404ba95f",
+      "author": "FERNVERKEHR_AG",
       "cause": {
         "category": "construction",
         "label": "Bauarbeiten"
       },
-      "headline": "S-Vaihingen <> Filderstadt: Zugausfälle und Ersatzverkehr mit Bussen",
-      "summary": "Von 13. bis 18. Dezember arbeitet die DB InfraGO zwischen Stuttgart-Vaihingen und Filderstadt. Es kommt zu folgenden Einschränkungen:",
-      "text": "<p><strong>In den Nächten 13./14. Dezember bis 16./17. Dezember, jeweils 22 Uhr bis 4 Uhr</strong></p><ul><li>Die Linie S2 fällt zwischen Filderstadt und Flughafen/Messe aus.</li><li>Ersatzverkehr mit Bussen (S2E) zwischen Filderstadt, Volmarstraße und Flughafen/Messe (SAB), Bussteig 3.</li></ul><p><strong>In der Nacht 14./15. Dezember, 22 Uhr bis 5 Uhr</strong></p><ul><li>Die Linie S3 fällt zwischen Flughafen/Messe und Bad Cannstatt aus.</li></ul><p><strong>In der Nacht 17./18. Dezember, 22 Uhr bis 5 Uhr</strong></p><ul><li>Die Linie S2 und S3 fällt zwischen Filderstadt bzw. Flughafen/Messe und Stuttgart-Vaihingen aus.</li><li>Ersatzverkehr mit Bussen (S2E) zwischen Filderstadt, Volmarstraße und Stuttgart-Vaihingen, ZOB Bussteig 1.</li></ul><p>Bitte berücksichtigen Sie diese Abweichungen bei Ihrer Reiseplanung und informieren Sie sich vorab über Ihre Reiseverbindungen. Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte auch unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/755edd62-c853-47d8-9928-9c775806b8b5",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-11-25/a262da10-4dac-4f0b-ad03-307a914042e1st%25C3%25B6rungskarte_20261125-163542.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-11-25/a262da10-4dac-4f0b-ad03-307a914042e1st%25C3%25B6rungskarte_20261125-163542.png",
-          "info": "",
-          "alt": "Störungskarte 25.11.2026 16:35:42",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 Stuttgart",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 Stuttgart",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "25.11.2026 16:39",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/615c0d15-b6a6-46e2-8c2a-5276f9db1cc7",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/reduced_service_construction1"
-    },
-    {
-      "id": "d3b5e203-713d-4820-8334-98b86c217865",
-      "disruptionId": "c59fb41d-1f89-4fc5-a87f-a69f92620b64",
-      "author": "REGIO_BY",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "RB 30, RB 31: Bahnhof Rückersdorf(Mfr)",
-      "summary": "Reparatur an der Strecke / Mehrere Gleise im Bahnhof gesperrt ",
-      "text": "<p>Es sind im <strong>Bahnhof Rückersdorf(Mfr) </strong>mehrere Gleise gesperrt.</p><p>Grund: <strong>Reparatur an der Strecke</strong></p><p><strong>Die Züge von Neunkirchen am Sand  in Richtung Nürnberg Hbf halten nicht in Rückersdorf(Mfr), da  der Bahnsteig der Gleise 2 und 3 wegen Bauarbeiten nicht erreichbar ist.Zwischen Rückersdorf(Mfr) und Ludwigshöhe verkehren Busse im Pendel, die sukzessive in die Fahrplanauskunft eingearbeitet werden.Bitte überprüfen Sie ihre Verbindung unmittelbar vor der Reise noch einmal.</strong></p><p>Weitere Informationen zu Verzögerungen und Zugausfällen finden Sie zudem in der Fahrplanauskunft auf&nbsp;www.bahn.de&nbsp;sowie im DB Navigator.</p>",
-      "durationBegin": "14.11.2026",
-      "mapHref": "https://karte.bahn.de/detail/c59fb41d-1f89-4fc5-a87f-a69f92620b64",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-07/d9703bca-6124-4ac2-b26c-84b461877e81st%25C3%25B6rungskarte_20261114-042946.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-07/d9703bca-6124-4ac2-b26c-84b461877e81st%25C3%25B6rungskarte_20261114-042946.png",
-          "info": "",
-          "alt": "Störungskarte 14.11.2026 04:29:46",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2026-12-07/b0313518-9ee5-48ec-b909-c0b8670bec2fFahrplanninfo%2BRB30%2BRB31%2BPendelverkehr%2BR%25C3%25BCckersdorf.pdf",
-          "label": "Fahrplanninfo RB30 RB31 Pendelverkehr Rückersdorf.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [
-        {
-          "href": "https://regional.bahn.de/regionen/bayern/fahrplan/aktuelle_betriebslage",
-          "label": "Aktuelle Betriebslage DB Regio Bayern",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RB 30",
-          "filterName": "RB 30 Nürnberg",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 31",
-          "filterName": "RB 31 Nürnberg",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "07.12.2026 06:37",
-      "expand": true,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/d3b5e203-713d-4820-8334-98b86c217865",
-      "magnoliaPath": "/aktuell/bayern/stop_moved_construction"
-    },
-    {
-      "id": "b7d05886-5812-48e1-a89b-4ac6c3f6bbd8",
-      "disruptionId": "2d4c0965-118f-40f7-9186-319359f882d3",
-      "author": "S_BAHN_S",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Esslingen(N) -> Bad Cannstatt: Haltausfälle und Ersatzverkehr mit Bussen",
-      "summary": "In der Nacht 17./18. Dezember von 22 Uhr bis 5 Uhr führt die DB InfraGO Bauarbeiten zwischen Esslingen und Bad Cannstatt durch. Es kommt zu folgenden Einschränkungen:",
-      "text": "<ul><li>Die Linie <strong>S1 Richtung Herrenberg </strong>hält nicht in Mettingen, Obertürkheim, Untertürkheim und Neckarpark.</li><li><strong>Ersatzverkehr mit Bussen (S1E) </strong>von Esslingen(N), Bahnhof/ZOB Bussteig 7 nach Bad Cannstatt, Bahnhof mit Halt in Mettingen Bahnhof, Obertürkheim Bahnhof (Göppinger Straße), Untertürkheim Bahnhof (Benzstraße), Neckarpark Bahnhof.</li></ul><p>Bitte berücksichtigen Sie diese Abweichungen bei Ihrer Reiseplanung und informieren Sie sich vorab über Ihre Reiseverbindungen. Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte auch unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p>",
-      "durationBegin": "17.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/2d4c0965-118f-40f7-9186-319359f882d3",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/1ab21d21-5e44-4117-961d-2b80b30c0271st%25C3%25B6rungskarte_20261126-105153.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/1ab21d21-5e44-4117-961d-2b80b30c0271st%25C3%25B6rungskarte_20261126-105153.png",
-          "info": "",
-          "alt": "Störungskarte 26.11.2026 10:51:53",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_stuttgart/2026-12-01/9022f766-7f79-493f-a7b0-c8b60537a48aFahrplan%2BErsatzverkehr%2BS1E%2B17.-18.12.pdf",
-          "label": "Fahrplan Ersatzverkehr S1E 17.-18.12.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Stuttgart",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.12.2026 14:29",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/b7d05886-5812-48e1-a89b-4ac6c3f6bbd8",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/stop_moved_construction"
-    },
-    {
-      "id": "7fdcc61e-a4fe-4d5d-b44f-717da58b5fae",
-      "disruptionId": "7d3f570e-6f83-4ff1-ad10-0ba3f6256dfd",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Verlegung Haltestelle \"Erbach Marktplatz\"",
-      "summary": "Wegen einer Vollsperrung der Hauptstraße in Erbach kann die Haltestelle Erbach Marktplatz nicht bedient werden. \nDer Ersatzhalt befindet sich an der Haltestelle \"Eltville Schwimmbad\"\n",
-      "text": "<p>Wegen einer Vollsperrung der Hauptstraße in Erbach kann die Haltestelle Erbach Marktplatz nicht bedient werden. </p><p>Der Ersatzhalt befindet sich an der Haltestelle \"Eltville Schwimmbad\"</p><p></p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/7d3f570e-6f83-4ff1-ad10-0ba3f6256dfd",
+      "headline": "Baubedingte Beeinträchtigungen zwischen Karlsruhe Hbf und Vaihingen (Enz)",
+      "summary": "Aufgrund von Bauarbeiten zwischen Karlsruhe-Durlach und Grötzingen kommt es am 16.12.2026 ab 15:00 Uhr bis Betriebsschluss zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Die Züge werden von Karlsruhe Hbf bis Vaihingen (Enz) in beide Richtungen umgeleitet. Die Halte Mühlacker und Pforzheim Hbf müssen entfallen.",
+      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>IC-Linie (Karlsruhe - Stuttgart - Nürnberg - Leipzig)</li></ul><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf&nbsp;bahn.de, im&nbsp;DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
+      "durationBegin": "16.12.2026",
+      "durationEnd": "17.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/e354f551-2006-4db1-a520-7d01404ba95f",
       "images": [],
       "downloads": [],
       "links": [],
       "properties": [
-        "REGIONAL"
+        "LONG_DISTANCE"
       ],
       "states": [
-        "HE"
+        "BW"
       ],
       "lines": [
         {
-          "name": "Bus 10A",
-          "filterName": "Bus 10A",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus 10B",
-          "filterName": "Bus 10B",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus 10E",
-          "filterName": "Bus 10E",
-          "property": "REGIONAL"
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
         }
       ],
-      "lastModified": "14.12.2026 00:01",
+      "lastModified": "15.12.2026 11:39",
       "expand": false,
       "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/7fdcc61e-a4fe-4d5d-b44f-717da58b5fae",
-      "magnoliaPath": "/aktuell/modified_service_construction"
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b1f8ac8a-237c-4545-acf3-f15ab25fa6ef",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/stop_moved_construction"
     },
     {
       "id": "436962d5-9cd8-4e2f-a11a-d956151945b6",
@@ -4100,321 +2654,62 @@
       "magnoliaPath": "/aktuell/unknown_effect_other_cause"
     },
     {
-      "id": "9f03f664-0af0-4887-bb62-aad0a8e06349",
-      "disruptionId": "8e4d585f-2d3d-4708-a12f-126a08227f19",
-      "author": "REGIO_NORDOST",
+      "id": "7a83323e-12f5-45aa-8e89-6714176f9ba0",
+      "disruptionId": "2296316a-599f-447f-b25e-21ac1a88f5ab",
+      "author": "S_BAHN_MUC",
       "cause": {
         "category": "construction",
         "label": "Bauarbeiten"
       },
-      "headline": "Baumaßnahme auf der Linie RE4 - Zugausfall und Ersatzverkehr zwischen Elstal <> Wustermark",
-      "summary": "Donnerstag, 17.12.2026, 08:00 Uhr bis Donnerstag, 17.12.2026, 13:40 Uhr",
-      "text": "<ul><li>Die Züge dieser Linie fallen in dem o.g. Zeitraum zwischen Wustermark&lt;&gt; Elstal aus</li><li>Reisende nutzen bitte den Ersatzverkehr</li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p></p>",
-      "durationBegin": "17.12.2026",
-      "durationEnd": "17.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/8e4d585f-2d3d-4708-a12f-126a08227f19",
+      "headline": "Baustelleninformation für die S1 in den Nächten vom 16. Dezember bis 18. Dezember 2026",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>16. Dezember bis 18. Dezember 2026 jeweils von 21:30 Uhr bis 00:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S1</p><p>🚧 <strong>Streckenabschnitt:</strong> Neufahrn ↔ Flughafen</p><p>❌ <strong>Einschränkungen: </strong>keine S-Bahn-Verkehr zwischen Neufahrn ↔ Flughafen</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p><strong>Hinweis</strong>: Auf der Linie S8 in Richtung Flughafen kommt es zu Zugausfälle/40-Minuten-Takt zwischen Johanneskirchen und Flughafen</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "16.12.2026",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/2296316a-599f-447f-b25e-21ac1a88f5ab",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-15/a125ee32-26d3-4fdd-a9f0-d2cd605390dbst%25C3%25B6rungskarte_20261214-120352.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-15/a125ee32-26d3-4fdd-a9f0-d2cd605390dbst%25C3%25B6rungskarte_20261214-120352.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/eb6cefe3-176d-498a-be9c-da446115c0d9st%25C3%25B6rungskarte_20261215-095657.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/eb6cefe3-176d-498a-be9c-da446115c0d9st%25C3%25B6rungskarte_20261215-095657.png",
           "info": "",
-          "alt": "Störungskarte 14.12.2026 12:03:52",
+          "alt": "Störungskarte 15.12.2026 09:56:57",
           "openInNewTab": true
         }
       ],
       "downloads": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-15/16f8923b-482e-49ed-9c93-385817c82a60Baufpl%2B10151-04%2BRE4_Wustermark%2B-%2BElstal_17.12.2026.pdf",
-          "label": "Baufpl 10151-04 RE4_Wustermark - Elstal_17.12.2026.pdf",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/8362e2f4-f5cd-4563-9f3e-f1b5a8ff2518Fpl%2BS1%2BEV%2BMNF-MFHT%2B16.02.-17.02.2027.pdf",
+          "label": "S1 EV MNF-MFHT 16.02.-17.02.2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/8be70815-a777-4332-8cf5-e21e32a16750S1%2BEV%2BMNF-MFHT%2B17.02.-18.02.2027.pdf",
+          "label": "S1 EV MNF-MFHT 17.02.-18.02.2027.pdf",
           "info": "",
           "openInNewTab": true
         }
       ],
       "links": [],
       "properties": [
-        "REGIONAL"
+        "SBAHN"
       ],
       "states": [
-        "BB"
+        "BY"
       ],
       "lines": [
         {
-          "name": "RE 4",
-          "filterName": "RE 4",
-          "property": "REGIONAL"
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
         }
       ],
-      "lastModified": "15.12.2026 06:49",
-      "expand": true,
+      "lastModified": "15.12.2026 09:59",
+      "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/9f03f664-0af0-4887-bb62-aad0a8e06349",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction2"
-    },
-    {
-      "id": "84d2ac42-829a-4930-83e4-76a2501cb192",
-      "disruptionId": "0fc4c32c-2f7e-444b-aecb-096677b39edc",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE7 - Zugausfälle und Ersatzverkehr zwischen Brand Tropical Islands <> Calau(Nl)",
-      "summary": "Sonntag, 13.12.2026, 03:00 Uhr bis Montag, 28.12.2026, 06:00 Uhr",
-      "text": "<ul><li>Die Züge dieser Linie fallen im o.g. Zeitraum zwischen Brand Tropical Islands &lt;&gt; Calau(Nl) aus</li><li>Reisende nutzen bitte den Ersatzverkehr </li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 25.11.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/0fc4c32c-2f7e-444b-aecb-096677b39edc",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/07bbbb0d-1267-4507-b941-f5e28f2c6ce4st%25C3%25B6rungskarte_20261123-100851.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/07bbbb0d-1267-4507-b941-f5e28f2c6ce4st%25C3%25B6rungskarte_20261123-100851.png",
-          "info": "",
-          "alt": "Störungskarte 23.11.2026 10:08:51",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/1fd91bfd-2153-44bc-a7f0-206ba82165a3Baufpl-RE7%2B-KW50-KW52%2B%2528K%25C3%25B6nigs%2BWusterhausen-%2529%2BBrand%2B-%2BCalau%2528Nl%2529-N1.pdf",
-          "label": "Baufpl-RE7 -KW50-KW52 (Königs Wusterhausen-) Brand - Calau(Nl).pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 15:21",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/84d2ac42-829a-4930-83e4-76a2501cb192",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction0"
-    },
-    {
-      "id": "1786b336-d90f-45cd-8e0c-d03ddd52eeca",
-      "disruptionId": "b73dee2f-e895-4c19-ac94-de1aa91e2638",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf den Linien RE2 und RE20 - Zugausfälle und Ersatzverkehr zwischen Lübben <> Cottbus Hbf",
-      "summary": "Sonntag, 13.12.2026, 00:00 Uhr bis Montag, 28.12.2026, 04:00 Uhr",
-      "text": "<p></p><p><strong>RE2    Nauen - Berlin - Königs Wusterhausen - Lübbenau(Spreew)</strong></p><ul><li>Die Züge dieser Linie fallen im o.g. Zeitraum zwischen Lübben(Spreewald) &lt;&gt; Cottbus Hbf aus</li><li>Einzelne Fahrten fallen darüber hinaus bereits ab Brand Tropical Islands, Halbe bzw. Bestensee an vereinzelten Tagen aus.</li><li>Reisende nutzen bitte den Ersatzverkehr</li><li>Der Ersatzverkehr der Linie RE2 bedient alle Unterwegshalte.</li></ul><p><strong>RE20  Berlin Hbf – Berlin Südkreuz – Flughafen BER – Lübbenau(Spreew)</strong></p><ul><li>Die Züge dieser Linie fallen im o.g. Zeitraum zwischen Flughafen BER &lt;&gt; Cottbus Hbf aus</li><li>Reisende nutzen bitte den Ersatzverkehr</li><li>Der Ersatzverkehr der Linie RE20 bedient nur die Haltestellen Lübben(Spreewald), Lübbenau(Spreewald) und Cottbus Hbf.</li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/b73dee2f-e895-4c19-ac94-de1aa91e2638",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/c42f5487-6218-4487-9de6-767dd4f38523st%25C3%25B6rungskarte_20261204-101853.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/c42f5487-6218-4487-9de6-767dd4f38523st%25C3%25B6rungskarte_20261204-101853.png",
-          "info": "",
-          "alt": "Störungskarte 04.12.2026 10:18:53",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/76ab6cd9-d38d-497b-99a5-6846e0641c1aBaufpl%2BRE2%2BKW50-KW52%2BCottbus%2B-%2BNauen.pdf",
-          "label": "Baufplan RE2 KW50-KW52 Lübben - Cottbus.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 2",
-          "filterName": "RE 2",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 20",
-          "filterName": "RE 20",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 15:14",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/1786b336-d90f-45cd-8e0c-d03ddd52eeca",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction19"
-    },
-    {
-      "id": "16293373-7967-4f73-910e-ac8837ffa469",
-      "disruptionId": "401d77d4-ef76-44ab-b93c-42045f869757",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf den Linien RE2 und RE20 -  Zugausfälle und Ersatzverkehr zwischen Lübben(Spreewald) <> Cottbus Hbf",
-      "summary": "Freitag, 08.01.2027, 21:00 Uhr bis Samstag, 16.01.2027, 02:00 Uhr",
-      "text": "<p><strong>RE2    Nauen - Berlin - Königs Wusterhausen - Lübbenau(Spreew) - Cottbus</strong></p><ul><li>Die Züge dieser Linie fallen im o.g. Zeitraum zwischen Lübben(Spreewald) &lt;&gt; Cottbus Hbf aus</li><li>Einzelne Fahrten fallen darüber hinaus bereits ab Brand Tropical Islands, Halbe bzw. Bestensee an vereinzelten Tagen aus.</li><li>Reisende nutzen bitte den Ersatzverkehr</li><li>Der Ersatzverkehr der Linie RE2 bedient alle Unterwegshalte.</li></ul><p><strong>RE20  Berlin Hbf – Berlin Südkreuz – Flughafen BER – Lübbenau(Spreew) (-Cottbus)</strong></p><ul><li>Die Züge dieser Linie fallen im o.g. Zeitraum zwischen Lübben(Spreewald) &lt;&gt; Cottbus Hbf aus</li><li>Reisende nutzen bitte den Ersatzverkehr</li><li>Der Ersatzverkehr der Linie RE20 bedient nur die Haltestellen Lübben(Spreewald), Lübbenau(Spreewald) und Cottbus Hbf.</li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 18.12.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "08.01.2027",
-      "durationEnd": "16.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/401d77d4-ef76-44ab-b93c-42045f869757",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/7f5f56cb-4203-4a65-abd9-9576f0e1ee56st%25C3%25B6rungskarte_20261214-135025.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/7f5f56cb-4203-4a65-abd9-9576f0e1ee56st%25C3%25B6rungskarte_20261214-135025.png",
-          "info": "",
-          "alt": "Störungskarte 14.12.2026 13:50:25",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/dde53e73-ce01-4a48-b85d-f7a9de17f609Baufpl%2B10101-2%252B30%2BNauen%2B-%2BCottbus%2B%2528RE2_RE20%2529%2B08.01.%2Bbis%2B15.01.27.pdf",
-          "label": "Baufpl 10101-2+30 Königs Wusterhausen - Cottbus (RE2_RE20) 08.01. bis 15.01.27.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 2",
-          "filterName": "RE 2",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 20",
-          "filterName": "RE 20",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 14:08",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/16293373-7967-4f73-910e-ac8837ffa469",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction8"
-    },
-    {
-      "id": "7169f992-0196-4e9c-b361-c56245884f83",
-      "disruptionId": "2c67542b-42bc-485e-93d1-0a7e18f6b4ef",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE7 - Zugausfälle und Ersatzverkehr zwischen Brand Tropical Islands <> Calau(Nl) ",
-      "summary": "Freitag, 08.01.2027, 20:00 Uhr bis Freitag, 15.01.2027, 21:00 Uhr",
-      "text": "<ul><li>Die Züge dieser Linie fallen im o.g. Zeitraum zwischen Brand Tropical Islands &lt;&gt; Calau(Nl) aus</li><li>Reisende nutzen bitte den Ersatzverkehr</li></ul><p></p><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 18.12.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "08.01.2027",
-      "durationEnd": "15.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/2c67542b-42bc-485e-93d1-0a7e18f6b4ef",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/70b68859-560e-49d0-b36c-22d66addb222st%25C3%25B6rungskarte_20261214-134034.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/70b68859-560e-49d0-b36c-22d66addb222st%25C3%25B6rungskarte_20261214-134034.png",
-          "info": "",
-          "alt": "Störungskarte 14.12.2026 13:40:34",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/f4c59ff3-ceff-488b-8e64-b52f26da5519Baufpl%2B10101-7%2B-%2BMedewitz%2528M%2529-Dessau%2BHbf%2B%2528RE7%2529%2B05._06.01.27%2Bund%2BBrand%2528NL%2529-Calau%2528NL%2529_%2528RE7%2529%2B-%2B08.01.27%2Bbis%2B15.01.27_.pdf",
-          "label": "Baufpl 10101-7 - Medewitz(M)-Dessau Hbf (RE7) 05._06.01.27 und Brand(NL)-Calau(NL)_(RE7) - 08.01.27 bis 15.01.27_.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 13:43",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/7169f992-0196-4e9c-b361-c56245884f83",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction5"
-    },
-    {
-      "id": "326bfe1d-eb69-42b3-9d7e-fecc1a2e859a",
-      "disruptionId": "58e5f790-d3ca-408a-9ddb-b2d028cee1f4",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE7 - Zugausfälle zwischen Medewitz(Mark) <> Dessau Hbf",
-      "summary": "Dienstag, 05.01.2027, 21:30 Uhr bis Mittwoch, 06.01.2027, 05:20 Uhr",
-      "text": "<ul><li>Einige Züge dieser Linie fallen in der Nacht zwischen Medewitz(Mark) &lt;&gt; Dessau Hbf aus und werden durch Busse ersetzt</li></ul><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 18.12.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "05.01.2027",
-      "durationEnd": "06.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/58e5f790-d3ca-408a-9ddb-b2d028cee1f4",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/54604791-7670-4b71-baf5-b58f57aa9eb6st%25C3%25B6rungskarte_20261214-131218.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/54604791-7670-4b71-baf5-b58f57aa9eb6st%25C3%25B6rungskarte_20261214-131218.png",
-          "info": "",
-          "alt": "Störungskarte 14.12.2026 13:12:18",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-14/f724e66c-7b03-4772-ab2a-874229205b11Baufpl%2B10101-7%2B-%2BMedewitz%2528M%2529-Dessau%2BHbf%2B%2528RE7%2529%2B05._06.01.27%2Bund%2BBrand%2528NL%2529-Calau%2528NL%2529_%2528RE7%2529%2B-%2B08.01.27%2Bbis%2B15.01.27_.pdf",
-          "label": "Baufpl 10101-7 - Medewitz(M)-Dessau Hbf (RE7) 05._06.01.27 und Brand(NL)-Calau(NL)_(RE7) - 08.01.27 bis 15.01.27_.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 13:36",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/326bfe1d-eb69-42b3-9d7e-fecc1a2e859a",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction4"
+      "detailPagePath": "/service/fahrplaene/7a83323e-12f5-45aa-8e89-6714176f9ba0",
+      "magnoliaPath": "/aktuell/bayern/additional_service_construction"
     },
     {
       "id": "ce3acbea-0711-4c54-be21-5474549c38e2",
@@ -4474,229 +2769,6 @@
       "magnoliaPath": "/aktuell/bayern/additional_service_construction0"
     },
     {
-      "id": "7a83323e-12f5-45aa-8e89-6714176f9ba0",
-      "disruptionId": "2296316a-599f-447f-b25e-21ac1a88f5ab",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S1 in den Nächten vom 16. Dezember bis 18. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>16. Dezember bis 18. Dezember 2026 jeweils von 21:30 Uhr bis 00:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S1</p><p>🚧 <strong>Streckenabschnitt:</strong> Neufahrn ↔ Flughafen</p><p>❌ <strong>Einschränkungen: </strong>keine S-Bahn-Verkehr zwischen Neufahrn ↔ Flughafen</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p><strong>Hinweis</strong>: Auf der Linie S8 in Richtung Flughafen kommt es zu Zugausfälle/40-Minuten-Takt zwischen Johanneskirchen und Flughafen</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/2296316a-599f-447f-b25e-21ac1a88f5ab",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/4dce98ba-038d-4f87-b7c6-cb23a64fdb44st%25C3%25B6rungskarte_20261211-121409.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/4dce98ba-038d-4f87-b7c6-cb23a64fdb44st%25C3%25B6rungskarte_20261211-121409.png",
-          "info": "",
-          "alt": "Störungskarte 11.12.2026 12:14:09",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/08103c59-bd6a-4809-94ab-51b56b3c972fS1%2BEV%2BMNF-MFHT%2B17.02.-18.02.2027.pdf",
-          "label": "S1 EV MNF-MFHT 17.02.-18.02.2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/d3977f92-6567-4dbc-899f-36ec9e977a76Fpl%2BS1%2BEV%2BMNF-MFHT%2B16.02.-17.02.2027.pdf",
-          "label": "S1 EV MNF-MFHT 16.02.-17.02.2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "11.12.2026 13:12",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/7a83323e-12f5-45aa-8e89-6714176f9ba0",
-      "magnoliaPath": "/aktuell/bayern/additional_service_construction"
-    },
-    {
-      "id": "3c864d0e-2449-4017-93ae-db7a4d5d78ac",
-      "disruptionId": "b36649d5-f841-4da4-b3a5-cc1f1d59950c",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RB21 - Zugausfälle und Ersatzverkehr zwischen Elstal <> Golm/Potsdam Hbf",
-      "summary": "Dienstag, 15.12.2026, 21:20 Uhr bis Freitag, 18.12.2026, 05:00 Uhr",
-      "text": "<ul><li>In der <strong>Nacht 15./16.12.26</strong> fallen die Züge RB18275 und RB18240 zwischen Wustermark &lt;&gt; Potsdam Hbf aus und werden durch Busse ersetzt</li><li>Die Züge dieser Linien fallen <strong>am 17.12.26 von 8:40 Uhr bis 14 Uhr</strong> zwischen Elstal &lt;&gt; Golm aus und werden durch Busse ersetzt</li><li><strong>Am 18.12.26</strong> fällt Zug RB18241 zwischen Elstal &gt; Wustermark aus und wird durch Bus ersetzt</li></ul><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 13.12.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/b36649d5-f841-4da4-b3a5-cc1f1d59950c",
-      "images": [],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-11/ea1c84aa-6915-46df-ad66-63176a55b131Baufpl%2B10151-21_Elstal%2B-%2BGolm%2B-%2BPotsdam_%2528RB21%2529_15.12.2026-18.12.2026.pdf",
-          "label": "Baufpl 10151-21_Elstal - Golm - Potsdam_(RB21)_15.12.2026-18.12.2026.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RB 21",
-          "filterName": "RB 21",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "11.12.2026 09:06",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/3c864d0e-2449-4017-93ae-db7a4d5d78ac",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction"
-    },
-    {
-      "id": "925ccdff-9578-42ec-855a-bb7928d19dc3",
-      "disruptionId": "98578bc8-1d8e-47c0-a08b-b73f62afe8a9",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE2 - Lübbenau(Spreewald) und Cottbus Hbf",
-      "summary": "Sonntag, 13.12.2026, 00:00 Uhr bis Samstag, 11.12.2027, 23:59 Uhr",
-      "text": "<p>DB InfraGO beginnt zum Fahrplanwechsel im Dezember 2026 mit dem zweigleisigen Ausbau der Bahnstrecke Lübbenau–Cottbus und schafft damit die infrastrukturellen Voraussetzungen für einen Halbstundentakt zwischen Berlin und Cottbus. Daher wird die gesamte Strecke für die Hauptarbeiten bis Ende 2027 gesperrt.</p><p>Damit einhergehend ist eine Sperrung des Regionalverkehrs auf dem Streckenabschnitt Lübbenau &lt;&gt; Cottbus und der Linie RE2. Eine schienengebundene Anbindung von Cottbus an Berlin wird über die verlängerte Linie RE20 von Lübbenau über Calau sichergestellt.</p><p><strong>RE2    Nauen - Berlin - Königs Wusterhausen - Lübbenau(Spreew)</strong></p><p>Die Züge der Linie RE2 entfallen zwischen Lübbenau und Cottbus und verkehren daher verkürzt auf dem Streckenabschnitt Nauen über Berlin und Königs Wusterhausen nach Lübbenau. Zwischen Lübbenau und Cottbus ist ein umfangreicher Schienenersatzverkehr geplant.</p><p>Der Ersatzverkehr bedient folgende Haltestellen:</p><ul><li>Lübbenau (Spreewald), Bahnhof</li><li>Raddusch Abzweig, Vetschau</li><li>Vetschau Busbahnhof (Bussteig 3)</li><li>Vetschau, ITS</li><li>Limberg, Gasthaus</li><li>Kolkwitz, Rathaus</li><li>Cottbus, Spreewaldbahnhof</li><li>Cottbus, Hauptbahnhof (Bussteig 9)</li></ul><p><strong>RE7   Berlin - Königs Wusterhausen - Lübbenau(Spreew) - Calau(NL) - Senftenberg</strong></p><p>Die Züge der Linie RE7 verkehren weitestgehend und bis auf wenige Zeiträume unverändert. Wir informieren dazu zu einem späteren Zeitpunkt erneut.</p><p><strong>RE20  Berlin Hbf – Berlin Südkreuz – Flughafen BER – Lübbenau(Spreew) (-Cottbus)</strong></p><p>Die Züge der Linie RE20 werden über Lübbenau verlängert und verkehren über die Umleitungsstrecke Calau weiter in Richtung Cottbus</p><p></p><p></p><p>Unter der Verlinkung finden Sie zahlreiche weiterführende Informationen zur Baumaßnahme und dem Schienenersatzverkehr auf der Informationsseite des VBB und der des Bauprojektes.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "11.12.2027",
-      "mapHref": "https://karte.bahn.de/detail/98578bc8-1d8e-47c0-a08b-b73f62afe8a9",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/1ce41f61-48ac-4786-b779-91c51f4485a0st%25C3%25B6rungskarte_20261030-151904.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/1ce41f61-48ac-4786-b779-91c51f4485a0st%25C3%25B6rungskarte_20261030-151904.png",
-          "info": "",
-          "alt": "Störungskarte 30.10.2026 15:19:04",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/34d3c1f5-60b3-4cff-94bb-1d4f49812604fahrplan-ersatzverkehr-re2-luebbenau-cottbus.pdf",
-          "label": "Fahrplan Ersatzverkehr RE2 Luebbenau-Cottbus.pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/38ce1490-402a-48d1-aa04-26d9c0e9133eBauplakat_RE2_RE7_RE20_final_Ansicht.pdf",
-          "label": "Bauplakat_RE2_RE7_RE20.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [
-        {
-          "href": "https://bauprojekte.deutschebahn.com/p/luebbenau-cottbus",
-          "label": "Hintergrundinformation zum Bauprojekt von DB InfraGO",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.vbb.de/unterwegs-im-vbb/baustellen-bei-regional-und-s-bahn/sperrung-der-teilstrecke-luebbenau-cottbus/",
-          "label": "VBB Infoseite zur Baumaßnahme Lübbenau - Cottbus",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 2",
-          "filterName": "RE 2",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "10.12.2026 16:43",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/925ccdff-9578-42ec-855a-bb7928d19dc3",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction86"
-    },
-    {
-      "id": "d71571f2-7450-4738-beb7-1a2f2e69b7cc",
-      "disruptionId": "c1c1db3f-7671-415b-8762-56c677d1e756",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE4 - Lübeck Hbf <> Grevesmühlen",
-      "summary": "Sonntag, 13.12.2026, 00:00 Uhr bis Samstag, 11.12.2027, 23:59 Uhr",
-      "text": "<p>Für das gesamte Fahrplanjahr 2027 ist der Streckenabschnitt <strong>Lübeck Hbf &lt;&gt; Grevesmühlen</strong> ab Sonntag, den <strong>13.12.2026</strong> für den Zugverkehr gesperrt. Von dieser Maßnahme sind die Fahrten der <strong>Linie RE4</strong> betroffen.</p><p>Zur Sicherstellung der Verkehrsbedienung wird im Zeitraum vom <strong>13.12.2026 bis 14.05.2027</strong> sowie vom <strong>10.07.2027 bis 11.12.2027</strong> ein Schienenersatzverkehr auf den Streckenabschnitten <strong>Lübeck Hbf &lt;&gt; Grevesmühlen</strong> sowie <strong>Grieben (Mecklenburg) &lt;&gt; Grevesmühlen</strong> eingerichtet.</p><p>Folgende SEV-Linienvarianten kommen zum Einsatz:</p><ul><li>RE4 Bus SEV: verkehrt zwischen Lübeck Hbf &lt;&gt; Grevesmühlen ohne Halt in Grieben.</li><li>RE4 Bus SEV: verkehrt zwischen Grieben, Dorf &lt;&gt; Grevesmühlen.</li></ul><p>Bitte beachten Sie, dass der Ersatzverkehr im Zeitraum vom <strong>15.05.2027 bis 09.07.2027</strong> über Grevesmühlen hinaus ausgeweitet wird und voraussichtlich den Abschnitt <strong>Lübeck Hbf &lt;&gt; Bützow</strong> bedienen wird. Weitere Informationen zu diesem Zeitraum werden veröffentlicht, sobald die entsprechenden Planungsgrundlagen vorliegen.</p><p>Aufgrund von Straßenbauarbeiten im Bereich Lübeck, Ratzeburger Allee, die während des Regel-Ersatzverkehrs durchgeführt werden sollen, kann die Ersatzhaltestelle Lübeck, Fahlenkampsweg nicht angefahren werden. Als Ersatz werden auf der Umleitungsstrecke die Haltestellen Lübeck, Bertramshof sowie Lübeck, Hüxtertorallee bedient.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "11.12.2027",
-      "mapHref": "https://karte.bahn.de/detail/c1c1db3f-7671-415b-8762-56c677d1e756",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/84c22eeb-22d9-409c-9216-e86d4df84b21st%25C3%25B6rungskarte_20261106-154922.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/84c22eeb-22d9-409c-9216-e86d4df84b21st%25C3%25B6rungskarte_20261106-154922.png",
-          "info": "",
-          "alt": "Störungskarte 06.11.2026 15:49:22",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-10/4da6b6ed-7b1d-49c4-9acb-33df01d87e9dStreckenfahrplan_RE4West_MV_bis_2705.pdf",
-          "label": "Linienfahrplan_RE4West_MV_bis_2705.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RE 4",
-          "filterName": "RE 4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "10.12.2026 16:38",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/d71571f2-7450-4738-beb7-1a2f2e69b7cc",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction7"
-    },
-    {
       "id": "a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "disruptionId": "0f50d736-d6cb-473f-82be-f1a55b325049",
       "author": "REGIO_SUEDOST",
@@ -4751,244 +2823,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
-    },
-    {
-      "id": "0adf9c97-d692-4c32-bede-2db8eac92083",
-      "disruptionId": "bf616b87-875b-4b82-b586-10b8206920b9",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf den Linien S2 und S3 - Zugausfälle und Ersatzverkehr Rostock Hbf <> Güstrow",
-      "summary": "Montag, 14.12.2026, 22:00 Uhr bis Samstag, 19.12.2026, 01:00 Uhr",
-      "text": "<p><strong>S2      Warnemünde – Rostock – Schwaan - Güstrow</strong></p><ul><li>Die Züge S33435 und S33434 fallen <strong>am 14.12.26</strong> zwischen Rostock Hbf &lt;&gt; Güstrow aus und werden durch Bus ersetzt</li></ul><p><strong>S3      Warnemünde – Rostock – Laage - Güstrow</strong></p><ul><li>Die Züge S33475 und S33476 fallen <strong>am 17.12.26 und 18.12.26</strong> zwischen Rostock Hbf &lt;&gt; Güstrow aus und werden durch Bus ersetzt</li></ul><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 09.12.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "19.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/bf616b87-875b-4b82-b586-10b8206920b9",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-01/0c625dbe-f5a5-4832-bfe6-0be3fad2bb04st%25C3%25B6rungskarte_20261201-145135.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-01/0c625dbe-f5a5-4832-bfe6-0be3fad2bb04st%25C3%25B6rungskarte_20261201-145135.png",
-          "info": "",
-          "alt": "Störungskarte 01.12.2026 14:51:35",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-12-01/6f9302a1-ceb5-4206-8d17-5c0e20c3b2d3Baufpl_MV_S2%252BS3_Rostock%2B-%2BG%25C3%25BCstrow_14.12.2026-18.12.2026.pdf",
-          "label": "Baufpl_MV_S2+S3_Rostock - Güstrow_14.12.2026-18.12.2026.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.12.2026 14:59",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/0adf9c97-d692-4c32-bede-2db8eac92083",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction17"
-    },
-    {
-      "id": "42cda9e3-5bfe-407a-9dd3-34aea772fa92",
-      "disruptionId": "f9f250ee-3127-4866-9824-e41188cd789f",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baumaßnahme auf der Linie RE7 - Zugausfälle und Ersatzverkehr zwischen Wiesenburg(Mark) <> Dessau Hbf ",
-      "summary": "Donnerstag, 17.12.2026, 22:00 Uhr bis Freitag, 18.12.2026, 06:00 Uhr",
-      "text": "<ul><li>Einige Züge dieser Linie fallen in der Nacht zwischen Wiesenburg(Mark) &lt;&gt; Dessau Hbf aus und werden durch Busse ersetzt</li></ul><p>Bitte achten Sie auf die vom Zugverkehr abweichenden (früheren/späteren) Fahrzeiten des Ersatzverkehrs.</p><p>Bitte beachten Sie außerdem, dass die Haltestellen des Ersatzverkehrs nicht immer direkt an den jeweiligen Bahnhöfen liegen. In den Bussen des Ersatzverkehrs ist die Beförderung von Fahrrädern, Rollstühlen und Kinderwagen nur eingeschränkt möglich, wobei Fahrräder Nachrang haben – das Buspersonal entscheidet im Einzelfall über die Fahrradmitnahme.</p><p>✅ Die geänderten Fahrpläne sind ab 25.11.26 in der Reiseauskunft unter bahn.de, im DB Navigator sowie in der VBB-App „Bus&amp;Bahn“ abrufbar.</p>",
-      "durationBegin": "17.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/f9f250ee-3127-4866-9824-e41188cd789f",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-11-23/1b7183e3-6d65-46cb-8643-f7ed4e06fe3fst%25C3%25B6rungskarte_20261123-101733.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-11-23/1b7183e3-6d65-46cb-8643-f7ed4e06fe3fst%25C3%25B6rungskarte_20261123-101733.png",
-          "info": "",
-          "alt": "Störungskarte 23.11.2026 10:17:33",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nordost/2026-11-23/998155d6-3d0b-4b20-96b2-5059055882f0Baufpl-RE7%2B-KW50-KW52%2B%2528K%25C3%25B6nigs%2BWusterhausen-%2529%2BBrand%2B-%2BCalau%2528Nl%2529-N1.pdf",
-          "label": "Baufpl-RE7 -KW50-KW52 (Königs Wusterhausen-) Brand - Calau(Nl)-N1.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "23.11.2026 10:23",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/42cda9e3-5bfe-407a-9dd3-34aea772fa92",
-      "magnoliaPath": "/aktuell/nordost/additional_service_construction3"
-    },
-    {
-      "id": "963fff02-06f5-4a69-9682-542b6d62453b",
-      "disruptionId": "331039fd-4dc5-4e02-8f7e-362f6e833fdd",
-      "author": "SUEDOSTBAYERNBAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "RB 40 / Mühldorf - München / Sonntag, 13.12.2026 bis Mittwoch, 23.12.2026 / Bauarbeiten",
-      "summary": "von Sonntag, 13.12.2026 bis Mittwoch, 23.12.2026",
-      "text": "<p>Dieser Zug entfällt aufgrund von Bauarbeiten. Ersatzverkehr mit Bussen ist eingerichtet. Die Ersatzbusse sind systembedingt erst ab 21.10.2026 in den Auskunftsmedien sichtbar.</p><p>Mehr Infos unter: www.suedostbayernbahn.de/baustellen</p>",
-      "durationBegin": "16.10.2026",
-      "durationEnd": "23.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/331039fd-4dc5-4e02-8f7e-362f6e833fdd",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RB 40",
-          "filterName": "RB 40",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 4",
-          "filterName": "RE 4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "16.10.2026 10:41",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/963fff02-06f5-4a69-9682-542b6d62453b",
-      "magnoliaPath": "/aktuell/suedostbayernbahn/additional_service_construction"
-    },
-    {
-      "id": "19f0f6df-42ab-4cff-8806-89fa3dd8dcf3",
-      "disruptionId": "c483ac64-a60c-474a-84ed-898e5d06d287",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "S2 Markt Schwaben ↔ Riem: Reparatur an einem Signal",
-      "summary": "Zwischen Markt Schwaben und Riem kommt es zu Verspätungen von bis zu 10 Minuten und Teilausfällen.",
-      "text": "<p>Der Grund hierfür ist eine Reparatur an einem Signal im Bereich Feldkirchen.</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/c483ac64-a60c-474a-84ed-898e5d06d287",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/30e46926-ea4b-461f-9e6f-5738775a103ast%25C3%25B6rungskarte_20261215-044112.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/30e46926-ea4b-461f-9e6f-5738775a103ast%25C3%25B6rungskarte_20261215-044112.png",
-          "info": "",
-          "alt": "Störungskarte 15.12.2026 04:41:12",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "15.12.2026 07:53",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/19f0f6df-42ab-4cff-8806-89fa3dd8dcf3",
-      "magnoliaPath": "/aktuell/bayern/significant_delays_technical_problem_railway_section"
-    },
-    {
-      "id": "0f540afd-fc42-45a1-a982-39c4c1cbfefe",
-      "disruptionId": "3cbd197d-a786-4f6e-b323-ac211870da15",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "S4, S6 Grafing Bahnhof ↔ Trudering: Bauarbeiten",
-      "summary": "Zwischen Grafing Bahnhof und Trudering kommt es in Richtung stadteinwärts zu Verspätungen von bis zu 10 Minuten und vereinzelt vorzeitigen Zugwenden.",
-      "text": "<p>Der Grund hierfür sind Bauarbeiten.</p>",
-      "durationBegin": "15.12.2026",
-      "durationEnd": "15.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/3cbd197d-a786-4f6e-b323-ac211870da15",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/4f2e7c5c-75bb-4dc2-b5f9-e1fbbd6e2272st%25C3%25B6rungskarte_20261215-074719.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-15/4f2e7c5c-75bb-4dc2-b5f9-e1fbbd6e2272st%25C3%25B6rungskarte_20261215-074719.png",
-          "info": "",
-          "alt": "Störungskarte 15.12.2026 07:47:19",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 6",
-          "filterName": "S 6 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "15.12.2026 07:50",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/0f540afd-fc42-45a1-a982-39c4c1cbfefe",
-      "magnoliaPath": "/aktuell/bayern/significant_delays_construction"
     },
     {
       "id": "23f94fa8-39ad-4bb1-8d03-4db1e9d9167a",
@@ -5061,49 +2895,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/26e2a682-17a1-4240-b084-c4c33e64c83e",
       "magnoliaPath": "/aktuell/other_effect_unknown_cause0"
-    },
-    {
-      "id": "23164493-dbef-4c33-a222-83e6dd801e31",
-      "disruptionId": "d5a2f810-f0fe-46d0-85c1-f15a5247e7c9",
-      "author": "S_BAHN_S",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Schorndorf: Bauarbeiten an der Unterführung",
-      "summary": "Einschränkungen bei Aufzügen zu Bahnsteigen und Unterführung",
-      "text": "<p>Im Bahnhof Schorndorf finden derzeit umfangreiche Bauarbeiten statt, weshalb es zu Einschränkungen bei Aufzügen zu Bahnsteigen und der Unterführung kommt. Bitte folgen Sie der ausgeschilderten Umleitung.</p>",
-      "durationBegin": "03.08.2026",
-      "durationEnd": "31.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/d5a2f810-f0fe-46d0-85c1-f15a5247e7c9",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.s-bahn-stuttgart.de/s-stuttgart/Betriebslage",
-          "label": "Weiterführende Informationen",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 Stuttgart",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "10.12.2026 15:47",
-      "expand": true,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/23164493-dbef-4c33-a222-83e6dd801e31",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/other_effect_construction"
     },
     {
       "id": "b225f9d8-5087-41e5-b266-56cf6e0178b4",
@@ -5268,49 +3059,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/edc0a228-f709-4a7d-9e89-bd8b9f4cbb26",
       "magnoliaPath": "/aktuell/nrw/other_effect_construction0"
-    },
-    {
-      "id": "4dd1cf12-e95e-4d9d-8fdf-606d7fa9b204",
-      "disruptionId": "87e58f66-4f1d-4908-aef7-c81f76732ee6",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "other_cause",
-        "label": "Nähere Informationen in Kürze"
-      },
-      "headline": "RE4: Information",
-      "summary": "Der Halt in Oertzenhof ist ab dem 13.12.26 ein Bedarfshalt. Der Zug hält dort nur auf Verlangen. Bitte Stopptaste betätigen oder gut sichtbar am Bahnsteig stehen. Bitte machen Sie auch das Zugpersonal auf Ihren Haltewunsch aufmerksam.",
-      "text": "<p></p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "03.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/87e58f66-4f1d-4908-aef7-c81f76732ee6",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RE 4",
-          "filterName": "RE 4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "10.12.2026 13:27",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/4dd1cf12-e95e-4d9d-8fdf-606d7fa9b204",
-      "magnoliaPath": "/aktuell/nordost/unknown_effect_other_cause0"
     },
     {
       "id": "4e2aae8f-7674-4845-9157-77c87b6a7131",
