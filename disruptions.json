@@ -312,6 +312,51 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "04126298-5454-49bf-b5d6-621e78abb67a",
+      "disruptionId": "471f32aa-551f-4140-b47d-d4efc3d2a3e2",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "S1 Freising/Flughafen: Reparatur an der Strecke",
+      "summary": "Erneut verkehren die Züge ab Neufahrn komplett zum Flughafen, beginnend mit folgenden S-Sahnen:",
+      "text": "<p>S 1 Neufahrn Abfahrt 05:36 Uhr → Freising Ankunft 05:44 Uhr</p><p>S 1 Freising Abfahrt 05:55 Uhr → Neufahrn Ankunft 06:03 Uhr</p><p>Wir haben für Sie einen <strong>Ersatzverkehr </strong>mit <strong>Bussen </strong>zwischen <strong>Neufahrn </strong>und <strong>Freising </strong>eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Der Grund hierfür ist eine Reparatur an der Strecke im Bereich Pulling.</p>",
+      "durationBegin": "17.12.2026",
+      "durationEnd": "17.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/471f32aa-551f-4140-b47d-d4efc3d2a3e2",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-17/9acac433-f2fe-42bc-a798-557fe04790dast%25C3%25B6rungskarte_20261217-021145.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-17/9acac433-f2fe-42bc-a798-557fe04790dast%25C3%25B6rungskarte_20261217-021145.png",
+          "info": "",
+          "alt": "Störungskarte 17.12.2026 02:11:45",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "17.12.2026 03:09",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/04126298-5454-49bf-b5d6-621e78abb67a",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section10"
+    },
+    {
       "id": "fe1fa1d6-dfee-4699-9b0a-8cb769f4a247",
       "disruptionId": "58f43350-fcb8-4965-894e-b18b8efcc57a",
       "author": "S_BAHN_MUC",
@@ -815,57 +860,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/b24ef5ae-9d8b-4f15-bd21-d672d167c6e6",
       "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section46"
-    },
-    {
-      "id": "16febc84-f798-44c6-86fd-429f1cbe3667",
-      "disruptionId": "a5963a92-0548-4988-b40b-5f65bbe5f0d7",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S 2 in der Nacht vom Mittwoch, 16. Dezember auf 17. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>Mittwoch, 16. Dezember auf 17. Dezember 2026 von 23:50 Uhr bis 03:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S 2</p><p>🚧 <strong>Streckenabschnitt:</strong> Markt Schwaben ↔ Erding</p><p>❌ <strong>Einschränkungen: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Trafo - Transport</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "17.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/a5963a92-0548-4988-b40b-5f65bbe5f0d7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/65fe2398-0008-4c38-8cc8-e99e5b9c22b4st%25C3%25B6rungskarte_20261202-105803.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/65fe2398-0008-4c38-8cc8-e99e5b9c22b4st%25C3%25B6rungskarte_20261202-105803.png",
-          "info": "",
-          "alt": "Störungskarte 02.12.2026 10:58:03",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-02/8c448076-72b6-413b-bc52-3d50aa950c42Fpl%2BSEV%2BMSB-MER%2B15-17%2BDez.pdf",
-          "label": "S 2 Ersatzverkehr Markt Schwaben - Erding Nacht 16./17.12.26",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "02.12.2026 11:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/16febc84-f798-44c6-86fd-429f1cbe3667",
-      "magnoliaPath": "/aktuell/bayern/no_service_construction27"
     },
     {
       "id": "cb588244-e5dc-4cf9-8649-1fdcb4352dde",
@@ -1908,51 +1902,6 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
-      "id": "327a7cff-3da9-4c03-ad97-1f5a1ea32bdf",
-      "disruptionId": "77a7c996-7445-409e-8f44-9cc5d6f0e6b9",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "S1 Freising/Flughafen: Reparatur an der Strecke bei Pulling",
-      "summary": "Aktuell verkehren die Züge ab Neufahrn komplett zum Flughafen.",
-      "text": "<p>Wir haben für Sie einen <strong>Ersatzverkehr </strong>mit <strong>Bussen </strong>zwischen <strong>Neufahrn </strong>und <strong>Freising </strong>eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p><strong>Der Ersatzverkehr zwischen Neufahrn und Freising endet mit 00:00 Uhr.</strong></p><p><strong>Folgende S-Bahnen fahren fahrplanmäßig ab Neufahrn nach Freising/Flughafen:</strong></p><p>S1 Neufahrn Abfahrt 00:16 Uhr → Freising Ankunft 00:24 Uhr</p><p>S1 Neufahrn Abfahrt 00:56 Uhr → Freising Ankunft 01:04 Uhr</p><p>S1 Neufahrn Abfahrt 01:36 Uhr → Freising Ankunft 01:44 Uhr</p><p>S1 Neufahrn Abfahrt 02:16 Uhr → Freising Ankunft 02:24 Uhr</p><p><strong>Zudem fährt</strong></p><p>S1 Freising Abfahrt 00:14 Uhr → Leuchtenbergring Ankunft 01:06 Uhr<strong> auf dem Regelweg.</strong></p><p>Der Grund hierfür ist eine Reparatur an der Strecke im Bereich Pulling.</p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "17.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/77a7c996-7445-409e-8f44-9cc5d6f0e6b9",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-16/15137244-005b-4c5c-a80f-023765bb10cast%25C3%25B6rungskarte_20261216-140911.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-16/15137244-005b-4c5c-a80f-023765bb10cast%25C3%25B6rungskarte_20261216-140911.png",
-          "info": "",
-          "alt": "Störungskarte 16.12.2026 14:09:11",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "16.12.2026 22:07",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/327a7cff-3da9-4c03-ad97-1f5a1ea32bdf",
-      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section5"
-    },
-    {
       "id": "c39d8330-b425-4d44-b93e-e38e3327f7a9",
       "disruptionId": "9683de4c-1ef3-43d5-bcde-89ae76cd427f",
       "author": "S_BAHN_MUC",
@@ -2372,43 +2321,6 @@
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction"
     },
     {
-      "id": "e59ae789-0a74-427b-8eeb-0fb20b277134",
-      "disruptionId": "81134b0f-526e-4b14-927f-7d3e523061fc",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Kurzfristige Bauarbeiten",
-      "summary": "Haltausfälle im Abschnitt Vaihingen Enz und Karlsruhe Durlach",
-      "text": "<p>Aufgrund von kurzfristigen Bauarbeiten kommt es zu Haltausfällen zwischen 15:00 Uhr und 22:00 Uhr. Bitte prüfen Sie ihre Verbindung vor Fahrtantritt</p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "17.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/81134b0f-526e-4b14-927f-7d3e523061fc",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "16.12.2026 12:21",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/e59ae789-0a74-427b-8eeb-0fb20b277134",
-      "magnoliaPath": "/aktuell/stop_moved_construction"
-    },
-    {
       "id": "b1f8ac8a-237c-4545-acf3-f15ab25fa6ef",
       "disruptionId": "e354f551-2006-4db1-a520-7d01404ba95f",
       "author": "FERNVERKEHR_AG",
@@ -2495,64 +2407,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/436962d5-9cd8-4e2f-a11a-d956151945b6",
       "magnoliaPath": "/aktuell/bayern/modified_service_construction5"
-    },
-    {
-      "id": "8c284278-f773-45e7-92cc-c00f8d518425",
-      "disruptionId": "451277cb-c5bf-4810-8b70-eb66f08d2fe0",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S8 in den Nächten vom 16. Dezember bis 18. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>16. Dezember bis 18. Dezember 2026 jeweils von 21:20 Uhr bis 02:20 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S8</p><p>🚧 <strong>Streckenabschnitt:</strong> Johanneskirchen ↔ Flughafen</p><p>❌ <strong>Einschränkungen: </strong>Zugausfälle und 40-Minuten-Takt zwischen Johanneskirchen und Flughafen</p><p><strong>Hinweis</strong>:</p><ul><li>Bitte beachten Sie, dass gleichzeitig Bauarbeiten auf der Linie S1 stattfinden. Zwischen Neufahrn und Flughafen besteht ein Ersatzverkehr mit Bussen.</li></ul><p>↪️<strong>&nbsp;Alternative: </strong>Nächste S8</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/451277cb-c5bf-4810-8b70-eb66f08d2fe0",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/c7e9711e-69a0-4e74-b848-270a0f9a9c36st%25C3%25B6rungskarte_20261211-131336.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/c7e9711e-69a0-4e74-b848-270a0f9a9c36st%25C3%25B6rungskarte_20261211-131336.png",
-          "info": "",
-          "alt": "Störungskarte 11.12.2026 13:13:36",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/f169231f-8efe-45ba-a5b1-081f26367329S8%2BMJK-MFHT%2B16.02.-17.02.2027.pdf",
-          "label": "S8 MJK-MFHT 16.02.-17.02.2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/40967e43-b0b8-4cc8-90f9-a0420c027aecS8%2BMJK-MFHT%2B17.02.-18.02.2027.pdf",
-          "label": "S8 MJK-MFHT 17.02.-18.02.2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "11.12.2026 13:40",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/8c284278-f773-45e7-92cc-c00f8d518425",
-      "magnoliaPath": "/aktuell/bayern/modified_service_construction4"
     },
     {
       "id": "d3bf6b90-6c35-414a-944a-c9b37a1a83cc",
