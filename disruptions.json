@@ -147,8 +147,8 @@
       "mapHref": "https://karte.bahn.de/detail/6e4bdf24-cdc8-464d-87bd-a017408ba96d",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/c338deae-9a95-4a47-80ec-c81afdd8eda8st%25C3%25B6rungskarte_20261218-075848.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/c338deae-9a95-4a47-80ec-c81afdd8eda8st%25C3%25B6rungskarte_20261218-075848.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/e41d04f8-a3ca-4723-a744-18ad3a1252d0st%25C3%25B6rungskarte_20261218-075848.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/e41d04f8-a3ca-4723-a744-18ad3a1252d0st%25C3%25B6rungskarte_20261218-075848.png",
           "info": "",
           "alt": "Störungskarte 18.12.2026 07:58:48",
           "openInNewTab": true
@@ -157,14 +157,14 @@
       "downloads": [],
       "links": [
         {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
+          "href": "https://www.bahn.de/service/mobile/db-navigator",
+          "label": "App DB Navigator ",
           "info": "",
           "openInNewTab": true
         },
         {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
+          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
+          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
           "info": "",
           "openInNewTab": true
         },
@@ -195,7 +195,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "18.12.2026 12:05",
+      "lastModified": "18.12.2026 17:27",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -265,19 +265,115 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "6f56af90-0629-49f9-99a2-83f4c1168556",
-      "disruptionId": "946431df-339b-45a3-a054-64123607d609",
+      "id": "e872cc9e-fc91-490d-8acf-0912dca529af",
+      "disruptionId": "2d51134b-e327-4099-86df-c66911db5863",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "technical_problem_vehicle",
+        "label": "Technischer Defekt an einem anderen Zug"
+      },
+      "headline": "REFEX: Information ",
+      "summary": "Ausfall FEX21917  von  Berlin Hbf bis Flughafen BER . Grund: Reparatur an einem anderen Zug. Nutzen Sie den nachfolgenden Zug ab Berlin Hbf (18:00)",
+      "text": "<p></p>",
+      "durationBegin": "18.12.2026",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/2d51134b-e327-4099-86df-c66911db5863",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE"
+      ],
+      "lines": [
+        {
+          "name": "RE FEX",
+          "filterName": "RE FEX",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "18.12.2026 17:22",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/e872cc9e-fc91-490d-8acf-0912dca529af",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_vehicle7"
+    },
+    {
+      "id": "e244271b-f23e-4475-a121-e1eeed2e0959",
+      "disruptionId": "96f09f83-ba85-4e4d-9a95-8a4a653c4da8",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "police_activity",
+        "label": "Polizeieinsatz"
+      },
+      "headline": "Derzeit Verspätungen auf der S1.",
+      "summary": "Auf der S1  kommt es derzeit zu Verspätungen. Grund: Polizeieinsatz. Nutzen Sie alternativ auch die Linienbusse.",
+      "text": "<p></p>",
+      "durationBegin": "18.12.2026",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/96f09f83-ba85-4e4d-9a95-8a4a653c4da8",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "18.12.2026 20:52",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/e244271b-f23e-4475-a121-e1eeed2e0959",
+      "magnoliaPath": "/aktuell/nord/modified_service_police_activity"
+    },
+    {
+      "id": "00b5bdfc-f3c9-402e-ae96-a76f7e0da8b3",
+      "disruptionId": "4576715f-f166-4379-a2d1-66820d734ce2",
       "author": "S_BAHN_HH",
       "cause": {
         "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
+        "label": "Reparatur an einem Signal"
       },
-      "headline": "Derzeit Verspätungen auf der S5 zwischen Neugraben und Stade.",
-      "summary": "Auf der S5 zwischen Neugraben und Stade  kommt es derzeit zu Verspätungen. Grund: Weichenstörung. Nutzen Sie alternativ die Linienbusse und den RE5.",
+      "headline": "Derzeit Verspätungen auf der S5.",
+      "summary": "Auf der S5  kommt es derzeit zu Verspätungen. Grund: Signalstörung. Nutzen Sie alternativ auch den RE5 und die Linienbusse.",
       "text": "<p></p>",
       "durationBegin": "18.12.2026",
-      "durationEnd": "20.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/946431df-339b-45a3-a054-64123607d609",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4576715f-f166-4379-a2d1-66820d734ce2",
       "images": [],
       "downloads": [],
       "links": [
@@ -303,22 +399,17 @@
       ],
       "lines": [
         {
-          "name": "S 3",
-          "filterName": "S 3 Hamburg",
-          "property": "SBAHN"
-        },
-        {
           "name": "S 5",
           "filterName": "S 5 Hamburg",
           "property": "SBAHN"
         }
       ],
-      "lastModified": "18.12.2026 10:53",
-      "expand": true,
+      "lastModified": "18.12.2026 20:49",
+      "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/6f56af90-0629-49f9-99a2-83f4c1168556",
-      "magnoliaPath": "/aktuell/nord/modified_service_technical_problem_railway_section"
+      "detailPagePath": "/service/fahrplaene/00b5bdfc-f3c9-402e-ae96-a76f7e0da8b3",
+      "magnoliaPath": "/aktuell/nord/modified_service_technical_problem_railway_section1"
     },
     {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
@@ -440,6 +531,51 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "86f9ba8d-0504-4ccc-af1c-14ef6359e5ec",
+      "disruptionId": "bb96bd95-d684-4a87-a902-407ecee3461e",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "🔴Kurzfristige Bauarbeiten auf der Linie S2  heute Nacht, von Freitag, 18. Dezember  auf 19. Dezember",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>Freitag, 18. Dezember auf 19. Dezember von 21:00 Uhr bis 05 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S2</p><p>🚧 <strong>Streckenabschnitt:</strong> Leuchtenbergring ↔ Riem</p><p>❌ <strong>Einschränkungen: </strong>kein S-Bahn-Verkehr</p><p><strong>Hinweis:</strong></p><ul><li>Fahrgäste in Richtung Erding steigen bitte schon am Ostbahnhof in den Ersatzverkehr mit Bus um.</li></ul><p>↪️<strong>&nbsp;Alternative: </strong></p><p>🔹Ersatzverkehr mit Bussen zwischen Ostbahnhof und Riem🔹Ostbahnhof ↔ Leuchtenbergring: S1, S4, S6 und S8🔹Ostbahnhof ↔ Berg am Laim: S4 und S6</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen</strong>:</p><p>🔹Ostbahnhof: Friedenstraße</p><p>🔹Leuchtenbergring: Ampfingstraße, beidseitig 🚉59</p><p>🔹Berg am Laim: Baumkirchner Straße, beidseitig 🚉187/190/191</p><p>🔹Riem: Mittbacher Straße, 🚉 190/194</p><p>ℹ️&nbsp;<strong>Grund: </strong>Kurzfristige Bauarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "18.12.2026",
+      "durationEnd": "19.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/bb96bd95-d684-4a87-a902-407ecee3461e",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-18/0d4ab222-8ce0-4aa3-bd90-a0456d9dfdd6st%25C3%25B6rungskarte_20261218-141520.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-18/0d4ab222-8ce0-4aa3-bd90-a0456d9dfdd6st%25C3%25B6rungskarte_20261218-141520.png",
+          "info": "",
+          "alt": "Störungskarte 18.12.2026 14:15:20",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "RE/RB",
+          "filterName": "",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "18.12.2026 17:56",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/86f9ba8d-0504-4ccc-af1c-14ef6359e5ec",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction"
+    },
+    {
       "id": "df19067d-df6f-45d9-9933-cc2421958a41",
       "disruptionId": "61657e08-9071-471e-bd72-ac9144344f6c",
       "author": "S_BAHN_RM",
@@ -490,51 +626,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/df19067d-df6f-45d9-9933-cc2421958a41",
       "magnoliaPath": "/aktuell/hessen/no_service_other_cause"
-    },
-    {
-      "id": "86f9ba8d-0504-4ccc-af1c-14ef6359e5ec",
-      "disruptionId": "bb96bd95-d684-4a87-a902-407ecee3461e",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "🔴Kurzfristige Bauarbeiten auf der Linie S2  heute Nacht, von Freitag, 18. Dezember  auf 19. Dezember",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>Freitag, 18. Dezember auf 19. Dezember von 21:00 Uhr bis 05 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S2</p><p>🚧 <strong>Streckenabschnitt:</strong> Leuchtenbergring ↔ Riem</p><p>❌ <strong>Einschränkungen: </strong>kein S-Bahn-Verkehr</p><p><strong>Hinweis:</strong></p><ul><li>Fahrgäste in Richtung Erding steigen bitte schon am Ostbahnhof in den Ersatzverkehr mit Bus um.</li></ul><p>↪️<strong>&nbsp;Alternative: </strong></p><p>🔹Ersatzverkehr mit Bussen zwischen Ostbahnhof und Riem🔹Ostbahnhof ↔ Leuchtenbergring: S1, S4, S6 und S8🔹Ostbahnhof ↔ Berg am Laim: S4 und S6</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen</strong>:</p><p>🔹Ostbahnhof: Friedenstraße</p><p>🔹Leuchtenbergring: Ampfingstraße, beidseitig 🚉59</p><p>🔹Berg am Laim: Baumkirchner Straße, beidseitig 🚉187/190/191</p><p>🔹Riem: Mittbacher Straße, 🚉 190/194</p><p>ℹ️&nbsp;<strong>Grund: </strong>Kurzfristige Bauarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
-      "durationBegin": "18.12.2026",
-      "durationEnd": "19.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/bb96bd95-d684-4a87-a902-407ecee3461e",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-18/8d819e74-3959-4f71-b469-3625ec8d9802st%25C3%25B6rungskarte_20261218-141520.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-18/8d819e74-3959-4f71-b469-3625ec8d9802st%25C3%25B6rungskarte_20261218-141520.png",
-          "info": "",
-          "alt": "Störungskarte 18.12.2026 14:15:20",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RE/RB",
-          "filterName": "",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "18.12.2026 14:28",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/86f9ba8d-0504-4ccc-af1c-14ef6359e5ec",
-      "magnoliaPath": "/aktuell/bayern/no_service_construction"
     },
     {
       "id": "fe1fa1d6-dfee-4699-9b0a-8cb769f4a247",
@@ -1991,43 +2082,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
-    },
-    {
-      "id": "c92b4af8-1177-4ce2-b2dc-e90ebe4e4a06",
-      "disruptionId": "dd8c06d7-6693-4bb0-a5ae-04d842915588",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Weiche"
-      },
-      "headline": "Störung auf der Strecke",
-      "summary": "Störung auf der Strecke",
-      "text": "<p>Aufgrund einer Störung auf der Strecke kann es derzeit zu Verspätungen kommen. Bitte informieren Sie sich vor Fahrantritt über die aktuellen Verbindungen und beachten Sie hierzu die Durchsagen und Anzeigen vor Ort.</p><p>Wir bitten um Ihr Verständnis und entschuldigen uns für die entstandenen Unannehmlichkeiten.</p>",
-      "durationBegin": "18.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/dd8c06d7-6693-4bb0-a5ae-04d842915588",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "SWE RB66",
-          "filterName": "SWE RB66",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "18.12.2026 15:11",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/c92b4af8-1177-4ce2-b2dc-e90ebe4e4a06",
-      "magnoliaPath": "/aktuell/impairment_technical_problem_railway_section1"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
