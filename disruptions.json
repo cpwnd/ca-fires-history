@@ -107,6 +107,56 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
     },
     {
+      "id": "ec72683f-4fb1-4393-a4f6-784dc983580a",
+      "disruptionId": "be794df3-ed8b-489f-a2ab-0d6ddd1e0f42",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Defektes Stellwerk"
+      },
+      "headline": "Borsdorf(Sachs) ⇄  - Verspätungen und Teilausfälle wahrscheinlich",
+      "summary": "Der Bahnhof Borsdorf(Sachs) ist im Moment beeinträchtigt. Über die Dauer der Sperrung liegen uns leider noch keine Informationen vor.",
+      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RE50 Leipzig – Riesa – Dresden</li><li>S 1 Leipzig Miltitzer Allee - Leipzig Hbf (tief) - Grimma ob Bf - Döbeln Hbf</li><li>S4 Falkenberg - Torgau - Eilenburg - Leipzig Hbf (tief) - Wurzen (- Oschatz)</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein defektes Stellwerk.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> In der Folge kommt es wahrscheinlich zu Verspätungen, Halt- sowie Teilausfällen.</p><p>↪️&nbsp;<strong>Alternative:</strong> Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges. Sobald uns weitere Informationen vorliegen, wird diese Meldung aktualisiert.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
+      "durationBegin": "20.12.2026",
+      "durationEnd": "20.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/be794df3-ed8b-489f-a2ab-0d6ddd1e0f42",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "ST",
+        "TH",
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "RE 50",
+          "filterName": "RE 50",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 1",
+          "filterName": "S 1 Mitteldeutschland",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 Mitteldeutschland",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "20.12.2026 20:35",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/ec72683f-4fb1-4393-a4f6-784dc983580a",
+      "magnoliaPath": "/aktuell/suedost/reduced_service_technical_problem_railway_section0"
+    },
+    {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
       "author": "S_BAHN_HH",
@@ -1913,6 +1963,43 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
+    },
+    {
+      "id": "e04016ec-1bef-426a-b545-a68079bb2134",
+      "disruptionId": "af7e28c4-80d6-4db4-8364-3df69cdfd687",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "Folgeverspätungen im Raum Gießen",
+      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen normalisiert sich der Bahnbetrieb wieder.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RE30: Frankfurt(Main)Hbf - Gießen - Marburg(Lahn) - Treysa - Kassel Hbf</li></ul><p></p><p><strong>✅ Die Streckensperrung ist aufgehoben. Auf dem RE30 kommt es zu Folgeverspätungen.</strong></p><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "20.12.2026",
+      "durationEnd": "20.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/af7e28c4-80d6-4db4-8364-3df69cdfd687",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RE 30",
+          "filterName": "RE 30",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "20.12.2026 20:59",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/e04016ec-1bef-426a-b545-a68079bb2134",
+      "magnoliaPath": "/aktuell/hessen/impairment_medical_emergency0"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
