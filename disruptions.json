@@ -371,6 +371,43 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "5c4f591c-b9c8-41b8-b812-c240d8976c8d",
+      "disruptionId": "a5098401-0282-401b-a7b5-7c1510059212",
+      "author": "REGIO_MITTE",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristiger Personalausfall"
+      },
+      "headline": "Zugverkehr zw. Wörth(Rhein) und Lauterbourg eingestellt",
+      "summary": "❌ Einschränkungen: Zugverkehr zw. Wörth(Rhein) und Lauterbourg eingestellt",
+      "text": "<p>🕜 <strong>Dauer/Betroffenheit: </strong>Sonntag, 20.12.2026 ab 13:00 Uhr bis mind. 23:59 Uhr</p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>RB52 - Wörth &lt;&gt; Hagenbach &lt;&gt; Lauterbourg</li></ul><p>↔️ <strong>Betroffener Abschnitt: </strong>Wörth(Rhein) &lt;&gt; Lauterbourg</p><p>🚍&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bussen ist eingerichtet.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Aufgrund der Kurzfristigkeit der Maßnahme und einer eingeschränkten Verfügbarkeit von Bussen, verkehren die Busse im Pendelverkehr, ohne festen Fahrplan.</p><p>🚏Bitte beachten Sie, dass die Busse nicht immer unmittelbar am Bahnhof halten können</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
+      "durationBegin": "20.12.2026",
+      "durationEnd": "20.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/a5098401-0282-401b-a7b5-7c1510059212",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "RP"
+      ],
+      "lines": [
+        {
+          "name": "RB 52",
+          "filterName": "RB 52",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "20.12.2026 12:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/5c4f591c-b9c8-41b8-b812-c240d8976c8d",
+      "magnoliaPath": "/aktuell/mitte/no_service_other_cause0"
+    },
+    {
       "id": "ee63e86f-c65b-4801-84eb-14bfd83113fa",
       "disruptionId": "1e50755d-a992-42ee-bba6-f0c1318b6558",
       "author": "S_BAHN_MUC",
@@ -2928,48 +2965,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
-    },
-    {
-      "id": "80c21622-14f7-4ef9-8bb1-178b44a5c501",
-      "disruptionId": "1579341b-2c8f-4208-bdd8-1ba26445b92f",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "technical_problem_other",
-        "label": "Technischer Defekt am Bahnhof"
-      },
-      "headline": "Kein barrierefreier Zugang zur S-Bahn in Barmbek / No barrier-free access to the S-Bahn at Barmbek",
-      "summary": "An der Station Barmbek ist der Aufzug zur S-Bahn außer Betrieb. Bitte nutzen Sie als Alternative die U-Bahnlinie U3 ab Hauptbahnhof oder Landungsbrücken. / The elevator to the S-Bahn at Barmbek is out of service. Please use line U3 from central station or Landungsbrücken as alternative.",
-      "text": "<p>Für mobilitätseingeschränkte Fahrgäste empfehlen wir folgende Alternative:</p><p></p><p>Barrierefreie Umfahrung:</p><p><strong>Nutzung der&nbsp;U-Bahnlinie U3&nbsp;ab&nbsp;Hauptbahnhof, oder Landungsbrücken.</strong></p><p></p><p>Weitere Informationen:&nbsp;www.hvv.de/aufzuege</p><p></p><p>Barrier-free access to the S-Bahn at Barmbek is currently unavailable.</p><p>We recommend the following alternative for passengers with limited mobility:</p><p></p><p>Barrier-free alternative:</p><p><strong>Use&nbsp;U3&nbsp;from&nbsp;Hauptbahnhof or Landungsbrücken.</strong></p><p></p><p>More information:&nbsp;www.hvv.de/en/lifts</p>",
-      "durationBegin": "17.12.2026",
-      "durationEnd": "20.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/1579341b-2c8f-4208-bdd8-1ba26445b92f",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "18.12.2026 14:40",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/80c21622-14f7-4ef9-8bb1-178b44a5c501",
-      "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other0"
     },
     {
       "id": "23f94fa8-39ad-4bb1-8d03-4db1e9d9167a",
