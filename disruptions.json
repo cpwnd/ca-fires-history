@@ -60,64 +60,6 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/stop_moved_accident"
     },
     {
-      "id": "d9c66fab-51ec-4944-975e-db5491e6b885",
-      "disruptionId": "5c5a0143-df2f-4715-b268-3a8d37ac5fd4",
-      "author": "FERNVERKEHR_AG",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Oberleitung"
-      },
-      "headline": "Beeinträchtigung zwischen Homburg (Saar) und Saarbrücken",
-      "summary": "Aufgrund einer Reparatur an der Oberleitung zwischen Homburg (Saar) und Saarbrücken  kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kommt es zu Verspätungen.",
-      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>ICE-Züge zwischen Saarbrücken - Frankfurt (Main) - Hannover - Hamburg</li><li>ICE- und TGV-Züge zwischen Frankfurt (Main) - Saarbrücken - Paris</li><li>ICE-Züge zwischen Saarbrücken - Stuttgart - München</li><li>ICE-Züge zwischen Saarbrücken - Frankfurt (Main) - Berlin - Stralsund</li></ul><p>Unser Personal vor Ort arbeitet unter Hochdruck an der Beseitigung der Störung. Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf bahn.de, im DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
-      "durationBegin": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5c5a0143-df2f-4715-b268-3a8d37ac5fd4",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-21/417d4d3a-3867-4547-9189-b8cee5e26874st%25C3%25B6rungskarte_20261221-014630.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-21/417d4d3a-3867-4547-9189-b8cee5e26874st%25C3%25B6rungskarte_20261221-014630.png",
-          "info": "",
-          "alt": "Störungskarte 21.12.2026 01:46:30",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "BW",
-        "BY",
-        "BE",
-        "BB",
-        "HB",
-        "HH",
-        "HE",
-        "MV",
-        "NI",
-        "NW",
-        "RP",
-        "SL",
-        "SN",
-        "ST",
-        "SH",
-        "TH"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "21.12.2026 01:56",
-      "expand": true,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/d9c66fab-51ec-4944-975e-db5491e6b885",
-      "magnoliaPath": "/aktuell/fernverkehr-ag/significant_delays_technical_problem_railway_section"
-    },
-    {
       "id": "a0dfee68-071c-45ee-b6e1-a417ed46089f",
       "disruptionId": "493b1167-9762-49df-a8f3-35b7dabe487e",
       "author": "FERNVERKEHR_AG",
@@ -211,6 +153,135 @@
       "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section2"
     },
     {
+      "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
+      "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_other",
+        "label": "Technischer Defekt am Bahnhof"
+      },
+      "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:",
+      "summary": "Für die Übersicht bitte die Meldung aufklappen:",
+      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Barmbek =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
+      "durationBegin": "02.10.2026",
+      "durationEnd": "25.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/aufzuege",
+          "label": "Aufzugsplan des hvv",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "HH",
+        "SH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "Bus S1EV",
+          "filterName": "Bus S1EV Hamburg",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "Bus S2EV",
+          "filterName": "Bus S2EV Hamburg",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "Bus S5EV",
+          "filterName": "Bus S5EV Hamburg",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "21.12.2026 17:28",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
+      "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
+    },
+    {
+      "id": "134a977b-e2cd-4eb8-b777-23060649ef4d",
+      "disruptionId": "8d77cf5c-2613-4325-9fff-c7bae0486a20",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "In RE3170, RE3169, RE3176, RE3175, RE3182 und RE3181 der Linie RE4 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. : Information ",
+      "summary": "In RE3170, RE3169, RE3176, RE3175, RE3182 und RE3181 der Linie RE4 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
+      "text": "<p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/8d77cf5c-2613-4325-9fff-c7bae0486a20",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 16:46",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/134a977b-e2cd-4eb8-b777-23060649ef4d",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause7"
+    },
+    {
       "id": "0daae41e-fe31-4a1d-a416-eba637479e02",
       "disruptionId": "0c2eb119-2ccc-44fa-84b2-9cb613450307",
       "author": "REGIO_NORDOST",
@@ -301,143 +372,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/ebe1dfbe-e699-4308-9fcf-523bda36f347",
       "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause4"
-    },
-    {
-      "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
-      "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "technical_problem_other",
-        "label": "Technischer Defekt am Bahnhof"
-      },
-      "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:",
-      "summary": "Für die Übersicht bitte die Meldung aufklappen:",
-      "text": "<p></p><p>❌ Hauptbahnhof (S-Bahn) - Gleis 1 / 2 =&gt; Voraussichtlich wieder in Betrieb ab: 18.12.2026.</p><p></p><p>❌ Alte Wöhr =&gt; Voraussichtlich wieder in Betrieb ab: 18.12.2026.</p><p></p><p>❌ Hasselbrook =&gt; Voraussichtlich wieder in Betrieb ab: 18.12.2026.</p><p></p><p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Barmbek =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
-      "durationBegin": "02.10.2026",
-      "durationEnd": "25.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.hvv.de/de/aufzuege",
-          "label": "Aufzugsplan des hvv",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN",
-        "REGIONAL"
-      ],
-      "states": [
-        "HH",
-        "SH",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "Bus S1EV",
-          "filterName": "Bus S1EV Hamburg",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus S2EV",
-          "filterName": "Bus S2EV Hamburg",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus S5EV",
-          "filterName": "Bus S5EV Hamburg",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 1",
-          "filterName": "S 1 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "18.12.2026 15:34",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
-      "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
-    },
-    {
-      "id": "106c4f00-247c-420c-886e-635a703b032e",
-      "disruptionId": "fc4ca7ce-53aa-4dcb-8012-db47b4c71919",
-      "author": "REGIO_MITTE",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Oberleitung"
-      },
-      "headline": "Die Strecke zwischen Homburg(Saar)Hbf und St Ingbert ist im Moment nur eingleisig befahrbar.",
-      "summary": "Der Grund ist eine Reparatur an der Oberleitung.",
-      "text": "<p>↔️ <strong>Betroffener Abschnitt: </strong>Homburg(Saar)Hbf &lt;&gt; St Ingbert</p><p>🕜<strong>Dauer der Störung bis mind. 12 Uhr</strong></p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>RE1 - Koblenz &lt;&gt; Trier &lt;&gt; Saarbrücken &lt;&gt; Kaiserslautern &lt;&gt; Neustadt &lt;&gt; Mannheim</li><li>S10 Homburg(Saar) Hbf - Saarbrücken Hbf - Merzig(Saar) - Schweich DB</li><li>S11 Homburg(Saar) Hbf - Saarbrücken - Merzig(Saar)</li><li>S12 Kaiserslautern Hbf - Homburg(Saar) Hbf - Saarbrücken - Saarlouis</li></ul><p>❌<strong>&nbsp;Einschränkungen:</strong>  Um die Strecke zu entlasten fallen die Züge der Linie S11 zwischen Homburg(Saar)Hbf und Saarbrücken Hbf aus. Züge der Linie RE1 werden zwischen Homburg(Saar) Hbf und Saarbrücken Hbf ohne Halt umgeleitet. Züge der Linie S10 und S12 verkehren. Bitte rechnen Sie hier mit Verspätungen und kurzfristigen Zugausfällen. Hinweis: Die Züge der Linie S15 und RB68 sind nicht von der Streckenstörung betroffen.</p><p>🚍&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit 4 Bussen ist zwischen Saarbrücken Hbf und Homburg(Saar)Hbf eingerichtet.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Aufgrund der Kurzfristigkeit der Maßnahme und einer eingeschränkten Verfügbarkeit von Bussen, verkehren die Busse im Pendelverkehr, ohne festen Fahrplan.</p><p>🚏Bitte beachten Sie, dass die Busse nicht immer unmittelbar am Bahnhof halten können</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/fc4ca7ce-53aa-4dcb-8012-db47b4c71919",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN",
-        "REGIONAL"
-      ],
-      "states": [
-        "SL",
-        "RP"
-      ],
-      "lines": [
-        {
-          "name": "RE 1",
-          "filterName": "RE 1",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 10",
-          "filterName": "S 10",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 11",
-          "filterName": "S 11",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 12",
-          "filterName": "S 12",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "21.12.2026 07:05",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/106c4f00-247c-420c-886e-635a703b032e",
-      "magnoliaPath": "/aktuell/mitte/massive_impairment_technical_problem_railway_section"
     },
     {
       "id": "e832109c-11f8-4e4a-b87f-1397f2a317a7",
@@ -536,51 +470,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/ecc51872-80bf-485d-a759-164a6452cc22",
       "magnoliaPath": "/aktuell/nord/modified_service_construction"
-    },
-    {
-      "id": "134a977b-e2cd-4eb8-b777-23060649ef4d",
-      "disruptionId": "8d77cf5c-2613-4325-9fff-c7bae0486a20",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "unknown_cause",
-        "label": "Unbekannte Ursache"
-      },
-      "headline": "RE4: Information ",
-      "summary": "In RE3170, RE3169, RE3176, RE3175, RE3182 und RE3181 der Linie RE4 keine Beförderung von rollstuhlnutzenden Reisenden möglich. Grund: Defekte fahrzeuggebundene Einstiegshilfe.",
-      "text": "<p></p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/8d77cf5c-2613-4325-9fff-c7bae0486a20",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "RE 4",
-          "filterName": "RE 4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "21.12.2026 05:09",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/134a977b-e2cd-4eb8-b777-23060649ef4d",
-      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause7"
     },
     {
       "id": "34cf22c3-db6b-4cf5-81f7-9370bde9a298",
@@ -2132,49 +2021,90 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
-      "id": "099a4ed3-9ac4-4137-b6cc-29b89c3250dc",
-      "disruptionId": "ae5ef50d-fbd4-4cf5-8304-1f44ba5e6e16",
-      "author": "S_BAHN_MUC",
+      "id": "3c260d8f-044d-452d-b88a-72cf0cedf63b",
+      "disruptionId": "b6947ce9-a4d3-4e91-b504-407e344b0f25",
+      "author": "DEUTSCHE_BAHN",
       "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
+        "category": "construction",
+        "label": "Bauarbeiten"
       },
-      "headline": "S1 Oberschleißheim ↔ Freising/Flughafen: Reparatur an einem Signal",
-      "summary": "Zwischen Oberschleißheim und Freising/Flughafen kann es weiterhin sporadisch zu Verspätungen von bis zu 10 Minuten kommen.",
-      "text": "<p>Der Grund hierfür ist eine Reparatur an einem Signal.</p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/ae5ef50d-fbd4-4cf5-8304-1f44ba5e6e16",
-      "images": [
+      "headline": "Streckensperrung",
+      "summary": "Streckensperrung",
+      "text": "<p>Aufgrund von Bauarbeiten der DB InfraGO kommt es auf der Donaubahn zwischen Ulm Hbf und Herrlingen bzw. Munderkingen von Montag bis Freitag, 25. bis 29. Januar 2027, zu Haltausfällen. Ein Ersatzverkehr ist zwischen Ulm und Herrlingen teilweise eingerichtet. Des Weiteren verkehren die Züge der DB Regio Linie RE 55 zwischen Ulm und Sigmaringen mit Halt in Blaubeuren und Herrlingen. Die Haltestelle Ulm-Söflingen kann jedoch nicht angefahren werden.</p>",
+      "durationBegin": "25.01.2027",
+      "durationEnd": "29.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/b6947ce9-a4d3-4e91-b504-407e344b0f25",
+      "images": [],
+      "downloads": [],
+      "links": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-21/6acf1270-00a0-4921-9897-69743de385efst%25C3%25B6rungskarte_20261221-083842.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-21/6acf1270-00a0-4921-9897-69743de385efst%25C3%25B6rungskarte_20261221-083842.png",
+          "href": "https://www.sweg.de/fileadmin/user_upload/pdf/fahrplaene/ulm-ostalb/ulm-ostalb-2027/SEV_Baustellen_2027/Fahrplantabelle_1227017.pdf?version=1797861078",
+          "label": "Sonderfahrplan (RS 3) 25. - 29. Januar 2027",
           "info": "",
-          "alt": "Störungskarte 21.12.2026 08:38:42",
           "openInNewTab": true
         }
       ],
-      "downloads": [],
-      "links": [],
       "properties": [
-        "SBAHN"
+        "REGIONAL"
       ],
       "states": [
-        "BY"
+        "BW"
       ],
       "lines": [
         {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
+          "name": "SWE RS3",
+          "filterName": "SWE RS3",
+          "property": "REGIONAL"
         }
       ],
-      "lastModified": "21.12.2026 10:05",
+      "lastModified": "21.12.2026 15:58",
       "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/099a4ed3-9ac4-4137-b6cc-29b89c3250dc",
-      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section"
+      "detailPagePath": "/service/fahrplaene/3c260d8f-044d-452d-b88a-72cf0cedf63b",
+      "magnoliaPath": "/aktuell/impairment_construction2"
+    },
+    {
+      "id": "8f2cce75-9741-4003-a9e3-99cf7b41bcac",
+      "disruptionId": "ad98448d-a36e-47fe-9d64-229c683d2535",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Streckensperrung",
+      "summary": "Streckensperrung",
+      "text": "<p>Aufgrund von Bauarbeiten der DB InfraGo kommt es auf der Donaubahn zwischen Ulm Hbf und Munderkingen von Montag bis Sonntag, 18. bis 24. Januar 2027, zu geänderten Fahrzeiten.</p><p>Des Weiteren kann in diesem Zeitraum – in Richtung Munderkingen – die Haltestelle Ulm-Söflingen, nicht angefahren werden.</p>",
+      "durationBegin": "18.01.2027",
+      "durationEnd": "24.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/ad98448d-a36e-47fe-9d64-229c683d2535",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.sweg.de/fileadmin/user_upload/pdf/fahrplaene/ulm-ostalb/ulm-ostalb-2027/SEV_Baustellen_2027/sweg-sev-fahrplantabelle-ulm-munderkingen-2027-01-18.pdf?version=1797512073",
+          "label": "Sonderfahrplan (RS 3) 18. - 24. Januar 2027",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "SWE RS3",
+          "filterName": "SWE RS3",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 15:52",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/8f2cce75-9741-4003-a9e3-99cf7b41bcac",
+      "magnoliaPath": "/aktuell/impairment_construction1"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
@@ -2211,51 +2141,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
       "magnoliaPath": "/aktuell/nord/impairment_construction"
-    },
-    {
-      "id": "f47544e9-bf61-4be7-a098-6afe0f8e288d",
-      "disruptionId": "4e6de417-f431-4913-80f9-03b1a6c86378",
-      "author": "FERNVERKEHR_AG",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Bauarbeiten zwischen Dresden Hbf und Bad Schandau",
-      "summary": "Es kommt zu Teilausfällen. Ein Bus-SEV wurde eingerichtet. ",
-      "text": "<p>Aufgrund von Bauarbeiten zwischen Dresden und Bad Schandau kommt es bei einzelnen RJ-Zügen zu Teilausfällen zwischen Dresden Hbf &lt;&gt; Tschechien. Zwischen Dresden Hbf &lt;&gt; Ústí nad Labem hl. n. ist ein Schienenersatzverkehr mit Bussen eingerichtet.</p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4e6de417-f431-4913-80f9-03b1a6c86378",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-18/73690cd8-0168-4813-9945-882dbffebd05st%25C3%25B6rungskarte_20261218-142921.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-18/73690cd8-0168-4813-9945-882dbffebd05st%25C3%25B6rungskarte_20261218-142921.png",
-          "info": "",
-          "alt": "Störungskarte 18.12.2026 14:29:21",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "SN"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "18.12.2026 14:34",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/f47544e9-bf61-4be7-a098-6afe0f8e288d",
-      "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_construction"
     },
     {
       "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
