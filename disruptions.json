@@ -165,6 +165,144 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
     },
     {
+      "id": "9b62cbb0-7dae-4396-9479-881941a33cac",
+      "disruptionId": "115a1499-7748-48ff-800b-75cff26a5480",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Streckensperrung"
+      },
+      "headline": "RB23: Information ",
+      "summary": "Ausfall RB23 von Golm bis Berlin Gesundbrunnen. Grund: Reparatur an der Strecke. Nutzen Sie andere Verkehrsmittel.",
+      "text": "<p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "24.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/115a1499-7748-48ff-800b-75cff26a5480",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RB 23",
+          "filterName": "RB 23",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 06:06",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/9b62cbb0-7dae-4396-9479-881941a33cac",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section2"
+    },
+    {
+      "id": "0daae41e-fe31-4a1d-a416-eba637479e02",
+      "disruptionId": "0c2eb119-2ccc-44fa-84b2-9cb613450307",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3147, RE3150, RE3153, RE3156, RE3159, RE3188, RE3167, RE3174, RE3173, RE3180, RE3179, RE3186 und RE3185 der Linie RE4 keine Beförderung von rollstuhlnutzenden Reisenden möglich. Grund: Defekte fahrzeuggebundene Einstiegshilfe.",
+      "text": "<p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0c2eb119-2ccc-44fa-84b2-9cb613450307",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 04:52",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/0daae41e-fe31-4a1d-a416-eba637479e02",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause5"
+    },
+    {
+      "id": "ebe1dfbe-e699-4308-9fcf-523bda36f347",
+      "disruptionId": "f6cceacc-46d0-4bc4-a868-e772d2535bda",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE3: Information ",
+      "summary": "In RE3332, RE3349, RE3337, RE3318 und RE3348 der Linie RE3 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. Heute keine 1.Klasse verfügbar.",
+      "text": "<p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/f6cceacc-46d0-4bc4-a868-e772d2535bda",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RE 3",
+          "filterName": "RE 3",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 04:44",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/ebe1dfbe-e699-4308-9fcf-523bda36f347",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause4"
+    },
+    {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
       "author": "S_BAHN_HH",
@@ -246,6 +384,60 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
+    },
+    {
+      "id": "106c4f00-247c-420c-886e-635a703b032e",
+      "disruptionId": "fc4ca7ce-53aa-4dcb-8012-db47b4c71919",
+      "author": "REGIO_MITTE",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Oberleitung"
+      },
+      "headline": "Die Strecke zwischen Homburg(Saar)Hbf und St Ingbert ist im Moment nur eingleisig befahrbar.",
+      "summary": "Der Grund ist eine Reparatur an der Oberleitung.",
+      "text": "<p>↔️ <strong>Betroffener Abschnitt: </strong>Homburg(Saar)Hbf &lt;&gt; St Ingbert</p><p>🕜<strong>Dauer der Störung bis mind. 12 Uhr</strong></p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>RE1 - Koblenz &lt;&gt; Trier &lt;&gt; Saarbrücken &lt;&gt; Kaiserslautern &lt;&gt; Neustadt &lt;&gt; Mannheim</li><li>S10 Homburg(Saar) Hbf - Saarbrücken Hbf - Merzig(Saar) - Schweich DB</li><li>S11 Homburg(Saar) Hbf - Saarbrücken - Merzig(Saar)</li><li>S12 Kaiserslautern Hbf - Homburg(Saar) Hbf - Saarbrücken - Saarlouis</li></ul><p>❌<strong>&nbsp;Einschränkungen:</strong>  Um die Strecke zu entlasten fallen die Züge der Linie S11 zwischen Homburg(Saar)Hbf und Saarbrücken Hbf aus. Züge der Linie RE1 werden zwischen Homburg(Saar) Hbf und Saarbrücken Hbf ohne Halt umgeleitet. Züge der Linie S10 und S12 verkehren. Bitte rechnen Sie hier mit Verspätungen und kurzfristigen Zugausfällen. Hinweis: Die Züge der Linie S15 und RB68 sind nicht von der Streckenstörung betroffen.</p><p>🚍&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit 4 Bussen ist zwischen Saarbrücken Hbf und Homburg(Saar)Hbf eingerichtet.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Aufgrund der Kurzfristigkeit der Maßnahme und einer eingeschränkten Verfügbarkeit von Bussen, verkehren die Busse im Pendelverkehr, ohne festen Fahrplan.</p><p>🚏Bitte beachten Sie, dass die Busse nicht immer unmittelbar am Bahnhof halten können</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/fc4ca7ce-53aa-4dcb-8012-db47b4c71919",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "SL",
+        "RP"
+      ],
+      "lines": [
+        {
+          "name": "RE 1",
+          "filterName": "RE 1",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 10",
+          "filterName": "S 10",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 11",
+          "filterName": "S 11",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 12",
+          "filterName": "S 12",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "21.12.2026 07:05",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/106c4f00-247c-420c-886e-635a703b032e",
+      "magnoliaPath": "/aktuell/mitte/massive_impairment_technical_problem_railway_section"
     },
     {
       "id": "e832109c-11f8-4e4a-b87f-1397f2a317a7",
@@ -344,6 +536,96 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/ecc51872-80bf-485d-a759-164a6452cc22",
       "magnoliaPath": "/aktuell/nord/modified_service_construction"
+    },
+    {
+      "id": "134a977b-e2cd-4eb8-b777-23060649ef4d",
+      "disruptionId": "8d77cf5c-2613-4325-9fff-c7bae0486a20",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3170, RE3169, RE3176, RE3175, RE3182 und RE3181 der Linie RE4 keine Beförderung von rollstuhlnutzenden Reisenden möglich. Grund: Defekte fahrzeuggebundene Einstiegshilfe.",
+      "text": "<p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/8d77cf5c-2613-4325-9fff-c7bae0486a20",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 05:09",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/134a977b-e2cd-4eb8-b777-23060649ef4d",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause7"
+    },
+    {
+      "id": "34cf22c3-db6b-4cf5-81f7-9370bde9a298",
+      "disruptionId": "36130015-3869-46f8-b9a6-66d0f459f860",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3172, RE3171, RE3178, RE3177, RE3184, RE3183, RE3162, RE3165, RE3168 und RE3187 der Linie RE4 keine Beförderung von rollstuhlnutzenden Reisenden möglich. Grund: Defekte fahrzeuggebundene Einstiegshilfe.",
+      "text": "<p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/36130015-3869-46f8-b9a6-66d0f459f860",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "21.12.2026 05:02",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/34cf22c3-db6b-4cf5-81f7-9370bde9a298",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause6"
     },
     {
       "id": "29be079d-dfea-41ee-aa33-c2b1ddcc0220",
@@ -1807,55 +2089,6 @@
       "magnoliaPath": "/aktuell/bayern/massive_impairment_construction0"
     },
     {
-      "id": "8b5d92d3-867d-4fd0-9e6b-805c6aae6171",
-      "disruptionId": "82c57f2b-0665-4c23-a243-1c2de3fa3c6b",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Bahnausbau zwischen Kehl und Appenweier",
-      "summary": "Der Grund sind Arbeiten an mehreren Brücken und Weichen.",
-      "text": "<p>Der Grund sind Arbeiten an mehreren Brücken und Weichen. Dafür muss im Zeitraum vom 13.Dezember 2026 21 Uhr bis zum 21.Dezember 2026 5 Uhr, die Bahnstrecke zwischen Kehl und Offenburg zeitweise für kurze Zeit gesperrt werden. Es kommt zu hohen Verspätungen oder zu Zugausfällen.</p><p>Bitte informieren Sie sich vor Fahrtantritt im Internet.</p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/82c57f2b-0665-4c23-a243-1c2de3fa3c6b",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.sweg.de/de/fahrplan-netz/verkehrsmeldungen/",
-          "label": "Weiterführende Informationen",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://bahn.de/aktuell",
-          "label": "Weiterführende Informationen",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "SWE RS4",
-          "filterName": "SWE RS4",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "14.12.2026 02:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/8b5d92d3-867d-4fd0-9e6b-805c6aae6171",
-      "magnoliaPath": "/aktuell/massive_impairment_construction"
-    },
-    {
       "id": "55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "disruptionId": "c1d91fe2-8cac-4287-bf5c-2d391039b910",
       "author": "FERNVERKEHR_AG",
@@ -1899,6 +2132,51 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
+      "id": "099a4ed3-9ac4-4137-b6cc-29b89c3250dc",
+      "disruptionId": "ae5ef50d-fbd4-4cf5-8304-1f44ba5e6e16",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an einem Signal"
+      },
+      "headline": "S1 Oberschleißheim ↔ Freising/Flughafen: Reparatur an einem Signal",
+      "summary": "Zwischen Oberschleißheim und Freising/Flughafen kann es weiterhin sporadisch zu Verspätungen von bis zu 10 Minuten kommen.",
+      "text": "<p>Der Grund hierfür ist eine Reparatur an einem Signal.</p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ae5ef50d-fbd4-4cf5-8304-1f44ba5e6e16",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-21/6acf1270-00a0-4921-9897-69743de385efst%25C3%25B6rungskarte_20261221-083842.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-21/6acf1270-00a0-4921-9897-69743de385efst%25C3%25B6rungskarte_20261221-083842.png",
+          "info": "",
+          "alt": "Störungskarte 21.12.2026 08:38:42",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "21.12.2026 10:05",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/099a4ed3-9ac4-4137-b6cc-29b89c3250dc",
+      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section"
+    },
+    {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
       "disruptionId": "ef4ebe21-b686-4b6b-a308-6b62063b3804",
       "author": "S_BAHN_HH",
@@ -1910,7 +2188,7 @@
       "summary": "Seit dem 13. Dezember kommt es bis vrsl. 2028 wegen Bauarbeiten zu Änderungen auf der S1.\nBitte beachten Sie folgende Hinweise: ",
       "text": "<p></p><p>- Zwischen Hasselbrook und Poppenbüttel entfällt der zusätzliche 5-Minuten-Takt.</p><p>- Fahrgäste von und nach Poppenbüttel müssen in Ohlsdorf umsteigen.</p><p>- Zum Hamburg Airport fahren weiterhin direkte Züge.</p><p>- In Wandsbeker Chaussee fahren die Züge in beide Richtungen aus Gleis 1.</p><p></p><p>Bitte informieren Sie sich vor Fahrtantritt über Ihre Verbindung.</p><p>Bitte beachten Sie auch das Fahrtziel am Zug. </p>",
       "durationBegin": "14.12.2026",
-      "durationEnd": "21.12.2026",
+      "durationEnd": "28.12.2026",
       "mapHref": "https://karte.bahn.de/detail/ef4ebe21-b686-4b6b-a308-6b62063b3804",
       "images": [],
       "downloads": [],
@@ -1928,12 +2206,56 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "18.12.2026 12:06",
+      "lastModified": "21.12.2026 08:55",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
+      "magnoliaPath": "/aktuell/nord/impairment_construction"
+    },
+    {
+      "id": "f47544e9-bf61-4be7-a098-6afe0f8e288d",
+      "disruptionId": "4e6de417-f431-4913-80f9-03b1a6c86378",
+      "author": "FERNVERKEHR_AG",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Bauarbeiten zwischen Dresden Hbf und Bad Schandau",
+      "summary": "Es kommt zu Teilausfällen. Ein Bus-SEV wurde eingerichtet. ",
+      "text": "<p>Aufgrund von Bauarbeiten zwischen Dresden und Bad Schandau kommt es bei einzelnen RJ-Zügen zu Teilausfällen zwischen Dresden Hbf &lt;&gt; Tschechien. Zwischen Dresden Hbf &lt;&gt; Ústí nad Labem hl. n. ist ein Schienenersatzverkehr mit Bussen eingerichtet.</p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4e6de417-f431-4913-80f9-03b1a6c86378",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-18/73690cd8-0168-4813-9945-882dbffebd05st%25C3%25B6rungskarte_20261218-142921.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-18/73690cd8-0168-4813-9945-882dbffebd05st%25C3%25B6rungskarte_20261218-142921.png",
+          "info": "",
+          "alt": "Störungskarte 18.12.2026 14:29:21",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "18.12.2026 14:34",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
-      "magnoliaPath": "/aktuell/nord/impairment_construction"
+      "detailPagePath": "/service/fahrplaene/f47544e9-bf61-4be7-a098-6afe0f8e288d",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_construction"
     },
     {
       "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
