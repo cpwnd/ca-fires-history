@@ -60,6 +60,64 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/stop_moved_accident"
     },
     {
+      "id": "d9c66fab-51ec-4944-975e-db5491e6b885",
+      "disruptionId": "5c5a0143-df2f-4715-b268-3a8d37ac5fd4",
+      "author": "FERNVERKEHR_AG",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Oberleitung"
+      },
+      "headline": "Beeinträchtigung zwischen Homburg (Saar) und Saarbrücken",
+      "summary": "Aufgrund einer Reparatur an der Oberleitung zwischen Homburg (Saar) und Saarbrücken  kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kommt es zu Verspätungen.",
+      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>ICE-Züge zwischen Saarbrücken - Frankfurt (Main) - Hannover - Hamburg</li><li>ICE- und TGV-Züge zwischen Frankfurt (Main) - Saarbrücken - Paris</li><li>ICE-Züge zwischen Saarbrücken - Stuttgart - München</li><li>ICE-Züge zwischen Saarbrücken - Frankfurt (Main) - Berlin - Stralsund</li></ul><p>Unser Personal vor Ort arbeitet unter Hochdruck an der Beseitigung der Störung. Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf bahn.de, im DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
+      "durationBegin": "21.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5c5a0143-df2f-4715-b268-3a8d37ac5fd4",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-21/417d4d3a-3867-4547-9189-b8cee5e26874st%25C3%25B6rungskarte_20261221-014630.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-21/417d4d3a-3867-4547-9189-b8cee5e26874st%25C3%25B6rungskarte_20261221-014630.png",
+          "info": "",
+          "alt": "Störungskarte 21.12.2026 01:46:30",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "BW",
+        "BY",
+        "BE",
+        "BB",
+        "HB",
+        "HH",
+        "HE",
+        "MV",
+        "NI",
+        "NW",
+        "RP",
+        "SL",
+        "SN",
+        "ST",
+        "SH",
+        "TH"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "21.12.2026 01:56",
+      "expand": true,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/d9c66fab-51ec-4944-975e-db5491e6b885",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/significant_delays_technical_problem_railway_section"
+    },
+    {
       "id": "a0dfee68-071c-45ee-b6e1-a417ed46089f",
       "disruptionId": "493b1167-9762-49df-a8f3-35b7dabe487e",
       "author": "FERNVERKEHR_AG",
@@ -286,43 +344,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/ecc51872-80bf-485d-a759-164a6452cc22",
       "magnoliaPath": "/aktuell/nord/modified_service_construction"
-    },
-    {
-      "id": "f14ba8bc-931d-4e01-b8c0-d3ee9a8a6b1d",
-      "disruptionId": "6521ecd9-bd54-4c20-97f1-9e2178832bfa",
-      "author": "REGIO_SUEDOST",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Uelzen ⇄ Stendal Hbf - Änderungen",
-      "summary": "📅 Sonntag, 13.12.2026, 02:00 Uhr bis Montag, 21.12.2026, 00:45 Uhr",
-      "text": "<p>🚉 <strong>Linie:</strong></p><ul><li>RE20 Uelzen – Salzwedel – Stendal – Magdeburg – Schönebeck-Bad Salzelmen</li></ul><p>❌&nbsp;<strong>Einschränkungen:</strong> Im Streckenabschnitt zwischen Uelzen und Stendal kommt es zu Verspätungen. </p><p>↪️<strong>&nbsp;Alternative:</strong> Züge ab Uelzen fahren bis zu 20 Minuten eher ab.Ab Stendal fahren die Züge in Richtung Uelzen bis zu 15 Minuten später ab. Diese Abfahrtszeiten sind nicht in den Reiseauskunftsmedien zu finden.Einzelne Fahrten zwischen Uelzen - Stendal und Brunau-Packebusch fahren als Ersatzverkehr mit Bus.</p><p>Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nur begrenzt möglich.</p>",
-      "durationBegin": "13.12.2026",
-      "durationEnd": "21.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/6521ecd9-bd54-4c20-97f1-9e2178832bfa",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "ST",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "RE 20",
-          "filterName": "RE 20",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "11.12.2026 16:08",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/f14ba8bc-931d-4e01-b8c0-d3ee9a8a6b1d",
-      "magnoliaPath": "/aktuell/suedost/modified_service_construction"
     },
     {
       "id": "29be079d-dfea-41ee-aa33-c2b1ddcc0220",
@@ -2473,6 +2494,50 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/0cd51ba4-82dc-41b9-9120-8419c2b78bff",
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction"
+    },
+    {
+      "id": "2089374f-7c5b-4bf3-be27-b54d1d9ed680",
+      "disruptionId": "b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Achtung!",
+      "summary": "Geänderte Abfahrzeiten",
+      "text": "<p>Achtung: geänderte Abfahrtszeiten auf dem MEX 13 ab 21.12. Bitte beachten Sie die Ersatzfahrpläne auf https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen</p><p></p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "26.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen",
+          "label": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "18.12.2026 22:09",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/2089374f-7c5b-4bf3-be27-b54d1d9ed680",
+      "magnoliaPath": "/aktuell/modified_service_construction2"
     },
     {
       "id": "436962d5-9cd8-4e2f-a11a-d956151945b6",
