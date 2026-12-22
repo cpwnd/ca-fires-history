@@ -107,19 +107,19 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
     },
     {
-      "id": "9b62cbb0-7dae-4396-9479-881941a33cac",
-      "disruptionId": "115a1499-7748-48ff-800b-75cff26a5480",
+      "id": "d35edd69-c148-4d57-a3af-cb7fe3e2ed3f",
+      "disruptionId": "c1224b84-4673-4875-9360-58f9450de2cd",
       "author": "REGIO_NORDOST",
       "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Streckensperrung"
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
       },
-      "headline": "RB23: Information ",
-      "summary": "Ausfall RB23 von Golm bis Berlin Gesundbrunnen. Grund: Reparatur an der Strecke. Nutzen Sie andere Verkehrsmittel.",
+      "headline": "RE3: Information ",
+      "summary": "In RE3326, RE3331, RE3312 und RE3317 der Linie RE3 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
       "text": "<p></p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "24.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/115a1499-7748-48ff-800b-75cff26a5480",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/c1224b84-4673-4875-9360-58f9450de2cd",
       "images": [],
       "downloads": [],
       "links": [
@@ -140,17 +140,201 @@
       ],
       "lines": [
         {
-          "name": "RB 23",
-          "filterName": "RB 23",
+          "name": "RE 3",
+          "filterName": "RE 3",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "21.12.2026 06:06",
+      "lastModified": "22.12.2026 05:13",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/9b62cbb0-7dae-4396-9479-881941a33cac",
-      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section2"
+      "detailPagePath": "/service/fahrplaene/d35edd69-c148-4d57-a3af-cb7fe3e2ed3f",
+      "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause4"
+    },
+    {
+      "id": "b81ff0de-ca7c-4090-bdca-bc6258fa569d",
+      "disruptionId": "bc91ed0d-b089-45ec-ac9b-2e54f66b9d52",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3172, RE3171, RE3178, RE3177, RE3184, RE3183, RE3162, RE3165, RE3168 und RE3187 der Linie RE4 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/bc91ed0d-b089-45ec-ac9b-2e54f66b9d52",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 05:10",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b81ff0de-ca7c-4090-bdca-bc6258fa569d",
+      "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause3"
+    },
+    {
+      "id": "4d2f6dba-0fab-48b4-95fa-81e946b3dabc",
+      "disruptionId": "4dc3a501-663a-4258-b8d6-7cac0caa06ac",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3144, RE3147, RE3150, RE3153, RE3156, RE3159 und RE3188 der Linie RE4 rollstuhlgerechter Einstieg und 1.Klasse heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4dc3a501-663a-4258-b8d6-7cac0caa06ac",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 05:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/4d2f6dba-0fab-48b4-95fa-81e946b3dabc",
+      "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause2"
+    },
+    {
+      "id": "358739b9-8d42-4ff2-9769-56cfeb79e926",
+      "disruptionId": "bdf392e9-948f-43de-bfa3-a08f93464353",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3145, RE3148, RE3151, RE3154, RE3157, RE3160 und RE3163 der Linie RE4 keine Beförderung von rollstuhlnutzenden Reisenden möglich. Grund: Defekte fahrzeuggebundene Einstiegshilfe.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/bdf392e9-948f-43de-bfa3-a08f93464353",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 04:55",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/358739b9-8d42-4ff2-9769-56cfeb79e926",
+      "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause1"
+    },
+    {
+      "id": "46747b25-5ac1-4e01-b152-54ff662e3451",
+      "disruptionId": "e7288dd7-559f-4f5f-9109-e55e183765cc",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RB14: Information ",
+      "summary": "In RB18600, RB18603, RB18606, RB18609, RB18612, RB18615, RB18618, RB18621, RB18624, RB18627, RB18630 und RB18633 der Linie RB14 rollstuhlgerechte Toilette nicht nutzbar. Grund: Störung.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/e7288dd7-559f-4f5f-9109-e55e183765cc",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RB 14",
+          "filterName": "RB 14",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 04:46",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/46747b25-5ac1-4e01-b152-54ff662e3451",
+      "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause"
     },
     {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
@@ -2252,6 +2436,56 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/edfc7706-dace-4d32-90be-097f687506e5",
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
+    },
+    {
+      "id": "9b62cbb0-7dae-4396-9479-881941a33cac",
+      "disruptionId": "115a1499-7748-48ff-800b-75cff26a5480",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Streckensperrung"
+      },
+      "headline": "Verkehrsmeldung für die Linie RB23 ",
+      "summary": "Montag, 21.12.2026 05:57 Uhr bis vsl. Donnerstag, 24.12.2026 04:00 Uhr ",
+      "text": "<p>Aufgrund einer Streckenstörung kommt es zu Fahrtausfällen der Linie RB23 zwischen Golm und Potsdam Griebnitzsee.</p><p><strong>RB23   Golm - Potsdam Hbf - Potsdam Griebnitzsee</strong></p><p>Aufgrund einer Streckenstörung kommt es zu Fahrtausfällen auf der Linie RB23 zwischen Golm und Potsdam Griebnitzsee bis vsl. 24.12.26 (4:00). Nutzen Sie die Züge der Linie RB22 oder andere Verkehrsmittel.</p><p>Bitte informieren Sie sich unmittelbar vor Reiseantritt über Ihre tatsächlichen Abfahrts- und Ankunftszeiten in der Reiseauskunft in der App DB Navigator, auf bahn.de oder in der VBB-App \"Bus&amp;Bahn\".</p>",
+      "durationBegin": "21.12.2026",
+      "durationEnd": "24.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/115a1499-7748-48ff-800b-75cff26a5480",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de",
+          "label": "DB-Reiseauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.vbb.de/fahrinfo/",
+          "label": "VBB-fahrinfo",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB"
+      ],
+      "lines": [
+        {
+          "name": "RB 23",
+          "filterName": "RB 23",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 08:24",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/9b62cbb0-7dae-4396-9479-881941a33cac",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section2"
     },
     {
       "id": "b975cd29-d265-4d5d-8c17-171db96f36ee",
