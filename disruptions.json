@@ -337,6 +337,73 @@
       "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause"
     },
     {
+      "id": "71259702-4697-4ec1-adde-a5d55a13b6c3",
+      "disruptionId": "3bb42cd2-c21f-4a2c-8dee-4828e92cb56d",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Tiere auf der Strecke"
+      },
+      "headline": "Derzeit Verspätungen auf der S1, S2, S3 und S5.",
+      "summary": "Auf der S1, S2, S3 und S5  kommt es derzeit zu Verspätungen. Grund: Tiere im Gleisbereich.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/3bb42cd2-c21f-4a2c-8dee-4828e92cb56d",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 16:45",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/71259702-4697-4ec1-adde-a5d55a13b6c3",
+      "magnoliaPath": "/aktuell/nord/significant_delays_technical_problem_railway_section"
+    },
+    {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
       "author": "S_BAHN_HH",
@@ -346,7 +413,7 @@
       },
       "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:",
       "summary": "Für die Übersicht bitte die Meldung aufklappen:",
-      "text": "<p>❌ Hauptbahnhof Gleis 3/4 =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Barmbek =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
+      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Barmbek =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>❌ Stade =&gt; Beide Aufzüge Bis auf weiteres außer Betrieb.</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
       "durationBegin": "02.10.2026",
       "durationEnd": "25.12.2026",
       "mapHref": "https://karte.bahn.de/detail/4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
@@ -412,7 +479,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "21.12.2026 20:57",
+      "lastModified": "22.12.2026 10:30",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -482,6 +549,107 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
+      "id": "faea55ab-a478-4523-8e5c-7322a807245b",
+      "disruptionId": "4975d514-d884-4e24-82d8-5d5928f4cbf9",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Tiere auf der Strecke"
+      },
+      "headline": "S1 heute zw. Hassebrook u. Blankenese alle 10 Minuten",
+      "summary": "Die S1 fährt heute zwischen Hasselbrook und Blankenese nur alle 10 Minuten. Grund: Bauarbeiten.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4975d514-d884-4e24-82d8-5d5928f4cbf9",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 16:28",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/faea55ab-a478-4523-8e5c-7322a807245b",
+      "magnoliaPath": "/aktuell/nord/reduced_service_technical_problem_railway_section2"
+    },
+    {
+      "id": "8d5a26a6-2064-4d90-991a-fe008702c925",
+      "disruptionId": "0878dcab-55c9-4ea6-810e-f2624cf862b5",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "technical_problem_vehicle",
+        "label": "Technische Störung am Zug"
+      },
+      "headline": "RE10 und RE11: Information ",
+      "summary": "Ausfall RE18186 von Taucha(Leipzig) bis Leipzig Hbf. Grund: Störung am Zug. Nutzen Sie den nachfolgenden Zug ab Taucha(Leipzig) (14:28)",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0878dcab-55c9-4ea6-810e-f2624cf862b5",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "RE 10",
+          "filterName": "RE 10",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 11",
+          "filterName": "RE 11",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 14:02",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/8d5a26a6-2064-4d90-991a-fe008702c925",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_vehicle"
+    },
+    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -516,6 +684,61 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/ecc51872-80bf-485d-a759-164a6452cc22",
       "magnoliaPath": "/aktuell/nord/modified_service_construction"
+    },
+    {
+      "id": "cd5c823e-5af5-48f3-afb4-74646799c127",
+      "disruptionId": "71a59477-6566-403d-8119-32f9d7715394",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_other",
+        "label": "Technischer Defekt am Bahnhof"
+      },
+      "headline": "Aufzüge zur S-Bahn in Stade defekt",
+      "summary": "An der Station Stade sind die Aufzüge voraussichtlich bis zum 08. Januar 2027 außer Betrieb. Der barrierefreie Zugang zu Gleis 2 / 3 ist über eine Rampe am südlichen Ausgang dennoch möglich.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "08.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/71a59477-6566-403d-8119-32f9d7715394",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/aufzuege",
+          "label": "Aufzugsplan des hvv",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.hvv.de/web/de/connections?clear=true&language=de",
+          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 11:39",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/cd5c823e-5af5-48f3-afb4-74646799c127",
+      "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other0"
     },
     {
       "id": "29be079d-dfea-41ee-aa33-c2b1ddcc0220",
@@ -562,6 +785,54 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "fbaec387-eeeb-48bb-8d51-2ba0a310a723",
+      "disruptionId": "ebfa9fc1-b0af-4b7b-b6b6-cb852e2637f7",
+      "author": "REGIO_MITTE",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "Die Strecke zwischen Meckesheim und Sinsheim(Elsenz) / Waibstadt ist im Moment gesperrt.",
+      "summary": "Der Grund ist eine Reparatur an der Strecke.",
+      "text": "<p>↔️ <strong>Betroffener Abschnitt: </strong>Meckesheim &lt;&gt; Sinsheim(Elsenz) / Waibstadt</p><p>🕜Dauer der Sperrung vom 22.12.2026, 22:30 Uhr bis vsl. 23.12.2026, 04:30 Uhr.</p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>S7 - Heidelberg &lt;&gt; Neckargemünd &lt;&gt; Sinsheim &lt;&gt; Eppingen</li><li>S8 - Heidelberg &lt;&gt; Neckargemünd &lt;&gt; Meckesheim &lt;&gt; Aglasterhausen</li></ul><p>❌<strong>&nbsp;Einschränkungen:</strong> Züge der Linie S7 fallen zwischen Meckesheim und Sinsheim(Elsenz) Hbf aus. Züge der Linie S8 fallen zwischen Meckesheim und Waibstadt aus.</p><p>🚍&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bussen ist eingerichtet.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Aufgrund der Kurzfristigkeit der Maßnahme und einer eingeschränkten Verfügbarkeit von Bussen, verkehren die Busse im Pendelverkehr, ohne festen Fahrplan.</p><p>🚏Bitte beachten Sie, dass die Busse nicht immer unmittelbar am Bahnhof halten können</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ebfa9fc1-b0af-4b7b-b6b6-cb852e2637f7",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "RE 7",
+          "filterName": "RE 7 Rhein-Neckar",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 7",
+          "filterName": "S 7 Rhein-Neckar",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 Rhein-Neckar",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 14:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/fbaec387-eeeb-48bb-8d51-2ba0a310a723",
+      "magnoliaPath": "/aktuell/mitte/no_service_technical_problem_railway_section"
     },
     {
       "id": "e80f30e3-0670-470d-bd43-8c6e743dce6a",
@@ -2067,6 +2338,54 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
+      "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
+      "disruptionId": "0e6ab07b-73fb-4640-a188-19d8ddf38365",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": " ",
+      "summary": " ",
+      "text": "<p>Aufgrund von Bauarbeiten der DB InfraGo kommt es auf der Brenzbahn zwischen Aalen Hbf und Oberkochen von Donnerstag bis Samstag, 7. bis 9. Januar 2027, zu Zugausfällen. Ein Ersatzverkehr (SEV) mit Bussen ist zwischen Aalen Hbf und Oberkochen eingerichtet. Alle Busse halten an den im Fahrplan aufgeführten Bushaltestellen. Fahrradbeförderung und Ticketverkauf sind in den Ersatzbussen leider nicht möglich.</p>",
+      "durationBegin": "07.01.2027",
+      "durationEnd": "09.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/0e6ab07b-73fb-4640-a188-19d8ddf38365",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.sweg.de/fileadmin/user_upload/pdf/fahrplaene/ulm-ostalb/ulm-ostalb-2027/SEV_Baustellen_2027/sweg-sev-aushang-aalen-oberkochen-2027-01-07.pdf?version=1797429928",
+          "label": "SEV Aalen Hbf - Oberkochen Do. – Sa., 7. – 9. Januar 2027 ",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "SWE RS5",
+          "filterName": "SWE RS5",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RS51",
+          "filterName": "SWE RS51",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 11:45",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/f0b041c5-94af-4f8b-9513-7e9907be9f01",
+      "magnoliaPath": "/aktuell/impairment_construction0"
+    },
+    {
       "id": "3c260d8f-044d-452d-b88a-72cf0cedf63b",
       "disruptionId": "b6947ce9-a4d3-4e91-b504-407e344b0f25",
       "author": "DEUTSCHE_BAHN",
@@ -2187,54 +2506,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
       "magnoliaPath": "/aktuell/nord/impairment_construction"
-    },
-    {
-      "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
-      "disruptionId": "0e6ab07b-73fb-4640-a188-19d8ddf38365",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": " ",
-      "summary": " ",
-      "text": "<p>Aufgrund von Bauarbeiten der DB InfraGo kommt es auf der Brenzbahn zwischen Aalen Hbf und Oberkochen von Donnerstag bis Samstag, 7. bis 9. Januar 2027, zu Zugausfällen. Ein Ersatzverkehr (SEV) mit Bussen ist zwischen Aalen Hbf und Oberkochen eingerichtet. Alle Busse halten an den im Fahrplan aufgeführten Bushaltestellen. Fahrradbeförderung und Ticketverkauf sind in den Ersatzbussen leider nicht möglich.</p>",
-      "durationBegin": "07.01.2027",
-      "durationEnd": "09.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/0e6ab07b-73fb-4640-a188-19d8ddf38365",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.sweg.de/fileadmin/user_upload/pdf/fahrplaene/ulm-ostalb/ulm-ostalb-2027/SEV_Baustellen_2027/sweg-sev-aushang-aalen-oberkochen-2027-01-07.pdf?version=1797429928",
-          "label": "SEV Aalen Hbf - Oberkochen Do. – Sa., 7. – 9. Januar 2027 ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "SWE RS5",
-          "filterName": "SWE RS5",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RS51",
-          "filterName": "SWE RS51",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "18.12.2026 11:33",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/f0b041c5-94af-4f8b-9513-7e9907be9f01",
-      "magnoliaPath": "/aktuell/impairment_construction0"
     },
     {
       "id": "31a0f1e1-a65f-42b1-a6f8-1be2a8863302",
@@ -2455,14 +2726,14 @@
       "downloads": [],
       "links": [
         {
-          "href": "https://www.bahn.de",
-          "label": "DB-Reiseauskunft",
+          "href": "https://www.vbb.de/fahrinfo/",
+          "label": "VBB-fahrinfo",
           "info": "",
           "openInNewTab": true
         },
         {
-          "href": "https://www.vbb.de/fahrinfo/",
-          "label": "VBB-fahrinfo",
+          "href": "https://www.bahn.de",
+          "label": "DB-Reiseauskunft",
           "info": "",
           "openInNewTab": true
         }
@@ -2480,7 +2751,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "22.12.2026 08:24",
+      "lastModified": "22.12.2026 11:40",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -3296,6 +3567,155 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
+    },
+    {
+      "id": "25e839ed-69c4-45a4-8583-0e1ca35ed414",
+      "disruptionId": "641b69f7-987e-4c57-813a-7eb2422e967c",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an einem Signal"
+      },
+      "headline": "S5, S8 Freiham ↔ Germering-Unterpfaffenhofen: Reparatur an einem Signal",
+      "summary": "Zwischen Freiham und Germering-Unterpfaffenhofen kommt es zu Verspätungen von bis zu 10 Minuten.",
+      "text": "<p>Der Grund hierfür ist eine Reparatur an einem Signal.</p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/641b69f7-987e-4c57-813a-7eb2422e967c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-22/e94514f0-7827-43b6-a7f3-2c7df89eb461st%25C3%25B6rungskarte_20261222-170805.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-22/e94514f0-7827-43b6-a7f3-2c7df89eb461st%25C3%25B6rungskarte_20261222-170805.png",
+          "info": "",
+          "alt": "Störungskarte 22.12.2026 17:08:05",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 5",
+          "filterName": "S 5 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 17:09",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/25e839ed-69c4-45a4-8583-0e1ca35ed414",
+      "magnoliaPath": "/aktuell/bayern/significant_delays_technical_problem_railway_section0"
+    },
+    {
+      "id": "1b8b1888-5cc8-4a56-8930-0e6f5d81adc8",
+      "disruptionId": "63c439b2-6aad-4f21-af61-abb6526a5a03",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "S1 Eching ↔ Neufahrn: Reparatur an der Strecke",
+      "summary": "Zwischen Eching und Neufahrn kommt es zu Verspätungen von 10 bis 15 Minuten.",
+      "text": "<p>Der Grund hierfür ist eine Reparatur an der Strecke.</p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/63c439b2-6aad-4f21-af61-abb6526a5a03",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-22/1ba316ac-09da-4170-8171-78160857237fst%25C3%25B6rungskarte_20261222-162716.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-22/1ba316ac-09da-4170-8171-78160857237fst%25C3%25B6rungskarte_20261222-162716.png",
+          "info": "",
+          "alt": "Störungskarte 22.12.2026 16:27:16",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 16:29",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/1b8b1888-5cc8-4a56-8930-0e6f5d81adc8",
+      "magnoliaPath": "/aktuell/bayern/significant_delays_technical_problem_railway_section"
+    },
+    {
+      "id": "d4b7557c-e079-4291-b392-69f987b04de2",
+      "disruptionId": "10a8be3b-40b7-44c1-8963-b43bdba09488",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_other",
+        "label": "Technischer Defekt am Bahnhof"
+      },
+      "headline": "Kein barrierefreier Zugang zur S-Bahn in Barmbek ",
+      "summary": "An der Station Barmbek ist der Aufzug zur S-Bahn außer Betrieb. Bitte nutzen Sie als Alternative die U-Bahnlinie U3 ab Hauptbahnhof oder Landungsbrücken. ",
+      "text": "<p>Für mobilitätseingeschränkte Fahrgäste empfehlen wir folgende Alternative:</p><p></p><p>Barrierefreie Umfahrung:</p><p><strong>Nutzung der&nbsp;U-Bahnlinie U3&nbsp;ab&nbsp;Hauptbahnhof, oder Landungsbrücken.</strong></p><p></p><p>Weitere Informationen:&nbsp;www.hvv.de/aufzuege</p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "08.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/10a8be3b-40b7-44c1-8963-b43bdba09488",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/aufzuege",
+          "label": "Aufzugsplan des hvv",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.hvv.de/web/de/connections?clear=true&language=de",
+          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 11:38",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/d4b7557c-e079-4291-b392-69f987b04de2",
+      "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other"
     },
     {
       "id": "23f94fa8-39ad-4bb1-8d03-4db1e9d9167a",
