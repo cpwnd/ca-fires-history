@@ -570,6 +570,57 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
+      "disruptionId": "86897c6e-0e84-46f0-82b4-bf6882c9ca88",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S8 in der Nacht vom 14. Februar auf 15. Februar",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>14. Februar auf 15. Februar von 20:45 Uhr bis 04:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S8</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Ismaning</p><p>❌ <strong>Einschränkungen: </strong>kein Betrieb</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen zwischen Ostbahnhof und Ismaning</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "14.02.2027",
+      "durationEnd": "15.02.2027",
+      "mapHref": "https://karte.bahn.de/detail/86897c6e-0e84-46f0-82b4-bf6882c9ca88",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/ee536ec6-9229-425a-8068-7face9adef9cst%25C3%25B6rungskarte_20261223-130947.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/ee536ec6-9229-425a-8068-7face9adef9cst%25C3%25B6rungskarte_20261223-130947.png",
+          "info": "",
+          "alt": "Störungskarte 23.12.2026 13:09:47",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/81b38ce0-4d78-4139-907f-8c44f9433b5bFahrplan%2BErsatzverkehr%2BS8%2BOstbahnhof%2B-%2BIsmaning%2B14-15%2BFeb%2B2027.pdf",
+          "label": "Fahrplan Ersatzverkehr S8 Ostbahnhof - Ismaning 14-15 Feb 2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "23.12.2026 13:28",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/10ed407b-e1f7-4728-8c16-d12377a6b006",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction1"
+    },
+    {
       "id": "a32c35c1-f95f-4e2d-8c17-c294de37e79f",
       "disruptionId": "7aeab957-476c-4934-b643-58e8c1733c2f",
       "author": "S_BAHN_MUC",
@@ -579,20 +630,27 @@
       },
       "headline": "Baustelleninformation für die Stammstrecke in den Nächten 06. Februar bis 07. Februar",
       "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>06. Februar bis 07. Februar jeweils von 21:45 Uhr bis 04:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> Stammstrecke</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Riem/Trudering/Leuchtenbergring/Ostbahnhof</p><p>❌ <strong>Einschränkungen: </strong>Fahrplanänderungen mit Ausfällen/Umleitungen und Ersatzverkehr mit Bus</p><p>↪️<strong>&nbsp;Alternative: </strong>🔹Ostbahnhof ↔ Riem: Ersatzverkehr mit Bussen🔹Pasing/Laim ↔  Ostbahnhof: S1, S2, S3, S5, S8🔹Hauptbahnhof ↔ Trudering: U2</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen S2 Ostbahnhof </strong>↔ <strong>Riem</strong></p><ul><li><strong>Ostbahnhof</strong>: Friedenstraße, Höhe Haus 20</li><li><strong>Leuchtenbergring</strong>: Ampfingstraße, beidseitig 59</li><li><strong>Berg am Laim:</strong> Baumkirchner Straße, beidseitig 187/190/191</li><li><strong>Riem</strong>: Mittbacher Straße, 190/194ℹ️&nbsp;</li></ul><p><strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>❗ Linienverläufe im Detail:</p><ul><li><strong>S 1: Freising/Flughafen ↔ Leuchtenbergring:</strong><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Ostbahnhof und fallen zwischen Ostbahnhof und Leuchtenbergring aus</li></ul></li><li></li><li><strong>S 2: Petershausen/Altomünster ↔ Erding</strong><ul><li>Züge in/aus Richtung Erding beginnen/enden in Riem Gleis 3.</li><li><strong>Zwischen Ostbahnhof und Riem besteht Ersatzverkehr mit Bus </strong></li><li>Züge in/aus Richtung Petershausen/Altomünster beginnen/enden am Ostbahnhof.</li></ul></li><li></li><li><strong>S 3: Mammendorf ↔ Holzkirchen</strong><ul><li>Züge fahren planmäßig zwischen Holzkirchen und Mammendorf</li></ul></li><li><strong>&nbsp;</strong></li><li><strong>S 4: Geltendorf ↔ Trudering/Zorneding</strong><ul><li>Züge in/aus Richtung Geltendorf beginnen/enden in Pasing</li><li>Züge in/aus Richtung Zorneding/Trudering fallen zwischen Pasing und Trudering/Zorneding aus.</li><li><strong>Benutzen Sie zwischen Trudering und Pasing die anderen Verkehrsmittel des MVV</strong></li></ul></li><li></li><li><strong>S 5: Pasing ↔ Kreuzstraße</strong><ul><li>Züge fahren planmäßig zwischen Kreuzstraße und Pasing</li></ul></li><li></li><li><strong>S 6: Tutzing ↔ Ebersberg</strong><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering</li><li>Züge in/aus Richtung Tutzing beginnen/enden am Hauptbahnhof Gleis 27-36 und fahren von/bis Pasing ohne Halt.</li><li><strong>Benutzen Sie zwischen Trudering und Pasing die anderen Verkehrsmittel des MVV</strong></li></ul></li><li></li><li><strong>S 7: Wolfratshausen ↔ Hauptbahnhof</strong><ul><li>Züge fahren planmäßig zwischen Hauptbahnhof und Wolfratshausen</li></ul></li><li></li><li><strong>S 8: Herrsching ↔ Flughafen/Airport</strong><ul><li>Züge fahren planmäßig zwischen Herrsching und Flughafen/Airport</li><li><strong>Züge aus Richtung Flughafen nach Herrsching fahren abweichend am Leuchtenbergring von Gleis 4</strong></li></ul></li></ul><p></p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "text": "<p>📅 <strong>Zeitraum: </strong>06. Februar bis 07. Februar jeweils von 21:45 Uhr bis 04:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> Stammstrecke</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Riem/Trudering/Leuchtenbergring/Ostbahnhof</p><p>❌ <strong>Einschränkungen: </strong>Fahrplanänderungen mit Ausfällen/Umleitungen und Ersatzverkehr mit Bus</p><p>↪️<strong>&nbsp;Alternative: </strong>🔹Ostbahnhof ↔ Riem: Ersatzverkehr mit Bussen🔹Pasing/Laim ↔  Ostbahnhof: S1, S2, S3, S5, S8🔹Hauptbahnhof ↔ Trudering: U2</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen S2 Ostbahnhof </strong>↔ <strong>Riem</strong></p><ul><li><strong>Ostbahnhof</strong>: 🚉Friedenstraße, Höhe Haus 20</li><li><strong>Leuchtenbergring</strong>: 🚉Ampfingstraße, beidseitig 59</li><li><strong>Berg am Laim:</strong> 🚉Baumkirchner Straße, beidseitig 187/190/191</li><li><strong>Riem</strong>: 🚉Mittbacher Straße, 190/194ℹ️&nbsp;</li></ul><p><strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>❗ Linienverläufe im Detail:</p><ul><li><strong>S 1: Freising/Flughafen ↔ Leuchtenbergring:</strong><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Ostbahnhof und fallen zwischen Ostbahnhof und Leuchtenbergring aus</li></ul></li><li></li><li><strong>S 2: Petershausen/Altomünster ↔ Erding</strong><ul><li>Züge in/aus Richtung Erding beginnen/enden in Riem Gleis 3.</li><li><strong>Zwischen Ostbahnhof und Riem besteht Ersatzverkehr mit Bus </strong></li><li>Züge in/aus Richtung Petershausen/Altomünster beginnen/enden am Ostbahnhof.</li></ul></li><li></li><li><strong>S 3: Mammendorf ↔ Holzkirchen</strong><ul><li>Züge fahren planmäßig zwischen Holzkirchen und Mammendorf</li></ul></li><li><strong>&nbsp;</strong></li><li><strong>S 4: Geltendorf ↔ Trudering/Zorneding</strong><ul><li>Züge in/aus Richtung Geltendorf beginnen/enden in Pasing</li><li>Züge in/aus Richtung Zorneding/Trudering fallen zwischen Pasing und Trudering/Zorneding aus.</li><li><strong>Benutzen Sie zwischen Trudering und Pasing die anderen Verkehrsmittel des MVV</strong></li></ul></li><li></li><li><strong>S 5: Pasing ↔ Kreuzstraße</strong><ul><li>Züge fahren planmäßig zwischen Kreuzstraße und Pasing</li></ul></li><li></li><li><strong>S 6: Tutzing ↔ Ebersberg</strong><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering</li><li>Züge in/aus Richtung Tutzing beginnen/enden am Hauptbahnhof Gleis 27-36 und fahren von/bis Pasing ohne Halt.</li><li><strong>Benutzen Sie zwischen Trudering und Pasing die anderen Verkehrsmittel des MVV</strong></li></ul></li><li></li><li><strong>S 7: Wolfratshausen ↔ Hauptbahnhof</strong><ul><li>Züge fahren planmäßig zwischen Hauptbahnhof und Wolfratshausen</li></ul></li><li></li><li><strong>S 8: Herrsching ↔ Flughafen/Airport</strong><ul><li>Züge fahren planmäßig zwischen Herrsching und Flughafen/Airport</li><li><strong>Züge aus Richtung Flughafen nach Herrsching fahren abweichend am Leuchtenbergring von Gleis 4</strong></li></ul></li></ul><p></p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
       "durationBegin": "06.02.2027",
       "durationEnd": "08.02.2027",
       "mapHref": "https://karte.bahn.de/detail/7aeab957-476c-4934-b643-58e8c1733c2f",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/75ece63a-652d-495b-9285-c462016af53cst%25C3%25B6rungskarte_20261223-081630.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/75ece63a-652d-495b-9285-c462016af53cst%25C3%25B6rungskarte_20261223-081630.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/5c89746d-b291-4a47-937b-ce7871293d48st%25C3%25B6rungskarte_20261223-081630.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/5c89746d-b291-4a47-937b-ce7871293d48st%25C3%25B6rungskarte_20261223-081630.png",
           "info": "",
           "alt": "Störungskarte 23.12.2026 08:16:30",
           "openInNewTab": true
         }
       ],
-      "downloads": [],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/e8022bc4-afa6-4161-9106-a0d91323ad2eFahrplan%2BS%2B2%2B%2528inkl.%2BErsatzverkehr%2529%252BS%2B4%252BS%2B6%2B12-20%2BFeb%2B2027.pdf",
+          "label": "Fahrplan S 2 (inkl. Ersatzverkehr)+S 4+S 6 12-20 Feb 2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
       "links": [],
       "properties": [
         "SBAHN"
@@ -627,7 +685,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "23.12.2026 08:39",
+      "lastModified": "23.12.2026 09:03",
       "expand": false,
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a32c35c1-f95f-4e2d-8c17-c294de37e79f",
@@ -1932,16 +1990,16 @@
         "category": "technical_problem_vehicle",
         "label": "Technische Störung am Zug"
       },
-      "headline": "Zugausfälle zwischen Friedberg(Hess) - Friedrichsdorf(Taunus)",
-      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen kommt es zu Einschränkungen.",
-      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Über die Dauer der Beeinträchtigung liegen uns leider noch keine Informationen vor.</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der RB16 ist kein Betrieb möglich.</li></ul><p></p><strong>🚍 Ersatzverkehr:</strong><ul><li>Ein Ersatzverkehr mit Bus ist zwischen Friedberg(Hess) - Friedrichsdorf(Taunus) eingerichtet.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "headline": "Keine Beeinträchtigungen mehr zwischen Friedberg(Hess) - Friedrichsdorf(Taunus)",
+      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen normalisiert sich der Bahnbetrieb wieder.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><p><strong>✅ Auf der RB16 kommt es zu keinen Beeinträchtigungen mehr.</strong></p><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
       "durationBegin": "23.12.2026",
       "durationEnd": "23.12.2026",
       "mapHref": "https://karte.bahn.de/detail/5fd6ad5e-0855-4b28-bf07-f804cbd311a2",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/363843d1-1f6d-404a-971e-3f2e94b99922st%25C3%25B6rungskarte_20261223-062042.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/363843d1-1f6d-404a-971e-3f2e94b99922st%25C3%25B6rungskarte_20261223-062042.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/8473005b-5bf0-4942-99d8-ff2ab75fb204st%25C3%25B6rungskarte_20261223-062042.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/8473005b-5bf0-4942-99d8-ff2ab75fb204st%25C3%25B6rungskarte_20261223-062042.png",
           "info": "",
           "alt": "Störungskarte",
           "openInNewTab": true
@@ -1962,7 +2020,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "23.12.2026 06:26",
+      "lastModified": "23.12.2026 16:19",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -2137,6 +2195,92 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
+      "id": "7b1d6797-6090-4c36-b2c6-bc67bd65b9c3",
+      "disruptionId": "857f49f7-375c-4222-a7f2-1f79f8b87729",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Defektes Stellwerk"
+      },
+      "headline": "Folgeverspätungen zwischen Frankfurt(Main)Hbf - Aschaffenburg Hbf",
+      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen normalisiert sich der Bahnbetrieb wieder.",
+      "text": "<strong>🚆 Betroffene Linien:</strong><ul><li>RE54: Frankfurt(Main)Hbf - Maintal Ost - Hanau Hbf - Aschaffenburg - Würzburg (- Bamberg)</li><li>RE55: Frankfurt(Main)Hbf - Offenbach Hbf - Hanau Hbf - Aschaffenburg - Würzburg (- Bamberg)</li></ul><p></p><p><strong>✅ Auf der RE54 und RE55 kommt es zu Folgeverspätungen.</strong></p><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/857f49f7-375c-4222-a7f2-1f79f8b87729",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/c3a5274f-ca3b-4643-bc05-68b55b057d79st%25C3%25B6rungskarte_20261223-150705.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/c3a5274f-ca3b-4643-bc05-68b55b057d79st%25C3%25B6rungskarte_20261223-150705.png",
+          "info": "",
+          "alt": "Störungskarte 23.12.2026 15:07:05",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RE 54",
+          "filterName": "RE 54",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 55",
+          "filterName": "RE 55",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 16:06",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/7b1d6797-6090-4c36-b2c6-bc67bd65b9c3",
+      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section0"
+    },
+    {
+      "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
+      "disruptionId": "ef4ebe21-b686-4b6b-a308-6b62063b3804",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Änderungen S1 ab 13. Dezember 2026",
+      "summary": "Seit dem 13. Dezember kommt es bis vrsl. 2028 wegen Bauarbeiten zu Änderungen auf der S1.\nBitte beachten Sie folgende Hinweise: ",
+      "text": "<p></p><p>- Zwischen Hasselbrook und Poppenbüttel entfällt der zusätzliche 5-Minuten-Takt.</p><p>- Fahrgäste von und nach Poppenbüttel müssen in Ohlsdorf umsteigen.</p><p>- Zum Hamburg Airport fahren weiterhin direkte Züge.</p><p>- In Wandsbeker Chaussee fahren die Züge in beide Richtungen aus Gleis 1.</p><p></p><p>Bitte informieren Sie sich vor Fahrtantritt über Ihre Verbindung.</p><p>Bitte beachten Sie auch das Fahrtziel am Zug. </p>",
+      "durationBegin": "14.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ef4ebe21-b686-4b6b-a308-6b62063b3804",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "RE/RB",
+          "filterName": "",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 14:49",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
+      "magnoliaPath": "/aktuell/nord/impairment_construction"
+    },
+    {
       "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
       "disruptionId": "0e6ab07b-73fb-4640-a188-19d8ddf38365",
       "author": "DEUTSCHE_BAHN",
@@ -2269,42 +2413,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/8f2cce75-9741-4003-a9e3-99cf7b41bcac",
       "magnoliaPath": "/aktuell/impairment_construction1"
-    },
-    {
-      "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
-      "disruptionId": "ef4ebe21-b686-4b6b-a308-6b62063b3804",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Änderungen S1 ab 13. Dezember 2026",
-      "summary": "Seit dem 13. Dezember kommt es bis vrsl. 2028 wegen Bauarbeiten zu Änderungen auf der S1.\nBitte beachten Sie folgende Hinweise: ",
-      "text": "<p></p><p>- Zwischen Hasselbrook und Poppenbüttel entfällt der zusätzliche 5-Minuten-Takt.</p><p>- Fahrgäste von und nach Poppenbüttel müssen in Ohlsdorf umsteigen.</p><p>- Zum Hamburg Airport fahren weiterhin direkte Züge.</p><p>- In Wandsbeker Chaussee fahren die Züge in beide Richtungen aus Gleis 1.</p><p></p><p>Bitte informieren Sie sich vor Fahrtantritt über Ihre Verbindung.</p><p>Bitte beachten Sie auch das Fahrtziel am Zug. </p>",
-      "durationBegin": "14.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/ef4ebe21-b686-4b6b-a308-6b62063b3804",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "21.12.2026 08:55",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/9aaddec4-29bc-47c3-aeb8-646630cf036f",
-      "magnoliaPath": "/aktuell/nord/impairment_construction"
     },
     {
       "id": "31a0f1e1-a65f-42b1-a6f8-1be2a8863302",
@@ -2913,6 +3021,57 @@
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction"
     },
     {
+      "id": "4eea042b-adca-4dd3-88ff-8549819cfe55",
+      "disruptionId": "0b7be4bc-3456-4ec9-a98c-e483d2d99157",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S4 in der Nacht vom 06. Februar auf 07. Februar",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>06. Februar auf 07. Februar von 22:15 Uhr bis 03:40 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S4</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Geltendorf</p><p>❌ <strong>Einschränkungen: </strong>Zugausfälle und geänderte Abfahrtszeiten</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p><strong>❗Hinweise:</strong></p><ul><li>Wegen Bauarbeiten zur 2. Stammstrecke im Bereich Leuchtenbergring entfallen die <strong>S4 </strong>und <strong>S6 </strong>ab ca. 22.10 Uhr zwischen <strong>Pasing </strong>und <strong>Ostbahnhof/Trudering.</strong></li><li>Bitte benutzen Sie zwischen <strong>Pasing </strong>und <strong>Ostbahnhof </strong>die <strong>S3</strong>, <strong>S5 </strong>und <strong>S8</strong>.</li><li>Die Strecke ist zwischen <strong>Buchenau </strong>und <strong>Geltendorf </strong>nur eingleisig befahrbar.</li><li>Bitte achten Sie auf Gleisänderungen.</li></ul><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "06.02.2027",
+      "durationEnd": "07.02.2027",
+      "mapHref": "https://karte.bahn.de/detail/0b7be4bc-3456-4ec9-a98c-e483d2d99157",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/03202f1a-4df6-4d0b-bcd1-5977869235a4st%25C3%25B6rungskarte_20261223-103404.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/03202f1a-4df6-4d0b-bcd1-5977869235a4st%25C3%25B6rungskarte_20261223-103404.png",
+          "info": "",
+          "alt": "Störungskarte 23.12.2026 10:34:04",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/5c8e7df6-2f6d-43d5-a052-d35b0bf04387Fahrplan%2BS4%2BPasing%2B-%2BGeltendorf%2B%2B06.02.-07.02.2027.pdf",
+          "label": "Fahrplan S4 Pasing - Geltendorf  06.02.-07.02.2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "23.12.2026 10:49",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/4eea042b-adca-4dd3-88ff-8549819cfe55",
+      "magnoliaPath": "/aktuell/bayern/stop_moved_construction0"
+    },
+    {
       "id": "2089374f-7c5b-4bf3-be27-b54d1d9ed680",
       "disruptionId": "b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
       "author": "DEUTSCHE_BAHN",
@@ -3410,6 +3569,106 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
+    },
+    {
+      "id": "e5addd3f-90a4-4cd1-88ca-541e06044cd1",
+      "disruptionId": "3e0d8259-bfcf-46df-8839-4147ca5bdb55",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "S3 Deisenhofen: Reparatur an der Strecke",
+      "summary": "Im Bereich Deisenhofen kommt es zu Verspätungen von bis zu 10 Minuten.",
+      "text": "<p>Der Grund hierfür ist eine Reparatur an der Strecke.</p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/3e0d8259-bfcf-46df-8839-4147ca5bdb55",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/f42a5f5b-3de8-438b-942b-671e47473d2bst%25C3%25B6rungskarte_20261223-162835.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/f42a5f5b-3de8-438b-942b-671e47473d2bst%25C3%25B6rungskarte_20261223-162835.png",
+          "info": "",
+          "alt": "Störungskarte 23.12.2026 16:28:35",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "23.12.2026 16:31",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/e5addd3f-90a4-4cd1-88ca-541e06044cd1",
+      "magnoliaPath": "/aktuell/bayern/significant_delays_technical_problem_railway_section2"
+    },
+    {
+      "id": "4a88f97e-4c8f-4f93-a7b2-7762d580bee1",
+      "disruptionId": "8da7ee96-0378-4178-b108-0df6844ee5d3",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Ärztliche Versorgung eines Fahrgastes"
+      },
+      "headline": "Die S1 und S3 fahren in Richtung Hauptbahnhof derzeit über Dammtor u. Sternschanze.",
+      "summary": "Derzeit fahren die S1 und S3 in Richtung Hauptbahnhof zw. Hbf und Altona abweichend über Dammtor und Sternschanze. Grund: Rettungswageneinsatz.",
+      "text": "<p>\t\t</p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/8da7ee96-0378-4178-b108-0df6844ee5d3",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "23.12.2026 16:39",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/4a88f97e-4c8f-4f93-a7b2-7762d580bee1",
+      "magnoliaPath": "/aktuell/nord/detour_medical_emergency"
     },
     {
       "id": "d4b7557c-e079-4291-b392-69f987b04de2",
