@@ -107,19 +107,19 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
     },
     {
-      "id": "b81ff0de-ca7c-4090-bdca-bc6258fa569d",
-      "disruptionId": "bc91ed0d-b089-45ec-ac9b-2e54f66b9d52",
+      "id": "5a15dd1c-0b9e-433d-b4d7-d337c372ef91",
+      "disruptionId": "2808adbd-b633-49a4-ac69-e3a1fef74147",
       "author": "REGIO_NORDOST",
       "cause": {
         "category": "unknown_cause",
         "label": "Unbekannte Ursache"
       },
-      "headline": "RE4: Information ",
-      "summary": "In RE3172, RE3171, RE3178, RE3177, RE3184, RE3183, RE3162, RE3165, RE3168 und RE3187 der Linie RE4 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
+      "headline": "RE3: Information ",
+      "summary": "In RE3304, RE3309 und RE3340 der Linie RE3 rollstuhlgerechter Einstieg heute abweichend im Steuerwagen des Zuges. Heute keine 1. Klasse. Bitte informieren Sie sich an den Stationsanzeigern. ",
       "text": "<p></p>",
-      "durationBegin": "22.12.2026",
+      "durationBegin": "23.12.2026",
       "durationEnd": "23.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/bc91ed0d-b089-45ec-ac9b-2e54f66b9d52",
+      "mapHref": "https://karte.bahn.de/detail/2808adbd-b633-49a4-ac69-e3a1fef74147",
       "images": [],
       "downloads": [],
       "links": [
@@ -140,17 +140,17 @@
       ],
       "lines": [
         {
-          "name": "RE 4",
-          "filterName": "RE 4",
+          "name": "RE 3",
+          "filterName": "RE 3",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "22.12.2026 05:10",
+      "lastModified": "23.12.2026 05:02",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/b81ff0de-ca7c-4090-bdca-bc6258fa569d",
-      "magnoliaPath": "/aktuell/nordost/impairment_unknown_cause3"
+      "detailPagePath": "/service/fahrplaene/5a15dd1c-0b9e-433d-b4d7-d337c372ef91",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause0"
     },
     {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
@@ -298,52 +298,6 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "7719ca4b-7f83-4171-9c38-1779cbe3d5c6",
-      "disruptionId": "77ce4a4a-dd4c-4711-9571-5bcf0ece5c64",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Streckensperrung"
-      },
-      "headline": "Aufgrund einer Streckensperrung kommt es auf der Linie RE 9 zwischen Twistringen und Bassum zu Verspätungen und (Teil-)Ausfällen. Bitte prüfen Sie Ihre Reiseverbindung vor Abfahrt des Zuges.",
-      "summary": "Aufgrund einer Streckensperrung kommt es auf der Linie RE 9 zwischen Twistringen und Bassum zu Verspätungen und (Teil-)Ausfällen. Bitte prüfen Sie Ihre Reiseverbindung vor Abfahrt des Zuges.",
-      "text": "<p>Aufgrund einer Streckensperrung kommt es auf der Linie RE 9 zwischen Twistringen und Bassum zu Verspätungen und (Teil-)Ausfällen. Bitte prüfen Sie Ihre Reiseverbindung vor Abfahrt des Zuges.</p>",
-      "durationBegin": "23.12.2026",
-      "durationEnd": "23.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/77ce4a4a-dd4c-4711-9571-5bcf0ece5c64",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-23/f3b6cfb9-77be-4d73-9616-5164d73142e3st%25C3%25B6rungskarte_20261223-004830.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-23/f3b6cfb9-77be-4d73-9616-5164d73142e3st%25C3%25B6rungskarte_20261223-004830.png",
-          "info": "",
-          "alt": "Störungskarte 23.12.2026 00:48:30",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HB",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "RE 9",
-          "filterName": "RE 9",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "23.12.2026 02:30",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/7719ca4b-7f83-4171-9c38-1779cbe3d5c6",
-      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section"
-    },
-    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -378,6 +332,141 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/ecc51872-80bf-485d-a759-164a6452cc22",
       "magnoliaPath": "/aktuell/nord/modified_service_construction"
+    },
+    {
+      "id": "74e9856e-1701-4b65-964a-ead845785fe6",
+      "disruptionId": "20bf44cb-8d05-4932-a7ae-cf81e82fb0df",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RE4: Information ",
+      "summary": "In RE3167, RE3174, RE3173, RE3180, RE3179, RE3186 und RE3185 der Linie RE4 rollstuhlgerechter Einstieg heute und 1. Klasse abweichend im Steuerwagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
+      "text": "<p></p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/20bf44cb-8d05-4932-a7ae-cf81e82fb0df",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE"
+      ],
+      "lines": [
+        {
+          "name": "RE 4",
+          "filterName": "RE 4",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 05:18",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/74e9856e-1701-4b65-964a-ead845785fe6",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause2"
+    },
+    {
+      "id": "f4c2f561-ba06-4d65-8ac9-80b8a22547a4",
+      "disruptionId": "38d7a20e-2a29-4dc5-bb7d-445b0bd1af04",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RB14: Information ",
+      "summary": "In RB18601, RB18604, RB18606, RB18610, RB18613, RB18616, RB18619, RB18622, RB18625, RB18628, RB18631, RB18602, RB18605, RB18608, RB18611, RB18614, RB18617, RB18620, RB18623, RB18629 und RB18632 der Linie RB14 rollstuhlgerechte Toilette nicht nutzbar. Grund: Störung.",
+      "text": "<p></p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/38d7a20e-2a29-4dc5-bb7d-445b0bd1af04",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE"
+      ],
+      "lines": [
+        {
+          "name": "RB 14",
+          "filterName": "RB 14",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 05:11",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/f4c2f561-ba06-4d65-8ac9-80b8a22547a4",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause1"
+    },
+    {
+      "id": "c7142442-9eb1-474f-9332-e023d17bbc10",
+      "disruptionId": "6bdb1672-aef5-405b-ae2c-500d2c13428b",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "unknown_cause",
+        "label": "Unbekannte Ursache"
+      },
+      "headline": "RB32: Information ",
+      "summary": "In RB18201, RB18202, RB18207, RB18213, RB18214, RB18219, RB18220, RB18225, RB18226, RB18231, RB18232, RB18237 und RB18238 der Linie RB32 rollstuhlgerechter Einstieg heute abweichend im 3 teiligen Wagen des Zuges. Bitte informieren Sie sich an den Stationsanzeigern. ",
+      "text": "<p></p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/6bdb1672-aef5-405b-ae2c-500d2c13428b",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "BE"
+      ],
+      "lines": [
+        {
+          "name": "RB 32",
+          "filterName": "RB 32",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 04:56",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/c7142442-9eb1-474f-9332-e023d17bbc10",
+      "magnoliaPath": "/aktuell/nordost/other_effect_unknown_cause"
     },
     {
       "id": "cd5c823e-5af5-48f3-afb4-74646799c127",
@@ -481,73 +570,25 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
-      "id": "fbaec387-eeeb-48bb-8d51-2ba0a310a723",
-      "disruptionId": "ebfa9fc1-b0af-4b7b-b6b6-cb852e2637f7",
-      "author": "REGIO_MITTE",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "Die Strecke zwischen Meckesheim und Sinsheim(Elsenz) / Waibstadt ist im Moment gesperrt.",
-      "summary": "Der Grund ist eine Reparatur an der Strecke.",
-      "text": "<p>↔️ <strong>Betroffener Abschnitt: </strong>Meckesheim &lt;&gt; Sinsheim(Elsenz) / Waibstadt</p><p>🕜Dauer der Sperrung vom 22.12.2026, 22:30 Uhr bis vsl. 23.12.2026, 04:30 Uhr.</p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>S7 - Heidelberg &lt;&gt; Neckargemünd &lt;&gt; Sinsheim &lt;&gt; Eppingen</li><li>S8 - Heidelberg &lt;&gt; Neckargemünd &lt;&gt; Meckesheim &lt;&gt; Aglasterhausen</li></ul><p>❌<strong>&nbsp;Einschränkungen:</strong> Züge der Linie S7 fallen zwischen Meckesheim und Sinsheim(Elsenz) Hbf aus. Züge der Linie S8 fallen zwischen Meckesheim und Waibstadt aus.</p><p>🚍&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bussen ist eingerichtet.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Aufgrund der Kurzfristigkeit der Maßnahme und einer eingeschränkten Verfügbarkeit von Bussen, verkehren die Busse im Pendelverkehr, ohne festen Fahrplan.</p><p>🚏Bitte beachten Sie, dass die Busse nicht immer unmittelbar am Bahnhof halten können</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
-      "durationBegin": "22.12.2026",
-      "durationEnd": "23.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/ebfa9fc1-b0af-4b7b-b6b6-cb852e2637f7",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN",
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7 Rhein-Neckar",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 7",
-          "filterName": "S 7 Rhein-Neckar",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 8",
-          "filterName": "S 8 Rhein-Neckar",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "22.12.2026 14:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/fbaec387-eeeb-48bb-8d51-2ba0a310a723",
-      "magnoliaPath": "/aktuell/mitte/no_service_technical_problem_railway_section"
-    },
-    {
-      "id": "e80f30e3-0670-470d-bd43-8c6e743dce6a",
-      "disruptionId": "4f70ce77-2c62-4bc4-a039-f063fc5a0f1b",
+      "id": "a32c35c1-f95f-4e2d-8c17-c294de37e79f",
+      "disruptionId": "7aeab957-476c-4934-b643-58e8c1733c2f",
       "author": "S_BAHN_MUC",
       "cause": {
         "category": "construction",
         "label": "Bauarbeiten"
       },
-      "headline": "Baustelleninformation für die S2 in der Nacht vom 22.Dezember 2026 auf 23. Dezember 2026",
+      "headline": "Baustelleninformation für die Stammstrecke in den Nächten 06. Februar bis 07. Februar",
       "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>22.Dezember 2026 auf 23. Dezember 2026 von 21:00 Uhr bis 05:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S2</p><p>🚧 <strong>Streckenabschnitt:</strong> Altomünster ↔ Dachau</p><p>❌ <strong>Einschränkungen: </strong>Kein S-Bahn-Verkehr</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr </p><p>ℹ️&nbsp;<strong>Grund: </strong>Kurzfristige Bauarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
-      "durationBegin": "22.12.2026",
-      "durationEnd": "23.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4f70ce77-2c62-4bc4-a039-f063fc5a0f1b",
+      "text": "<p>📅 <strong>Zeitraum: </strong>06. Februar bis 07. Februar jeweils von 21:45 Uhr bis 04:00 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> Stammstrecke</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Riem/Trudering/Leuchtenbergring/Ostbahnhof</p><p>❌ <strong>Einschränkungen: </strong>Fahrplanänderungen mit Ausfällen/Umleitungen und Ersatzverkehr mit Bus</p><p>↪️<strong>&nbsp;Alternative: </strong>🔹Ostbahnhof ↔ Riem: Ersatzverkehr mit Bussen🔹Pasing/Laim ↔  Ostbahnhof: S1, S2, S3, S5, S8🔹Hauptbahnhof ↔ Trudering: U2</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen S2 Ostbahnhof </strong>↔ <strong>Riem</strong></p><ul><li><strong>Ostbahnhof</strong>: Friedenstraße, Höhe Haus 20</li><li><strong>Leuchtenbergring</strong>: Ampfingstraße, beidseitig 59</li><li><strong>Berg am Laim:</strong> Baumkirchner Straße, beidseitig 187/190/191</li><li><strong>Riem</strong>: Mittbacher Straße, 190/194ℹ️&nbsp;</li></ul><p><strong>Grund: </strong>Bauarbeiten zur 2. Stammstrecke am Leuchtenbergring</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>❗ Linienverläufe im Detail:</p><ul><li><strong>S 1: Freising/Flughafen ↔ Leuchtenbergring:</strong><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Ostbahnhof und fallen zwischen Ostbahnhof und Leuchtenbergring aus</li></ul></li><li></li><li><strong>S 2: Petershausen/Altomünster ↔ Erding</strong><ul><li>Züge in/aus Richtung Erding beginnen/enden in Riem Gleis 3.</li><li><strong>Zwischen Ostbahnhof und Riem besteht Ersatzverkehr mit Bus </strong></li><li>Züge in/aus Richtung Petershausen/Altomünster beginnen/enden am Ostbahnhof.</li></ul></li><li></li><li><strong>S 3: Mammendorf ↔ Holzkirchen</strong><ul><li>Züge fahren planmäßig zwischen Holzkirchen und Mammendorf</li></ul></li><li><strong>&nbsp;</strong></li><li><strong>S 4: Geltendorf ↔ Trudering/Zorneding</strong><ul><li>Züge in/aus Richtung Geltendorf beginnen/enden in Pasing</li><li>Züge in/aus Richtung Zorneding/Trudering fallen zwischen Pasing und Trudering/Zorneding aus.</li><li><strong>Benutzen Sie zwischen Trudering und Pasing die anderen Verkehrsmittel des MVV</strong></li></ul></li><li></li><li><strong>S 5: Pasing ↔ Kreuzstraße</strong><ul><li>Züge fahren planmäßig zwischen Kreuzstraße und Pasing</li></ul></li><li></li><li><strong>S 6: Tutzing ↔ Ebersberg</strong><ul><li>Züge in/aus Richtung Ebersberg beginnen/enden in Trudering</li><li>Züge in/aus Richtung Tutzing beginnen/enden am Hauptbahnhof Gleis 27-36 und fahren von/bis Pasing ohne Halt.</li><li><strong>Benutzen Sie zwischen Trudering und Pasing die anderen Verkehrsmittel des MVV</strong></li></ul></li><li></li><li><strong>S 7: Wolfratshausen ↔ Hauptbahnhof</strong><ul><li>Züge fahren planmäßig zwischen Hauptbahnhof und Wolfratshausen</li></ul></li><li></li><li><strong>S 8: Herrsching ↔ Flughafen/Airport</strong><ul><li>Züge fahren planmäßig zwischen Herrsching und Flughafen/Airport</li><li><strong>Züge aus Richtung Flughafen nach Herrsching fahren abweichend am Leuchtenbergring von Gleis 4</strong></li></ul></li></ul><p></p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "06.02.2027",
+      "durationEnd": "08.02.2027",
+      "mapHref": "https://karte.bahn.de/detail/7aeab957-476c-4934-b643-58e8c1733c2f",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-21/18a363f6-c77c-4f50-b0ab-14a33047aa07st%25C3%25B6rungskarte_20261221-212442.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-21/18a363f6-c77c-4f50-b0ab-14a33047aa07st%25C3%25B6rungskarte_20261221-212442.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/75ece63a-652d-495b-9285-c462016af53cst%25C3%25B6rungskarte_20261223-081630.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/75ece63a-652d-495b-9285-c462016af53cst%25C3%25B6rungskarte_20261223-081630.png",
           "info": "",
-          "alt": "Störungskarte 21.12.2026 21:24:42",
+          "alt": "Störungskarte 23.12.2026 08:16:30",
           "openInNewTab": true
         }
       ],
@@ -561,17 +602,36 @@
       ],
       "lines": [
         {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
           "name": "S 2",
           "filterName": "S 2 München",
           "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
         }
       ],
-      "lastModified": "21.12.2026 21:51",
+      "lastModified": "23.12.2026 08:39",
       "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/e80f30e3-0670-470d-bd43-8c6e743dce6a",
-      "magnoliaPath": "/aktuell/bayern/no_service_construction"
+      "detailPagePath": "/service/fahrplaene/a32c35c1-f95f-4e2d-8c17-c294de37e79f",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction0"
     },
     {
       "id": "ee63e86f-c65b-4801-84eb-14bfd83113fa",
@@ -1865,6 +1925,51 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
+      "id": "d96ab618-65bc-479c-ab45-215605b0c82c",
+      "disruptionId": "5fd6ad5e-0855-4b28-bf07-f804cbd311a2",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_vehicle",
+        "label": "Technische Störung am Zug"
+      },
+      "headline": "Zugausfälle zwischen Friedberg(Hess) - Friedrichsdorf(Taunus)",
+      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Über die Dauer der Beeinträchtigung liegen uns leider noch keine Informationen vor.</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der RB16 ist kein Betrieb möglich.</li></ul><p></p><strong>🚍 Ersatzverkehr:</strong><ul><li>Ein Ersatzverkehr mit Bus ist zwischen Friedberg(Hess) - Friedrichsdorf(Taunus) eingerichtet.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5fd6ad5e-0855-4b28-bf07-f804cbd311a2",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/363843d1-1f6d-404a-971e-3f2e94b99922st%25C3%25B6rungskarte_20261223-062042.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-23/363843d1-1f6d-404a-971e-3f2e94b99922st%25C3%25B6rungskarte_20261223-062042.png",
+          "info": "",
+          "alt": "Störungskarte",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RB 16",
+          "filterName": "RB 16",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 06:26",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/d96ab618-65bc-479c-ab45-215605b0c82c",
+      "magnoliaPath": "/aktuell/hessen/massive_impairment_technical_problem_vehicle"
+    },
+    {
       "id": "084a2e30-3ebb-4856-966d-42e9e5857993",
       "disruptionId": "323e6393-7889-462e-ba62-9abf88840c00",
       "author": "DEUTSCHE_BAHN",
@@ -2401,6 +2506,50 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/edfc7706-dace-4d32-90be-097f687506e5",
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
+    },
+    {
+      "id": "23c65dad-328a-4350-b6fa-0b0c64b6119f",
+      "disruptionId": "32721910-abdf-4968-9e2d-69037f2ac070",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristiger Personalausfall"
+      },
+      "headline": " Kurzfristiger Personalausfall  - ARVRB97 -Der Streckenabschnitt von Crailsheim bis Aalen Hbf ist im Moment beeinträchtigt. ",
+      "summary": "Streckensperrung auf dem ARVRB97 ",
+      "text": "<p>Der Streckenabschnitt von Crailsheim bis Aalen Hbf ist im Moment beeinträchtigt.</p><p>Der Grund ist ein kurzfristiger Personalausfall.</p><p>Dauer der Beeinträchtigung bis Betriebsschluss.</p><p>Es kommt zu Verspätungen und Zugausfällen. Bitte informieren Sie sich vor Abfahrt</p><p>Ein Ersatzverkehr mit Bus ist eingerichtet.</p><p></p><p></p><p>Betroffene Linie(n):</p><p>ARVRB97</p><p>Bitte berücksichtigen Sie die Änderungen im Zugverkehr bei Ihrer Reiseplanung und rechnen Sie für die Dauer der Störung mehr Reisezeit ein.</p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/32721910-abdf-4968-9e2d-69037f2ac070",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.arverio-bw.de/",
+          "label": "Arverio-BadenWürttemberg",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "23.12.2026 07:44",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/23c65dad-328a-4350-b6fa-0b0c64b6119f",
+      "magnoliaPath": "/aktuell/reduced_service_other_cause"
     },
     {
       "id": "9b62cbb0-7dae-4396-9479-881941a33cac",
