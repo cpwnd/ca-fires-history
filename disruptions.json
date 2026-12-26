@@ -127,6 +127,73 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section"
     },
     {
+      "id": "8833bc2a-667a-4e7f-8d0f-7928bc24914b",
+      "disruptionId": "46cbc666-77d4-4e32-bfda-5d6590d2dae4",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Defektes Stellwerk"
+      },
+      "headline": "Derzeit Verspätungen auf der S1, S2, S3 und S5.",
+      "summary": "Auf der S1, S2, S3 und S5  kommt es derzeit zu Verspätungen. Grund: Stellwerksstörung.",
+      "text": "<p>Am Hauptbahnhof fahren aktuell keine Züge auf Gleis 1 und 2. Der Grund ist eine Störung im Stellwerk. Bitte nutzen Sie Gleis 3 und 4.</p>",
+      "durationBegin": "26.12.2026",
+      "durationEnd": "26.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/46cbc666-77d4-4e32-bfda-5d6590d2dae4",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "26.12.2026 07:14",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/8833bc2a-667a-4e7f-8d0f-7928bc24914b",
+      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section1"
+    },
+    {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
       "author": "S_BAHN_HH",
@@ -208,6 +275,67 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
+    },
+    {
+      "id": "01b39216-7e3f-432a-9454-6314156684a0",
+      "disruptionId": "f4f394d6-d100-4ab7-b699-b62a934ce20d",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Defektes Stellwerk"
+      },
+      "headline": "Derzeit keine S2 zw. Berliner Tor u. Altona",
+      "summary": "Derzeit fährt keine S2 zwischen Berliner Tor und Altona. Grund: Stellwerksstörung. Nutzen Sie alternativ die U-Bahnen und Linienbusse.",
+      "text": "<p>Die S2 fährt wegen einer Stellwerksstörung am HBF nur zwischen Berliner Tor und Aumühle.</p>",
+      "durationBegin": "26.12.2026",
+      "durationEnd": "26.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/f4f394d6-d100-4ab7-b699-b62a934ce20d",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "26.12.2026 07:24",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/01b39216-7e3f-432a-9454-6314156684a0",
+      "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section0"
     },
     {
       "id": "e832109c-11f8-4e4a-b87f-1397f2a317a7",
@@ -2809,50 +2937,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/4eea042b-adca-4dd3-88ff-8549819cfe55",
       "magnoliaPath": "/aktuell/bayern/stop_moved_construction0"
-    },
-    {
-      "id": "2089374f-7c5b-4bf3-be27-b54d1d9ed680",
-      "disruptionId": "b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Achtung!",
-      "summary": "Geänderte Abfahrzeiten",
-      "text": "<p>Achtung: geänderte Abfahrtszeiten auf dem MEX 13 ab 21.12. Bitte beachten Sie die Ersatzfahrpläne auf https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen</p><p></p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "26.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen",
-          "label": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "18.12.2026 22:09",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/2089374f-7c5b-4bf3-be27-b54d1d9ed680",
-      "magnoliaPath": "/aktuell/modified_service_construction2"
     },
     {
       "id": "436962d5-9cd8-4e2f-a11a-d956151945b6",
