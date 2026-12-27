@@ -272,97 +272,6 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "ec8821b8-02ba-4807-8ede-000005404c72",
-      "disruptionId": "5072973a-c5da-4305-9b59-95e30cb8f4e1",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Unbefugte Personen auf der Strecke"
-      },
-      "headline": "Aufgrund unbefugter Personen an der Strecke zwischen Flensburg und Tarp kommt es zu Verspätungen von bis zu 20 Minuten. Bitte Reiseverbindung vor Fahrtantritt prüfen.",
-      "summary": "Aufgrund unbefugter Personen an der Strecke zwischen Flensburg und Tarp kommt es zu Verspätungen von bis zu 20 Minuten. Bitte Reiseverbindung vor Fahrtantritt prüfen.",
-      "text": "<p>Aufgrund unbefugter Personen an der Strecke zwischen Flensburg und Tarp kommt es zu Verspätungen von bis zu 20 Minuten. Bitte Reiseverbindung vor Fahrtantritt prüfen.</p>",
-      "durationBegin": "27.12.2026",
-      "durationEnd": "27.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5072973a-c5da-4305-9b59-95e30cb8f4e1",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-27/7d1010bd-e4b8-4985-81b1-85cae60b3e45st%25C3%25B6rungskarte_20261227-162916.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-27/7d1010bd-e4b8-4985-81b1-85cae60b3e45st%25C3%25B6rungskarte_20261227-162916.png",
-          "info": "",
-          "alt": "Störungskarte 27.12.2026 16:29:16",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HH",
-        "SH"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "27.12.2026 16:33",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/ec8821b8-02ba-4807-8ede-000005404c72",
-      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section2"
-    },
-    {
-      "id": "724bb2fa-f11a-44ba-aa30-514380cd532a",
-      "disruptionId": "3b4e4ce1-625c-4279-b2d0-d8014a633d81",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Weiche"
-      },
-      "headline": "RE7 Reparatur an einer Weiche zwischen Brand Tropical Islands und Halbe: Information ",
-      "summary": "Ausfall der Züge der RE7 zwischen Halbe und Brand Tropical Islands (und Gegenrichtung) bis vsl. 20 Uhr. Grund: Reparatur an einer Weiche. Ein Ersatzverkehr mit Bussen ist eingerichtet. In Brand Tropical Islands besteht die Anschlussmöglichkeit zum Ersatzverkehr von und nach Calau.",
-      "text": "<p></p>",
-      "durationBegin": "27.12.2026",
-      "durationEnd": "27.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/3b4e4ce1-625c-4279-b2d0-d8014a633d81",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "27.12.2026 11:06",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/724bb2fa-f11a-44ba-aa30-514380cd532a",
-      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section"
-    },
-    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -498,6 +407,51 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "abcf66fd-932b-4f2d-a23f-aad27b77321c",
+      "disruptionId": "3cf3e427-50fa-4409-b3db-7c3d4c903684",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_vehicle",
+        "label": "Technische Störung am Zug"
+      },
+      "headline": "Zugausfälle zwischen Friedrichsdorf(Taunus) - Friedberg(Hess)",
+      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Mo., 28. Dezember von 5:00 Uhr bis voraussichtlich 13:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der RB16 ist kein Betrieb möglich.</li></ul><p></p><strong>🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit 4 Bussen der Firma Holiday Reisen zwischen Friedrichsdorf(Taunus) und Friedberg(Hess) eingerichtet.</li><li>Beachten Sie, dass eine Fahrradmitnahme im Bus nicht möglich ist.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "28.12.2026",
+      "durationEnd": "28.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/3cf3e427-50fa-4409-b3db-7c3d4c903684",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-27/ab44dddd-c0d5-41f3-934d-002540898806st%25C3%25B6rungskarte_20261227-200132.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-27/ab44dddd-c0d5-41f3-934d-002540898806st%25C3%25B6rungskarte_20261227-200132.png",
+          "info": "",
+          "alt": "Störungskarte 27.12.2026 20:01:32",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RB 16",
+          "filterName": "RB 16",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "27.12.2026 20:17",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/abcf66fd-932b-4f2d-a23f-aad27b77321c",
+      "magnoliaPath": "/aktuell/hessen/no_service_technical_problem_vehicle"
     },
     {
       "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
@@ -3409,81 +3363,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
-    },
-    {
-      "id": "d4e3886a-fd8a-4b8a-ba5e-058301fa4a1d",
-      "disruptionId": "dce6edd7-4778-4d4e-9c3c-048d7218687c",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "medical_emergency",
-        "label": "Ärztliche Versorgung eines Fahrgastes"
-      },
-      "headline": "Endmeldung: Stammstrecke",
-      "summary": "Auf der Stammstrecke kommt es in Richtung Ostbahnhof noch zu Folgeverspätungen von 5 bis 10 Minuten und einzelnen Umleitungen.",
-      "text": "<p>Die ärztliche Versorgung eines Fahrgastes wurde beendet.</p>",
-      "durationBegin": "27.12.2026",
-      "durationEnd": "27.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/dce6edd7-4778-4d4e-9c3c-048d7218687c",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-27/0c6a4128-0f22-4025-8a85-28b63311390est%25C3%25B6rungskarte_20261227-161125.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-27/0c6a4128-0f22-4025-8a85-28b63311390est%25C3%25B6rungskarte_20261227-161125.png",
-          "info": "",
-          "alt": "Störungskarte 27.12.2026 16:11:25",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 4",
-          "filterName": "S 4 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "27.12.2026 16:25",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/d4e3886a-fd8a-4b8a-ba5e-058301fa4a1d",
-      "magnoliaPath": "/aktuell/bayern/significant_delays_medical_emergency"
     },
     {
       "id": "d4b7557c-e079-4291-b392-69f987b04de2",
