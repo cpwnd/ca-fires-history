@@ -2405,6 +2405,50 @@
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
     },
     {
+      "id": "f2cba7e2-6340-4acf-93ff-55baf2e0888a",
+      "disruptionId": "bdd331cc-2916-4695-9af8-c61a7b360efa",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristige Erkrankung von Personal"
+      },
+      "headline": "Baustelle",
+      "summary": "Aufgrund eines hohen Krankenstandes kommt zu Fahrtausfällen",
+      "text": "<p>Die Linien MEX12/18 von Stuttgart Hbf bis Tübingen Hbf ist beeinträchtigt </p>",
+      "durationBegin": "28.12.2026",
+      "durationEnd": "28.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/bdd331cc-2916-4695-9af8-c61a7b360efa",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.arverio-bw.de/",
+          "label": "Arverio-BadenWürttemberg",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "28.12.2026 04:05",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/f2cba7e2-6340-4acf-93ff-55baf2e0888a",
+      "magnoliaPath": "/aktuell/reduced_service_other_cause0"
+    },
+    {
       "id": "b975cd29-d265-4d5d-8c17-171db96f36ee",
       "disruptionId": "eeb3acd9-7edc-4833-babb-91f217cbc818",
       "author": "DEUTSCHE_BAHN",
@@ -2986,6 +3030,43 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/e3c0d4b2-cad6-450d-af62-e52f10d041fe",
       "magnoliaPath": "/aktuell/unknown_effect_other_cause"
+    },
+    {
+      "id": "80c5d9a8-7f83-492a-b228-bda3e3315583",
+      "disruptionId": "360d044d-4197-4827-a7a5-987a7d4bdbab",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "Königsbrück ⇄ Dresden-Klotzsche - Ersatzverkehr",
+      "summary": "Der Streckenabschnitt von Königsbrück bis Dresden-Klotzsche ist im Moment beeinträchtigt. Über die Dauer der Beeinträchtigung liegen uns leider noch keine Informationen vor. Der Grund ist eine Streckensperrung.",
+      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RB33 Dresden-Neustadt – Königsbrück</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist eine Streckensperrung.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> In der Folge kommt es jetzt zu Verspätungen und Teilausfällen.</p><p>↪️&nbsp;<strong>Alternative:</strong> Wir arbeiten an der Einrichtung eines Ersatzverkehrs mit Taxi, warten aber noch auf die Bestätigung unserer Partner.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
+      "durationBegin": "27.12.2026",
+      "durationEnd": "28.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/360d044d-4197-4827-a7a5-987a7d4bdbab",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "RB 33",
+          "filterName": "RB 33",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "28.12.2026 00:49",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/80c5d9a8-7f83-492a-b228-bda3e3315583",
+      "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section0"
     },
     {
       "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
