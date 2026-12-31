@@ -252,6 +252,57 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "6059bbb2-bd01-4462-b196-53bb18abc665",
+      "disruptionId": "97ae5a40-c539-46c5-9553-80e256e9a029",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S7 in der Nacht vom 18.02.2027 auf 19.02.2027",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>18.02.2027 auf 19.02.2027 von 20:50 Uhr bis 02:40 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S7</p><p>🚧 <strong>Streckenabschnitt:</strong> Höllriegelskreuth ↔ Wolfratshausen</p><p>❌ <strong>Einschränkungen: </strong>Kein S-Bahn-Verkehr</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>❗H<strong>inweis</strong>:</p><ul><li>Zusätzlich entfällt am Freitagmorgen der Zug Abfahrt um 4:43 Uhr in Wolfratshausen zwischen Wolfratshausen und Höllriegelskreuth. Bitte weichen Sie auf den 20 Minuten früher oder später fahrenden Zug aus.</li></ul><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "18.02.2027",
+      "durationEnd": "19.02.2027",
+      "mapHref": "https://karte.bahn.de/detail/97ae5a40-c539-46c5-9553-80e256e9a029",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/53b41753-d199-4077-937f-2c83423e6fbest%25C3%25B6rungskarte_20261231-084059.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/53b41753-d199-4077-937f-2c83423e6fbest%25C3%25B6rungskarte_20261231-084059.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 08:40:59",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/cf53356d-f3ea-487d-9099-24db194e91ffFahrplan%2BErsatzverkehr%2BS7%2BH%25C3%25B6llriegelskreuth%2B-%2BWolfratshausen%2B18.02.-19.02.2027.pdf",
+          "label": "Fahrplan Ersatzverkehr S7 Höllriegelskreuth - Wolfratshausen 18.02.-19.02.2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 7",
+          "filterName": "S 7 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 08:51",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/6059bbb2-bd01-4462-b196-53bb18abc665",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction"
+    },
+    {
       "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
       "disruptionId": "86897c6e-0e84-46f0-82b4-bf6882c9ca88",
       "author": "S_BAHN_MUC",
@@ -2203,6 +2254,86 @@
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
     },
     {
+      "id": "e6916c80-e23d-4eb7-bbc5-c0775882c45f",
+      "disruptionId": "f4320841-3eff-43d1-9d23-4445b7a4dd9a",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "Barleben ⇄ Magdeburg Hbf  - Fahrtausfälle",
+      "summary": "Die Sperrung des Streckenabschnitts zwischen Barleben und Magdeburg Hbf ist aufgehoben.",
+      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>RB36 Magdeburg - Wolfsburg</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein Notarzteinsatz auf der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Der Zugverkehr wird wieder aufgenommen. Unabhängig davon verkehrt ab ca. 10.50 Uhr ein Busnotverkehr ab Barleben nach Magdeburg Hbf.</p><p>↪️&nbsp;<strong>Alternative:</strong> In Folge kann es noch zu Verspätungen und Teilausfällen kommen. </p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/f4320841-3eff-43d1-9d23-4445b7a4dd9a",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "ST"
+      ],
+      "lines": [
+        {
+          "name": "RB 36",
+          "filterName": "RB 36",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "31.12.2026 10:34",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/e6916c80-e23d-4eb7-bbc5-c0775882c45f",
+      "magnoliaPath": "/aktuell/suedost/reduced_service_medical_emergency0"
+    },
+    {
+      "id": "530b9443-5f7f-48a2-84c9-3ccde10d1820",
+      "disruptionId": "ef7dd2ca-0644-4b30-9806-276702f92ddd",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "Wolmirstedt ⇄ Magdeburg Hbf - Fahrtausfälle",
+      "summary": "Die Sperrung des Streckenabschnitts zwischen Wolmirstedt und Magdeburg Hbf ist aufgehoben.",
+      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>S1 Wittenberge – Stendal – Magdeburg – Schönebeck-Bad SalzelmenRE20 Uelzen – Salzwedel – Stendal – Magdeburg – Schönebeck-Bad Salzelmen</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein Notarzteinsatz auf der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Der Zugverkehr wurde wieder aufgenommen.</p><p>↪️&nbsp;<strong>Alternative:</strong> In Folge kann es noch zu Verspätungen und Teilausfällen kommen.</p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ef7dd2ca-0644-4b30-9806-276702f92ddd",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "ST"
+      ],
+      "lines": [
+        {
+          "name": "RE 20",
+          "filterName": "RE 20",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 1",
+          "filterName": "S 1",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 10:30",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/530b9443-5f7f-48a2-84c9-3ccde10d1820",
+      "magnoliaPath": "/aktuell/suedost/reduced_service_medical_emergency"
+    },
+    {
       "id": "fe69f5a9-be9d-4182-9c5d-141235a0d1b4",
       "disruptionId": "1cbcd6b8-687a-482d-9f37-1dc4b4c2c358",
       "author": "DEUTSCHE_BAHN",
@@ -2715,40 +2846,49 @@
       "magnoliaPath": "/aktuell/baden-wuerttemberg/modified_service_technical_problem_railway_section"
     },
     {
-      "id": "e3c0d4b2-cad6-450d-af62-e52f10d041fe",
-      "disruptionId": "7f9a1e0f-b5ee-446f-bcf0-6d3722c76295",
-      "author": "DEUTSCHE_BAHN",
+      "id": "ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
+      "disruptionId": "5b8c8261-8b1a-47ba-8924-48476883b3b8",
+      "author": "REGIO_SUEDOST",
       "cause": {
         "category": "other_cause",
-        "label": "Hohes Fahrgastaufkommen verlängert Ein- und Ausstieg"
+        "label": "Kurzfristige Erkrankung von Personal"
       },
-      "headline": "Erhöhtes Fahrgastaufkommen",
-      "summary": "Bitte rechnen Sie bei dieser Zugfahrt mit einem höheren Fahrgastaufkommen und beachten Sie, dass der Zug möglicherweise stärker ausgelastet ist. Bitte wählen Sie wenn nötig eine andere Verbindung.\nVielen Dank für Ihr Verständnis und Ihre Rücksichtnahme.",
-      "text": "<p></p>",
-      "durationBegin": "09.10.2026",
+      "headline": "Wolfsburg Hbf ⇄ Mieste - Ersatzverkehr",
+      "summary": "Die Linie RB35 zwischen Wolfsburg Hbf und Mieste ist beeinträchtigt. ",
+      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>RB35 Stendal - Wolfsburg</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein kurzfristiger Personalausfall.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Die Züge der Linie RB 35 fallen zwischen Wolfsburg Hbf und Mieste aus.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist eingerichtet. Bitte beachten Sie die abweichenden Fahrpläne des Ersatzverkehrs und rechnen Sie mit längeren Umstiegszeiten.</p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
+      "durationBegin": "31.12.2026",
       "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/7f9a1e0f-b5ee-446f-bcf0-6d3722c76295",
-      "images": [],
+      "mapHref": "https://karte.bahn.de/detail/5b8c8261-8b1a-47ba-8924-48476883b3b8",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-31/c43f6536-7a53-4374-bfd5-ec978ad8fd6fst%25C3%25B6rungskarte_20261231-062813.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-31/c43f6536-7a53-4374-bfd5-ec978ad8fd6fst%25C3%25B6rungskarte_20261231-062813.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 06:28:13",
+          "openInNewTab": true
+        }
+      ],
       "downloads": [],
       "links": [],
       "properties": [
-        "LONG_DISTANCE"
+        "REGIONAL"
       ],
       "states": [
-        "BW"
+        "ST"
       ],
       "lines": [
         {
-          "name": "SWE RB42",
-          "filterName": "SWE RB42",
+          "name": "RB 35",
+          "filterName": "RB 35",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "09.10.2026 09:39",
+      "lastModified": "31.12.2026 06:36",
       "expand": false,
       "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/e3c0d4b2-cad6-450d-af62-e52f10d041fe",
-      "magnoliaPath": "/aktuell/unknown_effect_other_cause"
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
+      "magnoliaPath": "/aktuell/suedost/additional_service_other_cause"
     },
     {
       "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
