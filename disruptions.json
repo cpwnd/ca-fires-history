@@ -252,25 +252,25 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
-      "id": "a1316724-7f93-4e68-b777-2a8718ecc6a2",
-      "disruptionId": "061d846e-9663-4757-a1ca-5b4bedfc80d8",
+      "id": "65e474da-a97b-4b8c-9438-152e5a1510c1",
+      "disruptionId": "7fbd12a5-e949-4261-850d-dadd114d19e7",
       "author": "S_BAHN_MUC",
       "cause": {
-        "category": "medical_emergency",
-        "label": "Notarzteinsatz auf der Strecke"
+        "category": "technical_problem_other",
+        "label": "Technischer Defekt am Bahnhof"
       },
-      "headline": "S1 Fasanerie: Notarzteinsatz auf der Strecke",
-      "summary": "Im Bereich Fasanerie halten die S-Bahnen nicht. ",
-      "text": "<p>Die S-Bahnen fahren ohne Halt zwischen Feldmoching und Moosach.</p><p>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Feldmoching und Moosach eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Es kommt zu erheblichen Verspätungen, vereinzelt vorzeitigen Zugwenden und Umleitungen.</p><p><strong>‼️Alternativ Fahrgäste aus/in Richtung Innenstadt mit Fahrtziel Flughafen nutzen bitte die Linie S8.</strong></p><p><strong>Genaue Informationen zur Dauer der Sperrung liegen noch nicht vor. Erfahrungsgemäß ist jedoch mit Einschränkungen von circa 2 Stunden zu rechnen.</strong></p><p>&nbsp;</p><p>Der Grund hierfür ist ein Notarzteinsatz auf der Strecke bei Fasanerie.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/061d846e-9663-4757-a1ca-5b4bedfc80d8",
+      "headline": "Aufzugsmeldung: Rosenheimer Platz",
+      "summary": "Der Aufzug am Rosenheimer Platz zwischen Verteilerebene und Bahnsteig ist bis voraussichtlich Ende Februar 2027 außer Betrieb.",
+      "text": "<p><strong>Alternative: </strong></p><ul><li>Fahrgäste, die auf einen stufenfreien Zugang angewiesen sind, werden gebeten, zum Aus- oder Umsteigen den <strong>Ostbahnhof </strong>oder <strong>Isartor </strong>zu nutzen.</li><li>Bei <strong>Unterstützungsbedarf </strong>hilft die <strong>Mobilitätsservice-Zentrale:</strong> 030 65212888.</li></ul>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "31.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/7fbd12a5-e949-4261-850d-dadd114d19e7",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/4f387b96-d884-40de-bbbd-60bd27245fb5st%25C3%25B6rungskarte_20261231-174109.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/4f387b96-d884-40de-bbbd-60bd27245fb5st%25C3%25B6rungskarte_20261231-174109.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/94a5faf3-a151-45ec-9c04-4c75448b94ffst%25C3%25B6rungskarte_20261214-062547.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/94a5faf3-a151-45ec-9c04-4c75448b94ffst%25C3%25B6rungskarte_20261214-062547.png",
           "info": "",
-          "alt": "Störungskarte 31.12.2026 17:41:09",
+          "alt": "Störungskarte 14.12.2026 06:25:47",
           "openInNewTab": true
         }
       ],
@@ -287,59 +287,130 @@
           "name": "S 1",
           "filterName": "S 1 München",
           "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
         }
       ],
-      "lastModified": "31.12.2026 18:55",
-      "expand": true,
+      "lastModified": "01.01.2027 00:01",
+      "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/a1316724-7f93-4e68-b777-2a8718ecc6a2",
-      "magnoliaPath": "/aktuell/bayern/no_service_medical_emergency0"
+      "detailPagePath": "/service/fahrplaene/65e474da-a97b-4b8c-9438-152e5a1510c1",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_other"
     },
     {
-      "id": "6029b438-cc04-4511-b0e1-60414d089b5c",
-      "disruptionId": "b3597923-3427-46ee-8c6e-f503c956d55a",
+      "id": "cc02a5eb-44b3-4385-9565-07b14fbed349",
+      "disruptionId": "2058c587-9da4-42a3-8991-f4ed27f504e5",
       "author": "S_BAHN_MUC",
       "cause": {
-        "category": "police_activity",
-        "label": "Feuerwehreinsatz auf der Strecke"
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
       },
-      "headline": "S6 Zorneding ↔ Haar: Feuerwehreinsatz",
-      "summary": "Zwischen Zorneding und Haar sind keine Zugfahrten möglich.",
-      "text": "<p>Die S-Bahnen wenden in Zorneding und Haar.</p><p><strong>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Zorneding und Haar eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</strong></p><p>Es kommt zu Verspätungen und Teilausfällen.</p><p>Der Grund hierfür ist ein Feuerwehreinsatz in Vaterstetten.</p>",
+      "headline": "S 1 Flughafen: Reparatur an der Strecke beendet",
+      "summary": "Der S-Bahnverkehr zwischen Neufahrn und Flughafen ist wieder möglich.",
+      "text": "<p>Es kommt jedoch noch zu Folgeverspätungen und Teilausfällen.</p><p>Grund dafür war eine Reparatur an der Strecke.</p>",
       "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/b3597923-3427-46ee-8c6e-f503c956d55a",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/2058c587-9da4-42a3-8991-f4ed27f504e5",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/58916372-d3e1-4882-a265-ebbb67ef594bst%25C3%25B6rungskarte_20261231-180648.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/58916372-d3e1-4882-a265-ebbb67ef594bst%25C3%25B6rungskarte_20261231-180648.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/1560edc7-d8c7-414d-b1f5-25cf5b349debst%25C3%25B6rungskarte_20261231-235531.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/1560edc7-d8c7-414d-b1f5-25cf5b349debst%25C3%25B6rungskarte_20261231-235531.png",
           "info": "",
-          "alt": "Störungskarte 31.12.2026 18:06:48",
+          "alt": "Störungskarte 31.12.2026 23:55:31",
           "openInNewTab": true
         }
       ],
       "downloads": [],
       "links": [],
       "properties": [
-        "SBAHN"
+        "REGIONAL"
       ],
       "states": [
         "BY"
       ],
       "lines": [
         {
-          "name": "S 6",
-          "filterName": "S 6 München",
+          "name": "RE/RB",
+          "filterName": "",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "31.12.2026 23:57",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/cc02a5eb-44b3-4385-9565-07b14fbed349",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section9"
+    },
+    {
+      "id": "fd0cd4e3-0388-45a1-962e-1f0c63ae6a70",
+      "disruptionId": "bd94f201-dad7-41ab-a4e5-4b888a67ef4c",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "police_activity",
+        "label": "Behördliche Maßnahme"
+      },
+      "headline": "Behördliche Maßnahme",
+      "summary": "Durch Behördliche Maßnahme fahren die Züge der Linie S1 und der S3  ohne halt in Landungsbrücken.",
+      "text": "<p></p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/bd94f201-dad7-41ab-a4e5-4b888a67ef4c",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
           "property": "SBAHN"
         }
       ],
-      "lastModified": "31.12.2026 18:44",
+      "lastModified": "31.12.2026 23:07",
       "expand": true,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/6029b438-cc04-4511-b0e1-60414d089b5c",
-      "magnoliaPath": "/aktuell/bayern/no_service_police_activity1"
+      "detailPagePath": "/service/fahrplaene/fd0cd4e3-0388-45a1-962e-1f0c63ae6a70",
+      "magnoliaPath": "/aktuell/nord/no_service_police_activity1"
     },
     {
       "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
@@ -1862,81 +1933,6 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
-      "id": "78da8d17-40ae-42e1-9c19-0c2337bbaa57",
-      "disruptionId": "5ad25edd-fc6e-4d9a-93c9-d80005f6f4e2",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Unbefugte Personen auf der Strecke"
-      },
-      "headline": "Stammstrecke Ostbahnhof → Pasing: Unbefugte Personen auf der Strecke",
-      "summary": "Zwischen Ostbahnhof und Pasing kommt es in Richtung Pasing noch zu Folgeverspätungen von bis zu 10 Minuten.",
-      "text": "<p>Der Grund hierfür waren kurzeitig unbefugte Personen im Gleisbereich am Hauptbahnhof.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5ad25edd-fc6e-4d9a-93c9-d80005f6f4e2",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/9d761f35-115e-4179-94b0-b78567a1151cst%25C3%25B6rungskarte_20261231-183701.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/9d761f35-115e-4179-94b0-b78567a1151cst%25C3%25B6rungskarte_20261231-183701.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 18:37:01",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 4",
-          "filterName": "S 4 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "31.12.2026 18:43",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/78da8d17-40ae-42e1-9c19-0c2337bbaa57",
-      "magnoliaPath": "/aktuell/bayern/massive_impairment_technical_problem_railway_section2"
-    },
-    {
       "id": "084a2e30-3ebb-4856-966d-42e9e5857993",
       "disruptionId": "323e6393-7889-462e-ba62-9abf88840c00",
       "author": "DEUTSCHE_BAHN",
@@ -2104,51 +2100,6 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
-      "id": "b78337c8-c5aa-483c-88cd-be75288dabe3",
-      "disruptionId": "9bb98015-1182-4610-8c9f-9c719d3d1fb7",
-      "author": "S_BAHN_RM",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Einschränkungen auf der Strecke"
-      },
-      "headline": "Teilausfälle zwischen Wabern(Bz Kassel) - Bad Wildungen",
-      "summary": "Im Regionalverkehr der Kurhessenbahn kommt es zu Einschränkungen.",
-      "text": "<strong>🚆 Linie:</strong><ul><li>RB39 / RE39: Kassel Hbf - Wabern(Bz Kassel) - Fritzlar - Bad Wildungen</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 1. Januar zwischen 10:00 und 22:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die RB39 entfällt zwischen Wabern(Bz Kassel) - Bad Wildungen.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit einem Bus der Firma Schwarzfischer zwischen Wabern(Bz Kassel) - Bad Wildungen eingerichtet.</li><li>Die Busse fahren von den Bushaltestellen mit dem Ersatzverkehr-Piktogramm. Bitte folgen Sie der Beschilderung. Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de.</li><li>Nutzen Sie auch die Buslinie 500 zwischen den Haltestellen Bahnhof Wilhelmshöhe, Kassel - Hauptbahnhof, Kassel - Allee, Fritzlar (Ortsmitte) - Wega Ostlandsiedlung, Bad Wildungen - Bahnhof, Bad Wildungen.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog der Kurhessenbahn unter:</p><p><strong>069 244-45710</strong></p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/9bb98015-1182-4610-8c9f-9c719d3d1fb7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 14:41:22",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HE"
-      ],
-      "lines": [
-        {
-          "name": "RB 39",
-          "filterName": "RB 39",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "31.12.2026 14:58",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/b78337c8-c5aa-483c-88cd-be75288dabe3",
-      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section1"
-    },
-    {
       "id": "968f699f-1fb8-416a-a7df-fcdad644e62d",
       "disruptionId": "1590577a-5197-4add-b27d-c5b277d331e9",
       "author": "REGIO_BW",
@@ -2157,7 +2108,7 @@
         "label": "Unwetter"
       },
       "headline": "Unwetter naht: Auswirkungen auf den Regionalverkehr Baden-Württemberg",
-      "summary": "Aufgrund von witterungsbedingten Einschränkungen kommt es am Freitag, den 01. Januar ab ca. 9 Uhr bis Samstag 02. Januar ca. 9 Uhr auf einigen Strecken der DB Regio Baden-Württemberg zu großen Beeinträchtigungen durch Sturmböen und Starkregen. Bitte rechnen Sie mit Verspätungen und Zugausfällen.",
+      "summary": "Aufgrund von witterungsbedingten Einschränkungen kommt es am Freitag, den 01. Januar ab ca. 9 Uhr bis Samstag 02. Januar ca. 9 Uhr auf einigen Strecken der DB Regio Baden-Württemberg zu großen Beeinträchtigungen durch Sturmböen und Starkregen. Bitte rechnen Sie mit Verspätungen und Zugausfällen. Bitte achten Sie auf Lautsprecherdurchsagen in den Zügen und an den Bahnsteigen.",
       "text": "<p>Bitte informieren Sie sich über Ihre Verbindung, zum Beispiel auf www.bahn.de</p>",
       "durationBegin": "31.12.2026",
       "durationEnd": "02.01.2027",
@@ -2424,12 +2375,57 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "31.12.2026 13:01",
+      "lastModified": "31.12.2026 21:50",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/968f699f-1fb8-416a-a7df-fcdad644e62d",
       "magnoliaPath": "/aktuell/baden-wuerttemberg/impairment_weather_storm"
+    },
+    {
+      "id": "b78337c8-c5aa-483c-88cd-be75288dabe3",
+      "disruptionId": "9bb98015-1182-4610-8c9f-9c719d3d1fb7",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Einschränkungen auf der Strecke"
+      },
+      "headline": "Teilausfälle zwischen Wabern(Bz Kassel) - Bad Wildungen",
+      "summary": "Im Regionalverkehr der Kurhessenbahn kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Linie:</strong><ul><li>RB39 / RE39: Kassel Hbf - Wabern(Bz Kassel) - Fritzlar - Bad Wildungen</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 1. Januar zwischen 10:00 und 22:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die RB39 entfällt zwischen Wabern(Bz Kassel) - Bad Wildungen.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit einem Bus der Firma Schwarzfischer zwischen Wabern(Bz Kassel) - Bad Wildungen eingerichtet.</li><li>Die Busse fahren von den Bushaltestellen mit dem Ersatzverkehr-Piktogramm. Bitte folgen Sie der Beschilderung. Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de.</li><li>Nutzen Sie auch die Buslinie 500 zwischen den Haltestellen Bahnhof Wilhelmshöhe, Kassel - Hauptbahnhof, Kassel - Allee, Fritzlar (Ortsmitte) - Wega Ostlandsiedlung, Bad Wildungen - Bahnhof, Bad Wildungen.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog der Kurhessenbahn unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/9bb98015-1182-4610-8c9f-9c719d3d1fb7",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 14:41:22",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RB 39",
+          "filterName": "RB 39",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "31.12.2026 14:58",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b78337c8-c5aa-483c-88cd-be75288dabe3",
+      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section1"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
@@ -3366,51 +3362,6 @@
       "magnoliaPath": "/aktuell/baden-wuerttemberg/modified_service_technical_problem_railway_section"
     },
     {
-      "id": "ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
-      "disruptionId": "5b8c8261-8b1a-47ba-8924-48476883b3b8",
-      "author": "REGIO_SUEDOST",
-      "cause": {
-        "category": "other_cause",
-        "label": "Kurzfristige Erkrankung von Personal"
-      },
-      "headline": "Wolfsburg Hbf ⇄ Mieste - Ersatzverkehr",
-      "summary": "Die Linie RB35 zwischen Wolfsburg Hbf und Mieste ist beeinträchtigt. ",
-      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>RB35 Stendal - Wolfsburg</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein kurzfristiger Personalausfall.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Die Züge der Linie RB 35 fallen zwischen Wolfsburg Hbf und Mieste aus.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist eingerichtet. Bitte beachten Sie die abweichenden Fahrpläne des Ersatzverkehrs und rechnen Sie mit längeren Umstiegszeiten.</p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5b8c8261-8b1a-47ba-8924-48476883b3b8",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-31/c43f6536-7a53-4374-bfd5-ec978ad8fd6fst%25C3%25B6rungskarte_20261231-062813.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-31/c43f6536-7a53-4374-bfd5-ec978ad8fd6fst%25C3%25B6rungskarte_20261231-062813.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 06:28:13",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "ST"
-      ],
-      "lines": [
-        {
-          "name": "RB 35",
-          "filterName": "RB 35",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "31.12.2026 06:36",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
-      "magnoliaPath": "/aktuell/suedost/additional_service_other_cause"
-    },
-    {
       "id": "cf6ced73-b218-4f37-8329-040e5a02e5a2",
       "disruptionId": "1383bca1-89f3-4e2e-b391-b4ee55497ffd",
       "author": "S_BAHN_MUC",
@@ -3929,120 +3880,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/b225f9d8-5087-41e5-b266-56cf6e0178b4",
       "magnoliaPath": "/aktuell/other_effect_unknown_cause"
-    },
-    {
-      "id": "edc0a228-f709-4a7d-9e89-bd8b9f4cbb26",
-      "disruptionId": "4056518b-8328-4cf2-b8a2-aa4588f67e79",
-      "author": "REGIO_NW",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Informationen zu Baustellen und Störungen in NRW finden Sie unter\nwww.zuginfo.nrw",
-      "summary": " ",
-      "text": "<p><strong>Alle Informationen zu Baustellen und Störungen der Eisenbahnverkehrsunternehmen in NRW finden Sie auf der Webseite www.zuginfo.nrw</strong></p>",
-      "durationBegin": "23.10.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4056518b-8328-4cf2-b8a2-aa4588f67e79",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://zuginfo.nrw",
-          "label": "Webseite zuginfo.nrw",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN",
-        "REGIONAL"
-      ],
-      "states": [
-        "NW"
-      ],
-      "lines": [
-        {
-          "name": "RB 25",
-          "filterName": "RB 25 Köln",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 26",
-          "filterName": "RB 26 Köln",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 27",
-          "filterName": "RB 27",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 32",
-          "filterName": "RB 32 Rhein-Ruhr",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 33",
-          "filterName": "RB 33",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 38",
-          "filterName": "RB 38",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 53",
-          "filterName": "RB 53",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 10",
-          "filterName": "RE 10",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 12",
-          "filterName": "RE 12 Köln",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 2",
-          "filterName": "RE 2",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 34",
-          "filterName": "RE 34",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 57",
-          "filterName": "RE 57",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 Rhein-Ruhr",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 68",
-          "filterName": "S 68",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "23.10.2026 09:54",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/edc0a228-f709-4a7d-9e89-bd8b9f4cbb26",
-      "magnoliaPath": "/aktuell/nrw/other_effect_construction0"
     },
     {
       "id": "4e2aae8f-7674-4845-9157-77c87b6a7131",
