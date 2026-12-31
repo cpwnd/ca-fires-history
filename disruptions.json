@@ -252,6 +252,152 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "a1316724-7f93-4e68-b777-2a8718ecc6a2",
+      "disruptionId": "061d846e-9663-4757-a1ca-5b4bedfc80d8",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "S1 Fasanerie: Notarzteinsatz auf der Strecke",
+      "summary": "Im Bereich Fasanerie halten die S-Bahnen nicht. ",
+      "text": "<p>Die S-Bahnen fahren ohne Halt zwischen Feldmoching und Moosach.</p><p>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Feldmoching und Moosach eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Es kommt zu erheblichen Verspätungen, vereinzelt vorzeitigen Zugwenden und Umleitungen.</p><p><strong>‼️Alternativ Fahrgäste aus/in Richtung Innenstadt mit Fahrtziel Flughafen nutzen bitte die Linie S8.</strong></p><p><strong>Genaue Informationen zur Dauer der Sperrung liegen noch nicht vor. Erfahrungsgemäß ist jedoch mit Einschränkungen von circa 2 Stunden zu rechnen.</strong></p><p>&nbsp;</p><p>Der Grund hierfür ist ein Notarzteinsatz auf der Strecke bei Fasanerie.</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/061d846e-9663-4757-a1ca-5b4bedfc80d8",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/4f387b96-d884-40de-bbbd-60bd27245fb5st%25C3%25B6rungskarte_20261231-174109.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/4f387b96-d884-40de-bbbd-60bd27245fb5st%25C3%25B6rungskarte_20261231-174109.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 17:41:09",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 18:55",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/a1316724-7f93-4e68-b777-2a8718ecc6a2",
+      "magnoliaPath": "/aktuell/bayern/no_service_medical_emergency0"
+    },
+    {
+      "id": "6029b438-cc04-4511-b0e1-60414d089b5c",
+      "disruptionId": "b3597923-3427-46ee-8c6e-f503c956d55a",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "police_activity",
+        "label": "Feuerwehreinsatz auf der Strecke"
+      },
+      "headline": "S6 Zorneding ↔ Haar: Feuerwehreinsatz",
+      "summary": "Zwischen Zorneding und Haar sind keine Zugfahrten möglich.",
+      "text": "<p>Die S-Bahnen wenden in Zorneding und Haar.</p><p><strong>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Zorneding und Haar eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</strong></p><p>Es kommt zu Verspätungen und Teilausfällen.</p><p>Der Grund hierfür ist ein Feuerwehreinsatz in Vaterstetten.</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/b3597923-3427-46ee-8c6e-f503c956d55a",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/58916372-d3e1-4882-a265-ebbb67ef594bst%25C3%25B6rungskarte_20261231-180648.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/58916372-d3e1-4882-a265-ebbb67ef594bst%25C3%25B6rungskarte_20261231-180648.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 18:06:48",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 18:44",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/6029b438-cc04-4511-b0e1-60414d089b5c",
+      "magnoliaPath": "/aktuell/bayern/no_service_police_activity1"
+    },
+    {
+      "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
+      "disruptionId": "56ddb76b-76ec-47db-b39f-140908d05ef8",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Baustelleninformation für die S1, S8 in den Nächten vom 01.02 bis 06.02.2027",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>01.02 bis 06.02.2027 jeweils von 22:10 Uhr  bis 04:00 Uhr </p><p><strong>🚈</strong> <strong>Linie:</strong> S1, S8</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Leuchtenbergring/Johanneskirchen</p><p>❌ <strong>Einschränkungen: </strong>Ausfällen und Ersatzverkehr mit Bussen</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Oberleitungsarbeiten </p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p><strong>❗</strong><strong>Fahrplanänderungen:</strong></p><p></p><p><strong>S 1:</strong></p><ul><li><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Ostbahnhof und fallen zwischen Ostbahnhof und Leuchtenbergring aus</li></ul></li></ul><p></p><p><strong>S 8:</strong></p><ul><li><ul><li>Züge in/aus Richtung Herrsching beginnen/enden am Leuchtenbergring</li><li><strong>Zwischen Ostbahnhof und Johanneskirchen besteht Ersatzverkehr mit Busse</strong></li><li>Züge in/aus Richtung Flughafen/Airport beginnen/enden in Johanneskirchen</li><li><strong>Fahrgäste zum Flughafen steigen bitte schon am Ostbahnhof in den Bus-Ersatzverkehr nach Johanneskirchen um</strong></li></ul></li></ul><p></p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "01.02.2027",
+      "durationEnd": "06.02.2027",
+      "mapHref": "https://karte.bahn.de/detail/56ddb76b-76ec-47db-b39f-140908d05ef8",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/366561a5-4540-4757-8608-654a0d552733st%25C3%25B6rungskarte_20261231-165400.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/366561a5-4540-4757-8608-654a0d552733st%25C3%25B6rungskarte_20261231-165400.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 16:54:00",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/e4b7115f-cceb-4017-95fe-008d11cb91d5Fahrplan%2BS%2B8%2B%2BErsatzverkehr%2B%2BMOP-MJK%2B%2B1-6%2BFeb%2B2027.pdf",
+          "label": "Fahrplan S 8  Ersatzverkehr  MOP-MJK  1-6 Feb 2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 16:56",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
+      "magnoliaPath": "/aktuell/bayern/additional_service_construction4"
+    },
+    {
       "id": "6059bbb2-bd01-4462-b196-53bb18abc665",
       "disruptionId": "97ae5a40-c539-46c5-9553-80e256e9a029",
       "author": "S_BAHN_MUC",
@@ -1716,6 +1862,81 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
+      "id": "78da8d17-40ae-42e1-9c19-0c2337bbaa57",
+      "disruptionId": "5ad25edd-fc6e-4d9a-93c9-d80005f6f4e2",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Unbefugte Personen auf der Strecke"
+      },
+      "headline": "Stammstrecke Ostbahnhof → Pasing: Unbefugte Personen auf der Strecke",
+      "summary": "Zwischen Ostbahnhof und Pasing kommt es in Richtung Pasing noch zu Folgeverspätungen von bis zu 10 Minuten.",
+      "text": "<p>Der Grund hierfür waren kurzeitig unbefugte Personen im Gleisbereich am Hauptbahnhof.</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5ad25edd-fc6e-4d9a-93c9-d80005f6f4e2",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/9d761f35-115e-4179-94b0-b78567a1151cst%25C3%25B6rungskarte_20261231-183701.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/9d761f35-115e-4179-94b0-b78567a1151cst%25C3%25B6rungskarte_20261231-183701.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 18:37:01",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 18:43",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/78da8d17-40ae-42e1-9c19-0c2337bbaa57",
+      "magnoliaPath": "/aktuell/bayern/massive_impairment_technical_problem_railway_section2"
+    },
+    {
       "id": "084a2e30-3ebb-4856-966d-42e9e5857993",
       "disruptionId": "323e6393-7889-462e-ba62-9abf88840c00",
       "author": "DEUTSCHE_BAHN",
@@ -1881,6 +2102,334 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
+    },
+    {
+      "id": "b78337c8-c5aa-483c-88cd-be75288dabe3",
+      "disruptionId": "9bb98015-1182-4610-8c9f-9c719d3d1fb7",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Einschränkungen auf der Strecke"
+      },
+      "headline": "Teilausfälle zwischen Wabern(Bz Kassel) - Bad Wildungen",
+      "summary": "Im Regionalverkehr der Kurhessenbahn kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Linie:</strong><ul><li>RB39 / RE39: Kassel Hbf - Wabern(Bz Kassel) - Fritzlar - Bad Wildungen</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 1. Januar zwischen 10:00 und 22:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die RB39 entfällt zwischen Wabern(Bz Kassel) - Bad Wildungen.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit einem Bus der Firma Schwarzfischer zwischen Wabern(Bz Kassel) - Bad Wildungen eingerichtet.</li><li>Die Busse fahren von den Bushaltestellen mit dem Ersatzverkehr-Piktogramm. Bitte folgen Sie der Beschilderung. Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de.</li><li>Nutzen Sie auch die Buslinie 500 zwischen den Haltestellen Bahnhof Wilhelmshöhe, Kassel - Hauptbahnhof, Kassel - Allee, Fritzlar (Ortsmitte) - Wega Ostlandsiedlung, Bad Wildungen - Bahnhof, Bad Wildungen.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog der Kurhessenbahn unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/9bb98015-1182-4610-8c9f-9c719d3d1fb7",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 14:41:22",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RB 39",
+          "filterName": "RB 39",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "31.12.2026 14:58",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b78337c8-c5aa-483c-88cd-be75288dabe3",
+      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section1"
+    },
+    {
+      "id": "968f699f-1fb8-416a-a7df-fcdad644e62d",
+      "disruptionId": "1590577a-5197-4add-b27d-c5b277d331e9",
+      "author": "REGIO_BW",
+      "cause": {
+        "category": "weather_storm",
+        "label": "Unwetter"
+      },
+      "headline": "Unwetter naht: Auswirkungen auf den Regionalverkehr Baden-Württemberg",
+      "summary": "Aufgrund von witterungsbedingten Einschränkungen kommt es am Freitag, den 01. Januar ab ca. 9 Uhr bis Samstag 02. Januar ca. 9 Uhr auf einigen Strecken der DB Regio Baden-Württemberg zu großen Beeinträchtigungen durch Sturmböen und Starkregen. Bitte rechnen Sie mit Verspätungen und Zugausfällen.",
+      "text": "<p>Bitte informieren Sie sich über Ihre Verbindung, zum Beispiel auf www.bahn.de</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "02.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/1590577a-5197-4add-b27d-c5b277d331e9",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "RB 26",
+          "filterName": "RB 26",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 27",
+          "filterName": "RB 27",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 31",
+          "filterName": "RB 31",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 53",
+          "filterName": "RB 53",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 54",
+          "filterName": "RB 54",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 55",
+          "filterName": "RB 55",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 63",
+          "filterName": "RB 63",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 68",
+          "filterName": "RB 68",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 6a",
+          "filterName": "RB 6a",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 71",
+          "filterName": "RB 71",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 74",
+          "filterName": "RB 74",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 74",
+          "filterName": "RB 74",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 83",
+          "filterName": "RB 83",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 84",
+          "filterName": "RB 84",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 88",
+          "filterName": "RB 88",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 91",
+          "filterName": "RB 91",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 92",
+          "filterName": "RB 92",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 93",
+          "filterName": "RB 93",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 93",
+          "filterName": "RB 93",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 93",
+          "filterName": "RB 93",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB RS21",
+          "filterName": "RB RS21",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 10a",
+          "filterName": "RE 10a",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 10b",
+          "filterName": "RE 10b",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 2",
+          "filterName": "RE 2",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 2",
+          "filterName": "RE 2",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 200",
+          "filterName": "RE 200",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 27",
+          "filterName": "RE 27",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 3",
+          "filterName": "RE 3",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 3",
+          "filterName": "RE 3",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 3",
+          "filterName": "RE 3",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 5",
+          "filterName": "RE 5",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 5",
+          "filterName": "RE 5",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 5",
+          "filterName": "RE 5",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 50",
+          "filterName": "RE 50",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 55",
+          "filterName": "RE 55",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 6",
+          "filterName": "RE 6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 6",
+          "filterName": "RE 6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 6a",
+          "filterName": "RE 6a",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 7",
+          "filterName": "RE 7",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 71",
+          "filterName": "RE 71",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 87",
+          "filterName": "RE 87",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 90",
+          "filterName": "RE 90",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE MEX12",
+          "filterName": "RE MEX12",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE MEX17",
+          "filterName": "RE MEX17",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE MEX90",
+          "filterName": "RE MEX90",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S6",
+          "filterName": "SBB S6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 1",
+          "filterName": "S 1",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 10",
+          "filterName": "S 10",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 11",
+          "filterName": "S 11",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 61",
+          "filterName": "S 61",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "31.12.2026 13:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/968f699f-1fb8-416a-a7df-fcdad644e62d",
+      "magnoliaPath": "/aktuell/baden-wuerttemberg/impairment_weather_storm"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
@@ -2254,84 +2803,55 @@
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
     },
     {
-      "id": "e6916c80-e23d-4eb7-bbc5-c0775882c45f",
-      "disruptionId": "f4320841-3eff-43d1-9d23-4445b7a4dd9a",
-      "author": "REGIO_SUEDOST",
+      "id": "ce3d831a-f706-4891-a9f4-328ff60ce071",
+      "disruptionId": "fd47ec58-c689-460b-a2d0-b7903632697f",
+      "author": "S_BAHN_MUC",
       "cause": {
-        "category": "medical_emergency",
-        "label": "Notarzteinsatz auf der Strecke"
+        "category": "construction",
+        "label": "Bauarbeiten"
       },
-      "headline": "Barleben ⇄ Magdeburg Hbf  - Fahrtausfälle",
-      "summary": "Die Sperrung des Streckenabschnitts zwischen Barleben und Magdeburg Hbf ist aufgehoben.",
-      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>RB36 Magdeburg - Wolfsburg</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein Notarzteinsatz auf der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Der Zugverkehr wird wieder aufgenommen. Unabhängig davon verkehrt ab ca. 10.50 Uhr ein Busnotverkehr ab Barleben nach Magdeburg Hbf.</p><p>↪️&nbsp;<strong>Alternative:</strong> In Folge kann es noch zu Verspätungen und Teilausfällen kommen. </p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/f4320841-3eff-43d1-9d23-4445b7a4dd9a",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "ST"
-      ],
-      "lines": [
+      "headline": "Baustelleninformation für die S3 in der Nacht vom 08. Februar 2027 auf 09. Februar 2027",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>08. Februar 2027 auf 09. Februar 2027 von 20:40 Uhr bis 03:30 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S3</p><p>🚧 <strong>Streckenabschnitt:</strong> Pasing ↔ Mammendorf</p><p>❌ <strong>Einschränkungen: </strong>40/60-Minuten-Takt und teilweise geänderte Fahrzeiten</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>❗<strong>Hinweis</strong>:</p><ul><li>Bitte beachten Sie, dass gleichzeitig Bauarbeiten auf der Stammstrecke stattfinden und ab ca. 21:30 Uhr nur noch eine Linie (kombinierte S6/S8) zwischen Pasing und Ostbahnhof fährt.</li></ul><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "08.02.2027",
+      "durationEnd": "09.02.2027",
+      "mapHref": "https://karte.bahn.de/detail/fd47ec58-c689-460b-a2d0-b7903632697f",
+      "images": [
         {
-          "name": "RB 36",
-          "filterName": "RB 36",
-          "property": "REGIONAL"
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/fe1f8d91-f8a6-4455-83bb-51c13f064d1bst%25C3%25B6rungskarte_20261231-122839.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/fe1f8d91-f8a6-4455-83bb-51c13f064d1bst%25C3%25B6rungskarte_20261231-122839.png",
+          "info": "",
+          "alt": "Störungskarte 31.12.2026 12:28:39",
+          "openInNewTab": true
         }
       ],
-      "lastModified": "31.12.2026 10:34",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/e6916c80-e23d-4eb7-bbc5-c0775882c45f",
-      "magnoliaPath": "/aktuell/suedost/reduced_service_medical_emergency0"
-    },
-    {
-      "id": "530b9443-5f7f-48a2-84c9-3ccde10d1820",
-      "disruptionId": "ef7dd2ca-0644-4b30-9806-276702f92ddd",
-      "author": "REGIO_SUEDOST",
-      "cause": {
-        "category": "medical_emergency",
-        "label": "Notarzteinsatz auf der Strecke"
-      },
-      "headline": "Wolmirstedt ⇄ Magdeburg Hbf - Fahrtausfälle",
-      "summary": "Die Sperrung des Streckenabschnitts zwischen Wolmirstedt und Magdeburg Hbf ist aufgehoben.",
-      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>S1 Wittenberge – Stendal – Magdeburg – Schönebeck-Bad SalzelmenRE20 Uelzen – Salzwedel – Stendal – Magdeburg – Schönebeck-Bad Salzelmen</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein Notarzteinsatz auf der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Der Zugverkehr wurde wieder aufgenommen.</p><p>↪️&nbsp;<strong>Alternative:</strong> In Folge kann es noch zu Verspätungen und Teilausfällen kommen.</p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/ef7dd2ca-0644-4b30-9806-276702f92ddd",
-      "images": [],
-      "downloads": [],
+      "downloads": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/c53138fd-849a-43ce-b2de-c227264a8521Fahrplan%2BS3%2BPasing%2B-%2BMammendorf%2B08.02.-09.02.2027.pdf",
+          "label": "Fahrplan S3 Pasing - Mammendorf 08.02.-09.02.2027.pdf",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
       "links": [],
       "properties": [
-        "SBAHN",
-        "REGIONAL"
+        "SBAHN"
       ],
       "states": [
-        "ST"
+        "BY"
       ],
       "lines": [
         {
-          "name": "RE 20",
-          "filterName": "RE 20",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 1",
-          "filterName": "S 1",
+          "name": "S 3",
+          "filterName": "S 3 München",
           "property": "SBAHN"
         }
       ],
-      "lastModified": "31.12.2026 10:30",
+      "lastModified": "31.12.2026 12:39",
       "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/530b9443-5f7f-48a2-84c9-3ccde10d1820",
-      "magnoliaPath": "/aktuell/suedost/reduced_service_medical_emergency"
+      "detailPagePath": "/service/fahrplaene/ce3d831a-f706-4891-a9f4-328ff60ce071",
+      "magnoliaPath": "/aktuell/bayern/reduced_service_construction4"
     },
     {
       "id": "fe69f5a9-be9d-4182-9c5d-141235a0d1b4",
@@ -2889,62 +3409,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
       "magnoliaPath": "/aktuell/suedost/additional_service_other_cause"
-    },
-    {
-      "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
-      "disruptionId": "56ddb76b-76ec-47db-b39f-140908d05ef8",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S1, S8 in den Nächten vom 01.02 bis 06.02.2027",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>01.02 bis 06.02.2027 jeweils von 22:10 Uhr  bis 04:00 Uhr </p><p><strong>🚈</strong> <strong>Linie:</strong> S1, S8</p><p>🚧 <strong>Streckenabschnitt:</strong> Ostbahnhof ↔ Leuchtenbergring/Johanneskirchen</p><p>❌ <strong>Einschränkungen: </strong>Ausfällen und Ersatzverkehr mit Bussen</p><p>↪️<strong>&nbsp;Alternative: </strong>Ersatzverkehr mit Bussen</p><p>ℹ️&nbsp;<strong>Grund: </strong>Oberleitungsarbeiten </p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p><strong>❗</strong><strong>Fahrplanänderungen:</strong></p><p></p><p><strong>S 1:</strong></p><ul><li><ul><li>Züge in/aus Richtung Freising/Flughafen beginnen/enden am Ostbahnhof und fallen zwischen Ostbahnhof und Leuchtenbergring aus</li></ul></li></ul><p></p><p><strong>S 8:</strong></p><ul><li><ul><li>Züge in/aus Richtung Herrsching beginnen/enden am Leuchtenbergring</li><li><strong>Zwischen Ostbahnhof und Johanneskirchen besteht Ersatzverkehr mit Busse</strong></li><li>Züge in/aus Richtung Flughafen/Airport beginnen/enden in Johanneskirchen</li><li><strong>Fahrgäste zum Flughafen steigen bitte schon am Ostbahnhof in den Bus-Ersatzverkehr nach Johanneskirchen um</strong></li></ul></li></ul><p></p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
-      "durationBegin": "01.02.2027",
-      "durationEnd": "06.02.2027",
-      "mapHref": "https://karte.bahn.de/detail/56ddb76b-76ec-47db-b39f-140908d05ef8",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-25/687dc4b6-8f87-4ee1-b762-a4ef13a35211st%25C3%25B6rungskarte_20261225-141653.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-25/687dc4b6-8f87-4ee1-b762-a4ef13a35211st%25C3%25B6rungskarte_20261225-141653.png",
-          "info": "",
-          "alt": "Störungskarte 25.12.2026 14:16:53",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-25/512ce6bb-7713-42fc-9857-9e0303d1a2fcFahrplan%2BS%2B8%2B%2BErsatzverkehr%2B%2BMOP-MJK%2B%2B1-6%2BFeb%2B2027.pdf",
-          "label": "Fahrplan S 8  Ersatzverkehr  MOP-MJK  1-6 Feb 2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "25.12.2026 14:22",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
-      "magnoliaPath": "/aktuell/bayern/additional_service_construction4"
     },
     {
       "id": "cf6ced73-b218-4f37-8329-040e5a02e5a2",
