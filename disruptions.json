@@ -115,6 +115,77 @@
       "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other1"
     },
     {
+      "id": "3e569304-ec37-4c39-a280-7ed5183ce29c",
+      "disruptionId": "474be4fe-bf6b-40ef-86b2-d237456bfe7c",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "police_activity",
+        "label": "Polizeieinsatz"
+      },
+      "headline": "Derzeit keine S3 und S5 zw. Heimfeld u. Harburg",
+      "summary": "Derzeit fahren keine S3 und S5 zwischen Heimfeld und Harburg. Grund: Polizeieinsatz.",
+      "text": "<p>Grund Polizeieinsatz in Harburg Rathaus</p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/474be4fe-bf6b-40ef-86b2-d237456bfe7c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/732b612d-d3f5-43c0-9cec-141c8e4fe8c6st%25C3%25B6rungskarte_20270101-045718.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/732b612d-d3f5-43c0-9cec-141c8e4fe8c6st%25C3%25B6rungskarte_20270101-045718.png",
+          "info": "",
+          "alt": "Störungskarte 01.01.2027 04:57:18",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/72aff24f-18f9-4fda-b6f1-a8c512526a1fst%25C3%25B6rungskarte_20270101-045947.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/72aff24f-18f9-4fda-b6f1-a8c512526a1fst%25C3%25B6rungskarte_20270101-045947.png",
+          "info": "",
+          "alt": "Störungskarte 01.01.2027 04:59:47",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "01.01.2027 05:02",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/3e569304-ec37-4c39-a280-7ed5183ce29c",
+      "magnoliaPath": "/aktuell/nord/no_service_police_activity3"
+    },
+    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -324,93 +395,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/65e474da-a97b-4b8c-9438-152e5a1510c1",
       "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_other"
-    },
-    {
-      "id": "cc02a5eb-44b3-4385-9565-07b14fbed349",
-      "disruptionId": "2058c587-9da4-42a3-8991-f4ed27f504e5",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "S 1 Flughafen: Reparatur an der Strecke beendet",
-      "summary": "Der S-Bahnverkehr zwischen Neufahrn und Flughafen ist wieder möglich.",
-      "text": "<p>Es kommt jedoch noch zu Folgeverspätungen und Teilausfällen.</p><p>Grund dafür war eine Reparatur an der Strecke.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/2058c587-9da4-42a3-8991-f4ed27f504e5",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/1560edc7-d8c7-414d-b1f5-25cf5b349debst%25C3%25B6rungskarte_20261231-235531.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/1560edc7-d8c7-414d-b1f5-25cf5b349debst%25C3%25B6rungskarte_20261231-235531.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 23:55:31",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RE/RB",
-          "filterName": "",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "31.12.2026 23:57",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/cc02a5eb-44b3-4385-9565-07b14fbed349",
-      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section9"
-    },
-    {
-      "id": "fd0cd4e3-0388-45a1-962e-1f0c63ae6a70",
-      "disruptionId": "bd94f201-dad7-41ab-a4e5-4b888a67ef4c",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "police_activity",
-        "label": "Behördliche Maßnahme"
-      },
-      "headline": "Behördliche Maßnahme",
-      "summary": "Durch Behördliche Maßnahme fahren die Züge der Linie S1 und der S3  ohne halt in Landungsbrücken.",
-      "text": "<p></p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/bd94f201-dad7-41ab-a4e5-4b888a67ef4c",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "31.12.2026 23:07",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/fd0cd4e3-0388-45a1-962e-1f0c63ae6a70",
-      "magnoliaPath": "/aktuell/nord/no_service_police_activity1"
     },
     {
       "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
