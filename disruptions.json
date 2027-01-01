@@ -115,77 +115,6 @@
       "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other1"
     },
     {
-      "id": "3e569304-ec37-4c39-a280-7ed5183ce29c",
-      "disruptionId": "474be4fe-bf6b-40ef-86b2-d237456bfe7c",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "police_activity",
-        "label": "Polizeieinsatz"
-      },
-      "headline": "Derzeit keine S3 und S5 zw. Heimfeld u. Harburg",
-      "summary": "Derzeit fahren keine S3 und S5 zwischen Heimfeld und Harburg. Grund: Polizeieinsatz.",
-      "text": "<p>Grund Polizeieinsatz in Harburg Rathaus</p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/474be4fe-bf6b-40ef-86b2-d237456bfe7c",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/732b612d-d3f5-43c0-9cec-141c8e4fe8c6st%25C3%25B6rungskarte_20270101-045718.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/732b612d-d3f5-43c0-9cec-141c8e4fe8c6st%25C3%25B6rungskarte_20270101-045718.png",
-          "info": "",
-          "alt": "Störungskarte 01.01.2027 04:57:18",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/72aff24f-18f9-4fda-b6f1-a8c512526a1fst%25C3%25B6rungskarte_20270101-045947.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2027-01-01/72aff24f-18f9-4fda-b6f1-a8c512526a1fst%25C3%25B6rungskarte_20270101-045947.png",
-          "info": "",
-          "alt": "Störungskarte 01.01.2027 04:59:47",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
-          "label": "Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "S 3",
-          "filterName": "S 3 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.01.2027 05:02",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/3e569304-ec37-4c39-a280-7ed5183ce29c",
-      "magnoliaPath": "/aktuell/nord/no_service_police_activity3"
-    },
-    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -321,80 +250,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
-    },
-    {
-      "id": "65e474da-a97b-4b8c-9438-152e5a1510c1",
-      "disruptionId": "7fbd12a5-e949-4261-850d-dadd114d19e7",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_other",
-        "label": "Technischer Defekt am Bahnhof"
-      },
-      "headline": "Aufzugsmeldung: Rosenheimer Platz",
-      "summary": "Der Aufzug am Rosenheimer Platz zwischen Verteilerebene und Bahnsteig ist bis voraussichtlich Ende Februar 2027 außer Betrieb.",
-      "text": "<p><strong>Alternative: </strong></p><ul><li>Fahrgäste, die auf einen stufenfreien Zugang angewiesen sind, werden gebeten, zum Aus- oder Umsteigen den <strong>Ostbahnhof </strong>oder <strong>Isartor </strong>zu nutzen.</li><li>Bei <strong>Unterstützungsbedarf </strong>hilft die <strong>Mobilitätsservice-Zentrale:</strong> 030 65212888.</li></ul>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "31.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/7fbd12a5-e949-4261-850d-dadd114d19e7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/94a5faf3-a151-45ec-9c04-4c75448b94ffst%25C3%25B6rungskarte_20261214-062547.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/94a5faf3-a151-45ec-9c04-4c75448b94ffst%25C3%25B6rungskarte_20261214-062547.png",
-          "info": "",
-          "alt": "Störungskarte 14.12.2026 06:25:47",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 3",
-          "filterName": "S 3 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 4",
-          "filterName": "S 4 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6 München",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.01.2027 00:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/65e474da-a97b-4b8c-9438-152e5a1510c1",
-      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_other"
     },
     {
       "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
@@ -2084,6 +1939,96 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
+      "id": "ea7501a5-148b-41a4-b1d8-e53eab1adfbf",
+      "disruptionId": "d8ea442b-5b2c-4337-910a-d6e516503c1c",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "Endmeldung: S6, S5 Planegg",
+      "summary": "Im Bereich Planegg ist die Strecke wieder freigegeben. Die S-Bahnen der Linie S6 und S5 verkehren wieder auf dem Regelweg mit allen Halten. ",
+      "text": "<p>Der Ersatzverkehr mit Großraumtaxis wird um 13:30 Uhr eingestellt.</p><p>Es kommt noch zu Folgeverspätungen und Teilausfällen.</p><p>Der Notarzteinsatz auf der Strecke wurde beendet.</p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/d8ea442b-5b2c-4337-910a-d6e516503c1c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/3bdd7c08-a844-4771-a7e5-d2732673db44st%25C3%25B6rungskarte_20270101-125841.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/3bdd7c08-a844-4771-a7e5-d2732673db44st%25C3%25B6rungskarte_20270101-125841.png",
+          "info": "",
+          "alt": "Störungskarte 01.01.2027 12:58:41",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "01.01.2027 13:01",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/ea7501a5-148b-41a4-b1d8-e53eab1adfbf",
+      "magnoliaPath": "/aktuell/bayern/massive_impairment_medical_emergency0"
+    },
+    {
+      "id": "b78337c8-c5aa-483c-88cd-be75288dabe3",
+      "disruptionId": "9bb98015-1182-4610-8c9f-9c719d3d1fb7",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Einschränkungen auf der Strecke"
+      },
+      "headline": "Teilausfälle zwischen Wabern(Bz Kassel) - Bad Wildungen",
+      "summary": "Im Regionalverkehr der Kurhessenbahn kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Linie:</strong><ul><li>RB39 / RE39: Kassel Hbf - Wabern(Bz Kassel) - Fritzlar - Bad Wildungen</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 1. Januar zwischen 10:00 und 22:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die RB39 entfällt zwischen Wabern(Bz Kassel) - Bad Wildungen.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit einem Bus der Firma Schwarzfischer zwischen Wabern(Bz Kassel) - Bad Wildungen eingerichtet.</li><li>Die Busse fahren von den Bushaltestellen mit dem Ersatzverkehr-Piktogramm. Bitte folgen Sie der Beschilderung. Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de.</li><li>Nutzen Sie auch die Buslinie 500 zwischen den Haltestellen Bahnhof Wilhelmshöhe, Kassel - Hauptbahnhof, Kassel - Allee, Fritzlar (Ortsmitte) - Wega Ostlandsiedlung, Bad Wildungen - Bahnhof, Bad Wildungen.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog der Kurhessenbahn unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/9bb98015-1182-4610-8c9f-9c719d3d1fb7",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2027-01-01/c42f2f23-f656-4350-be10-aa75d5c88045st%25C3%25B6rungskarte_20261231-144122.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2027-01-01/c42f2f23-f656-4350-be10-aa75d5c88045st%25C3%25B6rungskarte_20261231-144122.png",
+          "info": "",
+          "alt": "Störungskarte",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RB 39",
+          "filterName": "RB 39",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "01.01.2027 06:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b78337c8-c5aa-483c-88cd-be75288dabe3",
+      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section1"
+    },
+    {
       "id": "968f699f-1fb8-416a-a7df-fcdad644e62d",
       "disruptionId": "1590577a-5197-4add-b27d-c5b277d331e9",
       "author": "REGIO_BW",
@@ -2365,51 +2310,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/968f699f-1fb8-416a-a7df-fcdad644e62d",
       "magnoliaPath": "/aktuell/baden-wuerttemberg/impairment_weather_storm"
-    },
-    {
-      "id": "b78337c8-c5aa-483c-88cd-be75288dabe3",
-      "disruptionId": "9bb98015-1182-4610-8c9f-9c719d3d1fb7",
-      "author": "S_BAHN_RM",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Einschränkungen auf der Strecke"
-      },
-      "headline": "Teilausfälle zwischen Wabern(Bz Kassel) - Bad Wildungen",
-      "summary": "Im Regionalverkehr der Kurhessenbahn kommt es zu Einschränkungen.",
-      "text": "<strong>🚆 Linie:</strong><ul><li>RB39 / RE39: Kassel Hbf - Wabern(Bz Kassel) - Fritzlar - Bad Wildungen</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 1. Januar zwischen 10:00 und 22:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die RB39 entfällt zwischen Wabern(Bz Kassel) - Bad Wildungen.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit einem Bus der Firma Schwarzfischer zwischen Wabern(Bz Kassel) - Bad Wildungen eingerichtet.</li><li>Die Busse fahren von den Bushaltestellen mit dem Ersatzverkehr-Piktogramm. Bitte folgen Sie der Beschilderung. Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de.</li><li>Nutzen Sie auch die Buslinie 500 zwischen den Haltestellen Bahnhof Wilhelmshöhe, Kassel - Hauptbahnhof, Kassel - Allee, Fritzlar (Ortsmitte) - Wega Ostlandsiedlung, Bad Wildungen - Bahnhof, Bad Wildungen.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog der Kurhessenbahn unter:</p><p><strong>069 244-45710</strong></p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/9bb98015-1182-4610-8c9f-9c719d3d1fb7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-31/95a6e984-7e07-42bc-8525-38fb1c45fe32st%25C3%25B6rungskarte_20261231-144122.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 14:41:22",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HE"
-      ],
-      "lines": [
-        {
-          "name": "RB 39",
-          "filterName": "RB 39",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "31.12.2026 14:58",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/b78337c8-c5aa-483c-88cd-be75288dabe3",
-      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section1"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
@@ -3665,6 +3565,51 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
+    },
+    {
+      "id": "26a35f90-3e52-42fc-b9cb-a2603b329d4f",
+      "disruptionId": "5e4faed8-35d7-4f16-8353-ba86b5ba8b6c",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "Wurzen ⇄ Oschatz - Streckensperrung / Zugausfälle ",
+      "summary": "Der Streckenabschnitt von Wurzen bis Oschatz ist im Moment gesperrt. Über die Dauer der Sperrung liegen uns leider noch keine Informationen vor. Der Grund ist ein Notarzteinsatz auf der Strecke.",
+      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RE 50 Leipzig – Riesa – Dresden</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein Notarzteinsatz auf der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Die Züge der Linie RE50 fallen zwischen Wurzen und Oschatz aus.</p><p>↪️&nbsp;<strong>Alternative:</strong> Wir haben für Sie einen Ersatzverkehr mit Bussen zwischen Wurzen und Oschatz eingerichtet. Leider haben wir zurzeit nur die Zusage eines Busunternehmens erhalten. Der Bus verkehrt ab ca. 13:45 Uhr im Pendelverkehr zwischen Wurzen und Oschatz. Die erste Fahrt beginnt in Wurzen.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/5e4faed8-35d7-4f16-8353-ba86b5ba8b6c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2027-01-01/6e67323a-21a5-4c9a-b44d-b646c2e3d083st%25C3%25B6rungskarte_20270101-122214.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2027-01-01/6e67323a-21a5-4c9a-b44d-b646c2e3d083st%25C3%25B6rungskarte_20270101-122214.png",
+          "info": "",
+          "alt": "Störungskarte 01.01.2027 12:22:14",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "RE 50",
+          "filterName": "RE 50",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "01.01.2027 13:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/26a35f90-3e52-42fc-b9cb-a2603b329d4f",
+      "magnoliaPath": "/aktuell/suedost/significant_delays_medical_emergency"
     },
     {
       "id": "14b35fce-647e-4a62-aa5d-1508f50f932d",
