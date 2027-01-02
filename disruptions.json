@@ -253,6 +253,85 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "73ae03d9-ce0b-441a-b510-47112eee67ce",
+      "disruptionId": "53d8be09-4e61-4b86-af8d-194db14d47d9",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Umgestürzter Baum auf der Strecke"
+      },
+      "headline": "S4 Pasing ↔ Fürstenfeldbruck: Umgestürzter Baum auf der Strecke",
+      "summary": "Zwischen Pasing und Fürstenfeldbruck sind keine Zugfahrten möglich.",
+      "text": "<p>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Pasing und Fürstenfeldbruck eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Pendelverkehr zwischen Fürstenfeldbruck ↔ Geltendorf.</p><p>Der Grund hierfür ist ein umgestürzter Baum auf der Strecke.</p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "02.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/53d8be09-4e61-4b86-af8d-194db14d47d9",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "02.01.2027 02:36",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/73ae03d9-ce0b-441a-b510-47112eee67ce",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section13"
+    },
+    {
+      "id": "f9d1f3d5-4a18-43ac-b481-1d3b2e41c570",
+      "disruptionId": "e82ac1d4-177c-4ac1-88f2-19202371f8bd",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Umgestürzter Baum auf der Strecke"
+      },
+      "headline": "S3 Pasing ↔ Olching: Umgestürzter Baum auf der Strecke",
+      "summary": "Zwischen Pasing und Olching sind keine Zugfahrten möglich.",
+      "text": "<p>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Pasing  und Olching eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Die S-Bahn fährt ab Pasing ↔ Olching ↔ Pasing ohne Halt.</p><p>Olching ↔ Mammendorf  wieder Regelverkehr.</p><p>Es kommt Kein S-Bahn-Verkehr.</p><p>Der Grund hierfür ist ein umgestürzter Baum auf der Strecke.</p>",
+      "durationBegin": "02.01.2027",
+      "durationEnd": "02.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/e82ac1d4-177c-4ac1-88f2-19202371f8bd",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "02.01.2027 02:27",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/f9d1f3d5-4a18-43ac-b481-1d3b2e41c570",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section14"
+    },
+    {
       "id": "feb989fd-b0e0-4b83-9b21-4936da334e73",
       "disruptionId": "f0b38017-bb13-4b9b-be08-9e107549d5f4",
       "author": "REGIO_BW",
@@ -1886,43 +1965,6 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
-      "id": "88706ff5-e8dd-48df-8886-a5dc6d7ac2cc",
-      "disruptionId": "ff41e5a1-839d-4f0c-86ad-11dfbbf7100d",
-      "author": "S_BAHN_RM",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Umgestürzter Baum auf der Strecke"
-      },
-      "headline": "Folgeverspätungen zwischen Usingen - Brandoberndorf",
-      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen normalisiert sich der Bahnbetrieb wieder. Der Grund war ein umgestürzter Baum auf der Strecke.",
-      "text": "<strong>🚆 Linie:</strong><ul><li>RB15: Brandoberndorf - Usingen - Friedrichsdorf(Taunus) (- Bad Homburg - Frankfurt(Main)Hbf)</li></ul><p></p><p><strong>✅ Auf der RB15 kommt es zu Folgeverspätungen.</strong></p><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/ff41e5a1-839d-4f0c-86ad-11dfbbf7100d",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HE"
-      ],
-      "lines": [
-        {
-          "name": "RB 15",
-          "filterName": "RB 15",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "01.01.2027 20:55",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/88706ff5-e8dd-48df-8886-a5dc6d7ac2cc",
-      "magnoliaPath": "/aktuell/hessen/massive_impairment_technical_problem_railway_section"
-    },
-    {
       "id": "04ea3e09-7eab-4a01-bedd-351d099e8237",
       "disruptionId": "d26249d8-bbcf-4fda-9b25-4197bd94644b",
       "author": "S_BAHN_MUC",
@@ -1932,14 +1974,14 @@
       },
       "headline": "S1, S2, S3, S4, S5, S6, S7, S8 Stammstrecke und im S-Bahn Gesamtnetz : Witterungsbedingte Beeinträchtigungen",
       "summary": "Auf der Stammstrecke und im S-Bahn Gesamtnetz  kommt es zu Verspätungen. Auch Umleitungen, Zugausfälle und Teilausfälle sind möglich. Alle Züge verkehren mit verminderter Geschwindigkeit.",
-      "text": "<p><strong>❗‼️ Aufgrund einer Sturmwarnung bitten wir, von nicht notwendigen Fahrten abzusehen oder diese auf den nächsten Tag zu verlegen. ❗‼️</strong></p><p>Der Grund hierfür sind witterungsbedingte Beeinträchtigungen.</p>",
+      "text": "<p>Aufgrund einer Sturmwarnung bitten wir, von nicht notwendigen Fahrten abzusehen oder diese auf den nächsten Tag zu verlegen.</p><p><strong>❗‼️ Ab sofort verkehren die S-Bahnen im gesamten Netz mit reduzierter Geschwindigkeit.</strong> <strong>❗‼️</strong></p><p>Der Grund hierfür sind witterungsbedingte Beeinträchtigungen.</p>",
       "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
+      "durationEnd": "02.01.2027",
       "mapHref": "https://karte.bahn.de/detail/d26249d8-bbcf-4fda-9b25-4197bd94644b",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/9b13f547-a5aa-4551-91c3-a75bd68bab35st%25C3%25B6rungskarte_20270101-190652.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/9b13f547-a5aa-4551-91c3-a75bd68bab35st%25C3%25B6rungskarte_20270101-190652.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-02/b27f494f-a1eb-4a3b-a725-19dad33dcf36st%25C3%25B6rungskarte_20270101-190652.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-02/b27f494f-a1eb-4a3b-a725-19dad33dcf36st%25C3%25B6rungskarte_20270101-190652.png",
           "info": "",
           "alt": "Störungskarte 01.01.2027 19:06:52",
           "openInNewTab": true
@@ -1995,12 +2037,130 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "01.01.2027 20:28",
+      "lastModified": "02.01.2027 01:22",
       "expand": true,
       "topDisruption": false,
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/04ea3e09-7eab-4a01-bedd-351d099e8237",
       "magnoliaPath": "/aktuell/bayern/massive_impairment_weather_storm1"
+    },
+    {
+      "id": "5d67744e-64fa-43b6-8c5f-a3bd5a111c8b",
+      "disruptionId": "7e7af5a5-57b0-41ea-935d-fbf42c02eb69",
+      "author": "REGIO_BY",
+      "cause": {
+        "category": "weather_storm",
+        "label": "Unwetter"
+      },
+      "headline": "UPDATE | RB6, RB60, RB63, RB65, RB66, RE61, RE62, S6 und S7: Gesamtnetz Werdenfels",
+      "summary": "Unwetter / Verspätungen und Zugausfälle sowie Streckensperrungen / Massive Beeinträchtigungen",
+      "text": "<p>Der<strong> Zugverkehr im Gesamtnetz des Werdenfels ist fortlaufend massiv beeinträchtigt.</strong></p><p>Grund: <strong>Unwetter</strong></p><p>Der Zugverkehr ist auf allen Strecken im Werdenfelser Land weiterhin eingestellt oder nur sehr stark eingeschränkt möglich.</p><p>Wir rechnen mit einer schrittweisen Wiederaufnahme des Zugverkehrs ab den Mittagsstunden am <strong>Samstag, den 02. Januar 2027,</strong> nach Beseitigung der jeweiligen Unwetterauswirkungen betroffener Strecken.</p><p><strong>***Bitte sehen Sie von nicht notwendigen Fahrten ab und verschieben Sie Ihre Reise nach Möglichkeit auf einen späteren Zeitpunkt.***</strong></p><p>Bitte informieren Sie sich vor Reiseantritt nochmals über Ihre Verbindung unter Bahn.de sowie in der DB Navigator App.</p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "02.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/7e7af5a5-57b0-41ea-935d-fbf42c02eb69",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/f4ddce6c-ffd7-48a6-aaf1-7e0c4767cd1cst%25C3%25B6rungskarte_20270101-185559.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/f4ddce6c-ffd7-48a6-aaf1-7e0c4767cd1cst%25C3%25B6rungskarte_20270101-185559.png",
+          "info": "",
+          "alt": "Störungskarte 01.01.2027 18:55:59",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://verkehrslage.bahnhof.de/",
+          "label": "Verkehrslage DB Regio Bayern ",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "RB 6",
+          "filterName": "RB 6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 60",
+          "filterName": "RB 60",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 63",
+          "filterName": "RB 63",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 65",
+          "filterName": "RB 65",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB 66",
+          "filterName": "RB 66",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RB S6",
+          "filterName": "RB S6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 60",
+          "filterName": "RE 60",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 61",
+          "filterName": "RE 61",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 62",
+          "filterName": "RE 62",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 7",
+          "filterName": "S 7",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S RB6",
+          "filterName": "S RB6",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S RB60",
+          "filterName": "S RB60",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "01.01.2027 23:25",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/5d67744e-64fa-43b6-8c5f-a3bd5a111c8b",
+      "magnoliaPath": "/aktuell/bayern/massive_impairment_weather_storm0"
     },
     {
       "id": "217e3418-08bf-42c2-9275-d233cedeedf6",
@@ -2010,16 +2170,16 @@
         "category": "weather_storm",
         "label": "Unwetter"
       },
-      "headline": "RB74, RB78, RBRS7, RBRS71, RE17, RE7, RE70, RE71, RE73, RE75, RE76 und RE79: Gesamtnetz Allgäu",
+      "headline": "UPDATE | RB74, RB78, RBRS7, RBRS71, RE17, RE7, RE70, RE71, RE73, RE75, RE76 und RE79: Gesamtnetz Allgäu",
       "summary": "Unwetter / Verspätungen und Zugausfälle sowie Streckensperrungen / Massive Beeinträchtigungen",
-      "text": "<p>Aktuell ist der<strong> Zugverkehr im Gesamtnetz des Allgäus massiv beeinträchtigt. </strong></p><p>Grund: <strong>Unwetter</strong></p><p>Der Zugverkehr ist auf allen Strecken im Allgäu derzeit eingestellt oder nur sehr stark eingeschränkt möglich.</p><p><strong>***Bitte sehen Sie von nicht notwendigen Fahrten ab und verschieben Sie Ihre Reise nach Möglichkeit auf einen späteren Zeitpunkt.***</strong></p><p>Bitte informieren Sie sich vor Reiseantritt nochmals über Ihre Verbindung unter Bahn.de sowie in der DB Navigator App.</p>",
+      "text": "<p>Der<strong> Zugverkehr im Gesamtnetz des Allgäus ist fortlaufend massiv beeinträchtigt.</strong></p><p>Grund: <strong>Unwetter</strong></p><p>Der Zugverkehr ist auf allen Strecken im Allgäu weiterhin eingestellt oder nur sehr stark eingeschränkt möglich.</p><p>Wir rechnen mit einer schrittweisen Wiederaufnahme des Zugverkehrs ab den Mittagsstunden am <strong>Samstag, den 02. Januar 2027,</strong> nach Beseitigung der jeweiligen Unwetterauswirkungen betroffener Strecken.</p><p><strong>***Bitte sehen Sie von nicht notwendigen Fahrten ab und verschieben Sie Ihre Reise nach Möglichkeit auf einen späteren Zeitpunkt.***</strong></p><p>Bitte informieren Sie sich vor Reiseantritt nochmals über Ihre Verbindung unter Bahn.de sowie in der DB Navigator App.</p>",
       "durationBegin": "01.01.2027",
       "durationEnd": "02.01.2027",
       "mapHref": "https://karte.bahn.de/detail/d0a191de-b8e4-4b5d-9d36-31c3a3785ae4",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/2ce69c8f-c793-4427-9d7e-ceb10d5fc6d6st%25C3%25B6rungskarte_20270101-181122.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/2ce69c8f-c793-4427-9d7e-ceb10d5fc6d6st%25C3%25B6rungskarte_20270101-181122.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/5dfc67cd-5905-443d-a35f-a46f3e711bb7st%25C3%25B6rungskarte_20270101-181122.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/5dfc67cd-5905-443d-a35f-a46f3e711bb7st%25C3%25B6rungskarte_20270101-181122.png",
           "info": "",
           "alt": "Störungskarte 01.01.2027 18:11:22",
           "openInNewTab": true
@@ -2117,182 +2277,12 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "01.01.2027 19:48",
+      "lastModified": "01.01.2027 23:25",
       "expand": true,
       "topDisruption": false,
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/217e3418-08bf-42c2-9275-d233cedeedf6",
       "magnoliaPath": "/aktuell/bayern/massive_impairment_weather_storm"
-    },
-    {
-      "id": "5d67744e-64fa-43b6-8c5f-a3bd5a111c8b",
-      "disruptionId": "7e7af5a5-57b0-41ea-935d-fbf42c02eb69",
-      "author": "REGIO_BY",
-      "cause": {
-        "category": "weather_storm",
-        "label": "Unwetter"
-      },
-      "headline": "RB6, RB60, RB63, RB65, RB66, RE61, S6 und S7: Gesamtnetz Werdenfels",
-      "summary": "Unwetter / Verspätungen und Zugausfälle sowie Streckensperrungen / Massive Beeinträchtigungen",
-      "text": "<p>Aktuell ist der<strong> Zugverkehr im Gesamtnetz des Werdenfels massiv beeinträchtigt.</strong></p><p>Grund: <strong>Unwetter</strong></p><p>Der Zugverkehr ist auf allen Strecken im Werdenfelser Land derzeit eingestellt oder nur sehr stark eingeschränkt möglich.</p><p><strong>***Bitte sehen Sie von nicht notwendigen Fahrten ab und verschieben Sie Ihre Reise nach Möglichkeit auf einen späteren Zeitpunkt.***</strong></p><p>Bitte informieren Sie sich vor Reiseantritt nochmals über Ihre Verbindung unter Bahn.de sowie in der DB Navigator App.</p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "02.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/7e7af5a5-57b0-41ea-935d-fbf42c02eb69",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/947bc6c8-325d-4e17-b6e7-e8da30ec6febst%25C3%25B6rungskarte_20270101-185559.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bayern/2027-01-01/947bc6c8-325d-4e17-b6e7-e8da30ec6febst%25C3%25B6rungskarte_20270101-185559.png",
-          "info": "",
-          "alt": "Störungskarte 01.01.2027 18:55:59",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://verkehrslage.bahnhof.de/",
-          "label": "Verkehrslage DB Regio Bayern ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN",
-        "REGIONAL"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "RB 6",
-          "filterName": "RB 6",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 60",
-          "filterName": "RB 60",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 63",
-          "filterName": "RB 63",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 65",
-          "filterName": "RB 65",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 66",
-          "filterName": "RB 66",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB S6",
-          "filterName": "RB S6",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 60",
-          "filterName": "RE 60",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 61",
-          "filterName": "RE 61",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 62",
-          "filterName": "RE 62",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 6",
-          "filterName": "S 6",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 7",
-          "filterName": "S 7",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S RB6",
-          "filterName": "S RB6",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S RB60",
-          "filterName": "S RB60",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.01.2027 19:46",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/5d67744e-64fa-43b6-8c5f-a3bd5a111c8b",
-      "magnoliaPath": "/aktuell/bayern/massive_impairment_weather_storm0"
-    },
-    {
-      "id": "34c28e79-3c96-4060-9f53-3baa5d0f09d4",
-      "disruptionId": "cc300dca-5176-46a0-abab-acc6e2ad324a",
-      "author": "REGIO_BW",
-      "cause": {
-        "category": "weather_storm",
-        "label": "Unwetter"
-      },
-      "headline": "Unwetter  Titisee - Seebrugg",
-      "summary": "Dauer der Störung bis Betriebsschluss. Der Grund sind Unwetterauswirkungen. Ein Ersatzverkehr mit Bus wurde eingerichtet. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.",
-      "text": "<p><strong>Betroffene Linie:</strong></p><ul><li>S 1 (Breisach – Freiburg – Titisee – Seebrugg)</li></ul><p></p><p></p><p>Bitte berücksichtigen Sie die Änderungen im Zugverkehr bei Ihrer Reiseplanung und rechnen Sie für die Dauer der Störung mehr Reisezeit ein.</p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "02.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/cc300dca-5176-46a0-abab-acc6e2ad324a",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bw/2027-01-01/144b090c-96a3-42be-ba15-bb5c465c7d91st%25C3%25B6rungskarte_20270101-125849.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_bw/2027-01-01/144b090c-96a3-42be-ba15-bb5c465c7d91st%25C3%25B6rungskarte_20270101-125849.png",
-          "info": "",
-          "alt": "Störungskarte 01.01.2027 12:58:49",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_bw/2027-01-01/97c7ded9-9a34-4652-bfc8-10c3dcf910b1Kundenfahrplan_Dreiseenbahn_01-01-2027.pdf",
-          "label": "Kundenfahrplan_Dreiseenbahn_01-01-2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "01.01.2027 15:29",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/34c28e79-3c96-4060-9f53-3baa5d0f09d4",
-      "magnoliaPath": "/aktuell/baden-wuerttemberg/massive_impairment_weather_storm0"
     },
     {
       "id": "084a2e30-3ebb-4856-966d-42e9e5857993",
@@ -2460,51 +2450,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
-    },
-    {
-      "id": "b78337c8-c5aa-483c-88cd-be75288dabe3",
-      "disruptionId": "9bb98015-1182-4610-8c9f-9c719d3d1fb7",
-      "author": "S_BAHN_RM",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Einschränkungen auf der Strecke"
-      },
-      "headline": "Teilausfälle zwischen Wabern(Bz Kassel) - Bad Wildungen",
-      "summary": "Im Regionalverkehr der Kurhessenbahn kommt es zu Einschränkungen.",
-      "text": "<strong>🚆 Linie:</strong><ul><li>RB39 / RE39: Kassel Hbf - Wabern(Bz Kassel) - Fritzlar - Bad Wildungen</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 1. Januar zwischen 10:00 und 22:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die RB39 entfällt zwischen Wabern(Bz Kassel) - Bad Wildungen.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit einem Bus der Firma Schwarzfischer zwischen Wabern(Bz Kassel) - Bad Wildungen eingerichtet.</li><li>Die Busse fahren von den Bushaltestellen mit dem Ersatzverkehr-Piktogramm. Bitte folgen Sie der Beschilderung. Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de.</li><li>Nutzen Sie auch die Buslinie 500 zwischen den Haltestellen Bahnhof Wilhelmshöhe, Kassel - Hauptbahnhof, Kassel - Allee, Fritzlar (Ortsmitte) - Wega Ostlandsiedlung, Bad Wildungen - Bahnhof, Bad Wildungen.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog der Kurhessenbahn unter:</p><p><strong>069 244-45710</strong></p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/9bb98015-1182-4610-8c9f-9c719d3d1fb7",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2027-01-01/c42f2f23-f656-4350-be10-aa75d5c88045st%25C3%25B6rungskarte_20261231-144122.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2027-01-01/c42f2f23-f656-4350-be10-aa75d5c88045st%25C3%25B6rungskarte_20261231-144122.png",
-          "info": "",
-          "alt": "Störungskarte",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HE"
-      ],
-      "lines": [
-        {
-          "name": "RB 39",
-          "filterName": "RB 39",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "01.01.2027 06:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/b78337c8-c5aa-483c-88cd-be75288dabe3",
-      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section1"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
@@ -2891,7 +2836,15 @@
       "durationBegin": "01.01.2027",
       "durationEnd": "02.01.2027",
       "mapHref": "https://karte.bahn.de/detail/d00d926b-c48e-4ac9-b5f9-e544837ac9b1",
-      "images": [],
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2027-01-02/35c35b84-31db-49e0-8ac7-3fffa7da9f8ast%25C3%25B6rungskarte_20270101-214134.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2027-01-02/35c35b84-31db-49e0-8ac7-3fffa7da9f8ast%25C3%25B6rungskarte_20270101-214134.png",
+          "info": "",
+          "alt": "Störungskarte 01.01.2027 21:41:34",
+          "openInNewTab": true
+        }
+      ],
       "downloads": [],
       "links": [],
       "properties": [
@@ -2907,64 +2860,22 @@
           "property": "REGIONAL"
         },
         {
+          "name": "RE 11",
+          "filterName": "RE 11",
+          "property": "REGIONAL"
+        },
+        {
           "name": "RE 7",
           "filterName": "RE 7",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "01.01.2027 21:23",
+      "lastModified": "02.01.2027 02:22",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/7656766f-6b88-442b-8e5d-2309e389fa80",
       "magnoliaPath": "/aktuell/suedost/reduced_service_weather_storm"
-    },
-    {
-      "id": "43da2b6a-6148-4ea2-94bb-1556e6929f5c",
-      "disruptionId": "4e6fcc08-7366-42f4-8985-5ee57abd446b",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "technical_problem_vehicle",
-        "label": "Technische Störung am Zug"
-      },
-      "headline": "Streckensperrung zwischen Singen und Engen",
-      "summary": "Die Strecke zwischen Singen und Engen. Grund dafür ist ein defekt an einen Fahrzeug.",
-      "text": "<p>Die Strecke zwischen Singen und Engen. Grund dafür ist ein defekt an einen Fahrzeug.</p>",
-      "durationBegin": "01.01.2027",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/4e6fcc08-7366-42f4-8985-5ee57abd446b",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "RE 2",
-          "filterName": "RE 2",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 87",
-          "filterName": "RE 87",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SBB S6",
-          "filterName": "SBB S6",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "01.01.2027 20:40",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/43da2b6a-6148-4ea2-94bb-1556e6929f5c",
-      "magnoliaPath": "/aktuell/reduced_service_technical_problem_vehicle"
     },
     {
       "id": "ce3d831a-f706-4891-a9f4-328ff60ce071",
@@ -3808,83 +3719,6 @@
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
     },
     {
-      "id": "14b35fce-647e-4a62-aa5d-1508f50f932d",
-      "disruptionId": "f8f9c17d-5f24-49da-87d5-c46c4f5788e3",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "weather_storm",
-        "label": "Unwetter"
-      },
-      "headline": "Unwetter Südwesten",
-      "summary": "Unwetter Südwesten",
-      "text": "<p>Aufgrund eines Unwetters  kann es derzeit leider zu Verspätungen kommen.</p><p>Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "01.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/f8f9c17d-5f24-49da-87d5-c46c4f5788e3",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "SWE RB42",
-          "filterName": "SWE RB42",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RB42a",
-          "filterName": "SWE RB42a",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RB43",
-          "filterName": "SWE RB43",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RB66",
-          "filterName": "SWE RB66",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RB68",
-          "filterName": "SWE RB68",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RB68a",
-          "filterName": "SWE RB68a",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RE42",
-          "filterName": "SWE RE42",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RS5",
-          "filterName": "SWE RS5",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "SWE RS51",
-          "filterName": "SWE RS51",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "30.12.2026 14:21",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/14b35fce-647e-4a62-aa5d-1508f50f932d",
-      "magnoliaPath": "/aktuell/significant_delays_weather_storm"
-    },
-    {
       "id": "23f94fa8-39ad-4bb1-8d03-4db1e9d9167a",
       "disruptionId": "f262e3ba-2741-4384-a7fd-bae98e8852de",
       "author": "DEUTSCHE_BAHN",
@@ -4005,6 +3839,63 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/b225f9d8-5087-41e5-b266-56cf6e0178b4",
       "magnoliaPath": "/aktuell/other_effect_unknown_cause"
+    },
+    {
+      "id": "eee79816-1c36-4a22-9908-2116d2e9e1d9",
+      "disruptionId": "6276b20b-6771-4258-84ce-6013583b7819",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "weather_storm",
+        "label": "Unwetter"
+      },
+      "headline": "Unwetterwarnung des Deutschen Wetterdienst",
+      "summary": "Der Großraum Hochrhein Bodensee ist im Moment beeinträchtigt. Dauer der Beeinträchtigung bis vsl. 02.01.2027, 18:00 Uhr. Der Grund ist ein Unwetter. In der Folge kommt es wahrscheinlich zu Verspätungen und Teilausfällen. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.",
+      "text": "<p><strong>Betroffene Linie(n): </strong></p><ul><li>S5 Gartenbahn (Weil am Rhein - Lörrach -  Steinen (- Schopfheim - Zell i. Wiesental))</li><li>S6 Wiesentalbahn ( Basel SBB - Basel Bad - Lörrach - Zell i. Wiesental)</li><li>S6 Seehas (Konstanz - Singen - Engen) </li><li>S62 Rhyhas (Singen - Schaffhausen)</li><li>S64 (Schaffhausen - Erzingen)</li></ul><p>Bitte berücksichtigen Sie die Änderungen im Zugverkehr bei Ihrer Reiseplanung und rechnen Sie für die Dauer der Störung mehr Reisezeit ein.</p>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "02.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/6276b20b-6771-4258-84ce-6013583b7819",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "SBB S5",
+          "filterName": "SBB S5",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S6",
+          "filterName": "SBB S6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S6",
+          "filterName": "SBB S6",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S62",
+          "filterName": "SBB S62",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SBB S64",
+          "filterName": "SBB S64",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "01.01.2027 23:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/eee79816-1c36-4a22-9908-2116d2e9e1d9",
+      "magnoliaPath": "/aktuell/unknown_effect_weather_storm"
     },
     {
       "id": "4e2aae8f-7674-4845-9157-77c87b6a7131",
